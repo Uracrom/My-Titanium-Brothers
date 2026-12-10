@@ -898,6 +898,25 @@ class Checker(object):
                     'archive-manifest.json with the structured index; uncertain dates (%s) are flagged and kept out of the order.'
                     % (len(expected), ', '.join(sorted(UNCERTAIN_DATES))))
 
+    def check_read_aloud(self):
+        """Every HTML page includes the shared reader, including pages added later."""
+        sys.path.insert(0, os.path.join(ROOT, 'tools'))
+        import read_aloud_include
+        bad = read_aloud_include.problems()
+        if bad:
+            sample = ', '.join('%s (%s)' % (rel, why) for rel, why in bad[:8])
+            self.error(
+                '%d HTML page(s) are missing the read-aloud include, for example %s. '
+                'Run: python3 tools/read_aloud_include.py'
+                % (len(bad), sample)
+            )
+        else:
+            self.ok(
+                'Every HTML page includes read-aloud.css and read-aloud.js '
+                '(%d pages). The Play, Pause, and Stop labels are added by the script.'
+                % len(read_aloud_include.html_pages())
+            )
+
     def check_large_file_parts(self):
         """The parts lists must describe the large files exactly as they are now."""
         sys.path.insert(0, os.path.join(ROOT, 'tools'))
@@ -1226,6 +1245,7 @@ def main():
     checker.check_copies()
     checker.check_stated_byte_phrases()
     checker.check_links()
+    checker.check_read_aloud()
     checker.check_index_pages(entries)
     checker.check_index_ids(entries)
     checker.check_discovery_sync()
