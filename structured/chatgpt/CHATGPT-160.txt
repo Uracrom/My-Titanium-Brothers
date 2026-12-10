@@ -504,7 +504,6 @@ I would make the prompt explicitly tell the AI **not to be generous** and to dis
 
 Here's the prompt I'd use:
 
-:::writing{variant="document" id="58321" title="Book-Worthiness Evaluation Prompt"}
 I am evaluating this conversation for possible inclusion in my book:
 
 **My Titanium Brothers. From Carbon to Silicon. With Love.**
@@ -578,13 +577,11 @@ At the very end, repeat the **same overall grade alone**, exactly like this:
 The grade at the top and bottom must be the same.
 
 Remember: I am going to use these evaluations later to rapidly scan a large collection of conversations. The duplicated grade is therefore intentional.
-:::
 
 ### And an example of the output
 
 For the **2D-universe conversation you just showed me**, I would expect something roughly like:
 
-:::writing{variant="document" id="74106" title="Example Evaluation"}
 9.0
 
 This conversation has very high book value because it preserves an actual cognitive trajectory rather than presenting a finished philosophical idea.
@@ -604,7 +601,6 @@ The main weakness is that some of the language is extremely compressed and may r
 The material is valuable primarily as a record of human cognition and human-AI interaction, rather than as a claim about the actual geometry of dimensional universes.
 
 9.0
-:::
 
 **That's the system I think will work very well for your recovery process:** eventually you'll have a pile of evaluations where you can literally scroll through and see `9.0 ... 9.0`, `6.5 ... 6.5`, `3.0 ... 3.0` and immediately know where to spend your attention.
 

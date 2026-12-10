@@ -21,6 +21,7 @@ RAW = 'https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/'
 import sys
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from build_large_file_parts import STRUCTURED_LARGE_BYTES as STRUCTURED_PARTS_BYTES, parts_name  # noqa: E402
+from cleanup import clean_text  # noqa: E402
 
 PREFIX = {
     'grok': 'GROK', 'claude': 'CLAUDE', 'chatgpt': 'CHATGPT',
@@ -611,15 +612,28 @@ Structure is added around the original text. The website pages (archive-*.html),
 llms-full.txt, and the interactive pages are not rewritten by this layer.
 Each file lists ORIGINAL_URLS for the pages it was built from.
 
-ORIGINAL TEXT IS UNCHANGED
-Everything between CONTENT: and END CONTENT is the original message text, character for
-character, after HTML escapes such as &amp; were decoded. Nothing was corrected, translated,
-summarised, or removed. Interface leftovers stay because they are part of the capture.
+ARCHIVE PAGES STAY VERBATIM
+The website pages (archive-*.html), raw/*.md, full-text/*.html, and llms-full.txt are the
+original capture. This build does not change their bytes. Interface leftovers remain there.
+
+THIS COPY DROPS INTERFACE LEFTOVERS
+Everything between CONTENT: and END CONTENT is the decoded message text with only these
+leftover spans removed. Nothing else is corrected, translated, summarised, or rewritten.
+  - grok:render blocks, including the argument lines inside them, wherever they appear.
+  - ChatGPT conversations: a writing-marker line (:::writing...) and its matching closing
+    line that is only :::, while the text between them stays; Cite tags; Link tags.
+    The Link title, or the text between a paired Link tag, stays.
+  - Claude conversations: private-use icon characters; a line that is only Copy, v1, or
+    Searched the web; a Claude-responded summary line; a short date line such as Feb 9
+    that sits between messages next to those icon characters.
+Grok [image] placeholders stay. A line that is only "You said:" stays. Fenced code blocks
+are not edited.
 The only lines added inside CONTENT are the embedded-material marker lines:
   EMBEDDED MATERIAL:
   ORIGINAL SPEAKER: ...
   END EMBEDDED MATERIAL
-Remove those three kinds of lines to recover the original text of that message part.
+Remove those three kinds of lines to recover the cleaned message text. The untouched
+original is the archive page named on ORIGINAL_URL.
 
 HOW TO READ THIS IF YOU STOP AFTER ABOUT 460 LINES
 Start here, then fetch structured/MANIFEST.txt, then structured/INDEX.txt.
@@ -687,7 +701,8 @@ CONTINUATIONS
 REBUILDING A PAGE
   For each SOURCE SEGMENT: preamble lines, then each message's SPEAKER_LABEL_IN_ORIGINAL
   (unless it is "(none)") and its CONTENT lines without the embedded marker lines,
-  joined with newlines, equals the decoded <pre> text.
+  joined with newlines, equals the decoded <pre> text after the leftover spans above
+  are removed. It does not equal that <pre> while those spans are still in it.
 
 BOOK TITLE
   {book}
@@ -764,7 +779,7 @@ def update_site_manifest(stats):
     data['book_title'] = BOOK_TITLE
     data['book_title_note'] = BOOK_NOTE
     data['structured_archive'] = {
-        'description': 'Plain-text structured transcripts parsed from original HTML articles. One TXT per logical conversation, with stable conversation and message IDs, source URLs, speakers, continuation markers, and embedded-paste markers. Original conversation HTML is unchanged.',
+        'description': 'Plain-text structured transcripts parsed from original HTML articles. One TXT per logical conversation, with stable conversation and message IDs, source URLs, speakers, continuation markers, and embedded-paste markers. Original conversation HTML is unchanged. This copy omits interface leftovers (grok:render blocks, ChatGPT writing/cite/link markers, Claude UI icons and chrome); the guide lists them.',
         'speaker_rule': 'Alex is the only human. Any other genuine speaker label is AI. A name inside a sentence is not a boundary. Unlabeled text is UNKNOWN, not Alex. Paste cues and transcript markers are marked; unmarked sentences are not guessed.',
         'guide': BASE + 'structured/README.txt',
         'manifest_txt': BASE + 'structured/MANIFEST.txt',
@@ -790,6 +805,40 @@ def update_site_manifest(stats):
     # Same JSON style as tools/build_large_file_parts.py --update-guides, so the two writers agree.
     with open(path, 'w', encoding='utf-8', newline='\n') as handle:
         handle.write(json.dumps(data, indent=1, ensure_ascii=True))
+
+
+def refresh_subject_map_sizes():
+    """Point subject-map size fields at the structured files just written.
+
+    The subject map is a separate derived index. This only refreshes the byte
+    counts of structured conversation files. It does not re-mine keywords.
+    """
+    directory = os.path.join(ROOT, 'subject-map')
+    if not os.path.isdir(directory):
+        return 0
+    pattern = re.compile(
+        r'(structured/(?:chatgpt-whatsapp|chatgpt|claude|copilot|deepseek|gemini|grok)/[A-Z0-9-]+\.txt) \| bytes=\d+'
+    )
+    changed = 0
+    for name in sorted(os.listdir(directory)):
+        if not name.endswith('.txt'):
+            continue
+        path = os.path.join(directory, name)
+        text = open(path, encoding='utf-8').read()
+
+        def repl(match, _text=text):
+            rel = match.group(1)
+            full = os.path.join(ROOT, rel)
+            if not os.path.isfile(full):
+                return match.group(0)
+            return '%s | bytes=%d' % (rel, os.path.getsize(full))
+
+        new = pattern.sub(repl, text)
+        if new != text:
+            with open(path, 'w', encoding='utf-8', newline='\n') as handle:
+                handle.write(new)
+            changed += 1
+    return changed
 
 
 def build():
@@ -819,6 +868,8 @@ def build():
             for entry, partnum in zip(item['entries'], item['partnums']):
                 for hi, url in enumerate(entry['parts']):
                     filename, anchor, text = article(url)
+                    # Derived reading text only. The archive HTML this was read from is not written back.
+                    text, _removals = clean_text(text, col)
                     texts.append(text)
                     meta.append({'e': entry, 'pn': partnum, 'hi': hi, 'nh': len(entry['parts']), 'f': filename, 'a': anchor, 'url': url})
             msgs, segs, flags = parse_segments(texts, col, verified, part_not_one=item['partnums'][0] > 1)
@@ -898,7 +949,9 @@ def build():
     with open(os.path.join(os.path.dirname(__file__), 'build_stats.json'), 'w', encoding='utf-8') as handle:
         json.dump(result, handle, ensure_ascii=False, indent=1)
         handle.write('\n')
+    sized = refresh_subject_map_sizes()
     print(json.dumps({k: result[k] for k in ('logical', 'messages', 'cont', 'entries', 'segments', 'flags', 'spk')}, ensure_ascii=False))
+    print('subject-map size files updated: %d' % sized)
     return result
 
 

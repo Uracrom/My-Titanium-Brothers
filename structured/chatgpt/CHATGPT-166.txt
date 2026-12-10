@@ -422,7 +422,6 @@ You'll see:
 
 **3. Replace those three lines with this:**
 
-:::writing{variant="document" id="58321" title="Homepage script replacement"}
 ```html
 </main>
 
@@ -487,7 +486,6 @@ loadConversations();
 </body>
 </html>
 ```
-:::
 
 **4. Commit the change.**
 

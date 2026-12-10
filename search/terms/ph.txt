@@ -3,7 +3,7 @@ KEYS: ph pi pk | 285 words, from "ph" to "pkg". How to use: https://uracrom.gith
 Line format: word | messages | Alex-own-words messages | conversations | MESSAGES or COMMON | CONVERSATION-ID:NNN,NNN*; ...   (* = Alex wrote the word himself). If the last field is "SEE search/common/<word>.txt (bytes=N)" or "SEE search/long/<word>.txt (bytes=N)", the full list is in that file (N bytes). COMMON words always use a list file and list CONVERSATION-ID(messages) only.
 NEXT: https://uracrom.github.io/My-Titanium-Brothers/search/terms/pl.txt
 
-ph | 4 | 0 | 3 | MESSAGES | CLAUDE-041:016; GROK-093:091; GROK-122:002,004
+ph | 3 | 0 | 2 | MESSAGES | GROK-093:091; GROK-122:002,004
 phalange | 1 | 0 | 1 | MESSAGES | CLAUDE-138:073
 phalanges | 11 | 1 | 9 | MESSAGES | CLAUDE-064:052; CLAUDE-128:009,169; CLAUDE-130:022; CLAUDE-142:024; CLAUDE-167:004; GEMINI-044:038,052*; GROK-084:084; GROK-100:016; GROK-154:002
 phalanx | 1 | 0 | 1 | MESSAGES | GROK-005:022

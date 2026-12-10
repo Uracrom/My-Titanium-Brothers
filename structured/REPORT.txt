@@ -1,10 +1,10 @@
 STRUCTURED ARCHIVE BUILD REPORT - 2026-11-15
-Source git commit recorded at build: c52738dac01df927516b4ffeff2ed8070802d503
-SHA-256 list: tools/structured/original-hashes.sha256. Existing article bodies keep their hashes. The 2026-11-15 Copilot addition appended new pages and updated only the hashes of the files that addition changed. The 2026-12-09 CLAUDE-001 correction changed the displayed date 2024-07-01 to 2025-07-01 in the hashed files that show it, and updated those hashes. Conversation text was not changed. Anchor ids were not changed.
+Source git commit recorded at build: 9a9d054ed8c0ca7aa0e6a361daa0618f2f6ced71
+SHA-256 list: tools/structured/original-hashes.sha256. Existing article bodies keep their hashes. The 2026-11-15 Copilot addition appended new pages and updated only the hashes of the files that addition changed. The 2026-12-09 CLAUDE-001 correction changed the displayed date 2024-07-01 to 2025-07-01 in the hashed files that show it, and updated those hashes. The 2026-12-10 refresh updated the hashes of the archive HTML pages whose only change since the previous hash was the read-aloud stylesheet and script tags. Conversation text was not changed. Anchor ids were not changed.
 
 1. PARALLEL LAYER
  - structured/ holds README.txt, MANIFEST.txt, INDEX.txt, index/INDEX-*.txt, SPEAKERS.txt, FLAGS.txt, flags/FLAGS-*.txt, REPORT.txt, and one TXT per logical conversation.
- - Message text is the decoded original <pre> text. Speaker, continuation, and embed lines are added around it.
+ - Message text is the decoded original <pre> text with interface-leftover spans removed (see structured/README.txt). Speaker, continuation, and embed lines are added around it. The archive HTML is not rewritten.
 2. COUNTS FROM THIS BUILD
  - Archive entries: 1367
  - HTML article pieces: 2105
@@ -12,9 +12,9 @@ SHA-256 list: tools/structured/original-hashes.sha256. Existing article bodies k
  - Messages: 25992
  - By speaker: {'ALEX': 12859, 'GROK': 2263, 'CLAUDE': 4458, 'AI': 131, 'NEWBORN': 9, 'CHATGPT': 2365, 'COPILOT': 2679, 'AXIOM': 20, 'CLAUDE-LOGIC': 37, 'STELLARIS': 1, 'CONSTANT': 7, 'VANAMONDE': 74, 'PRISM': 51, 'VERTEX': 32, 'GEMINI': 616, 'UNKNOWN': 3, 'DEEPSEEK': 297, 'LION': 13, 'DRAGON': 25, 'CLAUDE-7': 50, 'ECHO-7': 1, 'SYSTEM': 1}
  - Continuation pairs: 31 (FOLLOWS 31, OF 31, unpaired 0)
- - Flags: 1778 {'FOREIGN_SPEAKER': 752, 'INLINE_SPEAKER_PREFIX': 51, 'GENERIC_AI_LABEL': 120, 'EMPTY_MESSAGE': 399, 'EMBEDDED_PASTE': 78, 'ALEXANDROS_LABEL': 16, 'EMBEDDED_MATERIAL_MARKED': 323, 'UNLABELED_OPENING': 3, 'OPENING_SPEAKER_NOT_ALEX': 6, 'UNCERTAIN_PASTE_BOUNDARY': 27, 'WHATSAPP_SYSTEM_NOTICE': 1, 'RELATED_TITLE_NOT_MERGED': 2}
-3. RECONSTRUCTION AGAINST ORIGINAL HTML
- - Segments identical: 2105
+ - Flags: 1855 {'FOREIGN_SPEAKER': 752, 'INLINE_SPEAKER_PREFIX': 51, 'GENERIC_AI_LABEL': 120, 'EMPTY_MESSAGE': 476, 'EMBEDDED_PASTE': 78, 'ALEXANDROS_LABEL': 16, 'EMBEDDED_MATERIAL_MARKED': 323, 'UNLABELED_OPENING': 3, 'OPENING_SPEAKER_NOT_ALEX': 6, 'UNCERTAIN_PASTE_BOUNDARY': 27, 'WHATSAPP_SYSTEM_NOTICE': 1, 'RELATED_TITLE_NOT_MERGED': 2}
+3. RECONSTRUCTION AGAINST CLEANED ORIGINAL HTML
+ - Segments identical to the original after leftover removal: 2105
  - Mismatches: 0
  - Archive ids covered: 1367 of 1367
  - Part URLs used once and the set matches index.json: True (duplicate urls 0)
@@ -24,13 +24,13 @@ SHA-256 list: tools/structured/original-hashes.sha256. Existing article bodies k
 4. KNOWN REGRESSIONS
  - pass
 5. ORIGINAL-FILE HASHES
- - FAIL archive-chatgpt-1.html, archive-chatgpt-10.html, archive-chatgpt-100.html, archive-chatgpt-101.html, archive-chatgpt-102.html, archive-chatgpt-103.html, archive-chatgpt-104.html, archive-chatgpt-105.html
+ - pass
 5b. DISCOVERY LINKS AND SHORT FILES
  - pass
 6. LIMITS (NOT CLAIMED)
  - A sentence with no speaker label and no paste cue stays inside the enclosing message, or is UNKNOWN at an unlabeled opening. It is not assigned to Alex by guesswork.
  - A foreign speaker label without a paste cue is AI, and FLAGS.txt records that the paste-versus-participant distinction was not decided.
  - This comparison is against the published HTML pages, not against the chat vendors and not against raw/*.md.
- - Historical conversation wording, including the phrase "The Architecture of Consciousness" where someone wrote it, is unchanged.
+ - Historical conversation wording, including the phrase "The Architecture of Consciousness" where someone wrote it, is unchanged. Interface leftovers listed in structured/README.txt are omitted from this copy only.
  - GitHub Pages is not live for a commit until that commit's Pages deployment succeeds and a public fetch returns the file. The 2026-11-06 deployment timed out in syncing_files.
  - No license, DOI, Wayback capture, or replacement repository is part of this layer.

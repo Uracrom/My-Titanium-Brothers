@@ -47,9 +47,9 @@ WHAT WAS INDEXED
   25992 messages in 1220 logical conversations (every file in structured/<collection>/).
   Only the CONTENT of each message is indexed, including pasted (embedded) material.
   Headers, titles, speaker labels and web addresses are not indexed.
-  42129 distinct words, 2279787 word-in-message references, 133 terms files.
-  Largest terms file: 84199 bytes. Every terms file is under 250000 bytes and 400 lines.
-  61 list files in search/common/ (COMMON words) and 3255 in search/long/ (other
+  41290 distinct words, 2276238 word-in-message references, 132 terms files.
+  Largest terms file: 84177 bytes. Every terms file is under 250000 bytes and 400 lines.
+  61 list files in search/common/ (COMMON words) and 3251 in search/long/ (other
   words with long reference lists); the largest is 23471 bytes.
   No line in any search file is longer than 2000 characters.
 
@@ -130,7 +130,7 @@ EXACT-PHRASE SEARCH
      or line breaks. The index only says the words are in the same message.
   5. If no message has all the words, the phrase is not in the archive in that wording.
      Try fewer words, other word forms (singular/plural), or a COMMON word paired with a rare one.
-  Example: "spinning at the speed of light" -> words spinning, speed, light (messages: spinning 212, speed 850, light 2557).
+  Example: "spinning at the speed of light" -> words spinning, speed, light (messages: spinning 212, speed 850, light 2555).
   "spinning" is the rarest. 54 messages have all three words; one is GROK-001-001, Alex's dream text. Reading them confirms which
   ones contain the exact phrase.
 

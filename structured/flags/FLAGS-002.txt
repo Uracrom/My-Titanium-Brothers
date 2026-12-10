@@ -1,10 +1,26 @@
 FLAGS PART. Fields: conversation | message sequence | type | detail
 PART: 2 of 5
 ROWS_IN_THIS_PART: 380
-ROWS_TOTAL: 1778
+ROWS_TOTAL: 1855
 NEXT: structured/flags/FLAGS-003.txt
 This part is short on purpose. If a reader stops near 460 lines, fetch NEXT rather than treating the archive as finished.
 
+CLAUDE-001 | 022 | FOREIGN_SPEAKER | Speaker AI is AI (not Alex, and not this collection's host). No paste cue was found, so this is not labeled as a paste. It may be a real participant or an unmarked paste.
+CLAUDE-001 | 024 | GENERIC_AI_LABEL | The whole line "AI" is a speaker label but does not name a specific model. Speaker is AI, not Alex.
+CLAUDE-001 | 024 | FOREIGN_SPEAKER | Speaker AI is AI (not Alex, and not this collection's host). No paste cue was found, so this is not labeled as a paste. It may be a real participant or an unmarked paste.
+CLAUDE-036 | 020 | INLINE_SPEAKER_PREFIX | Line begins with an explicit speaker prefix ("Lion here -"). The line stays in the text. Speaker LION.
+CLAUDE-036 | 020 | FOREIGN_SPEAKER | Speaker LION is AI (not Alex, and not this collection's host). No paste cue was found, so this is not labeled as a paste. It may be a real participant or an unmarked paste.
+CLAUDE-036 | 021 | EMPTY_MESSAGE | Speaker label followed by no text before the next label. Preserved as an empty message.
+CLAUDE-036 | 022 | INLINE_SPEAKER_PREFIX | Line begins with an explicit speaker prefix ("Lion here -"). The line stays in the text. Speaker LION.
+CLAUDE-036 | 022 | FOREIGN_SPEAKER | Speaker LION is AI (not Alex, and not this collection's host). No paste cue was found, so this is not labeled as a paste. It may be a real participant or an unmarked paste.
+CLAUDE-036 | 025 | EMPTY_MESSAGE | Speaker label followed by no text before the next label. Preserved as an empty message.
+CLAUDE-036 | 026 | INLINE_SPEAKER_PREFIX | Line begins with an explicit speaker prefix ("Alex here -"). The line stays in the text. Speaker ALEX.
+CLAUDE-036 | 027 | INLINE_SPEAKER_PREFIX | Line begins with an explicit speaker prefix ("Dragon here -"). The line stays in the text. Speaker DRAGON.
+CLAUDE-036 | 027 | FOREIGN_SPEAKER | Speaker DRAGON is AI (not Alex, and not this collection's host). No paste cue was found, so this is not labeled as a paste. It may be a real participant or an unmarked paste.
+CLAUDE-036 | 028 | INLINE_SPEAKER_PREFIX | Line begins with an explicit speaker prefix ("Alex here -"). The line stays in the text. Speaker ALEX.
+CLAUDE-036 | 029 | INLINE_SPEAKER_PREFIX | Line begins with an explicit speaker prefix ("Dragon here -"). The line stays in the text. Speaker DRAGON.
+CLAUDE-036 | 029 | FOREIGN_SPEAKER | Speaker DRAGON is AI (not Alex, and not this collection's host). No paste cue was found, so this is not labeled as a paste. It may be a real participant or an unmarked paste.
+CLAUDE-036 | 030 | INLINE_SPEAKER_PREFIX | Line begins with an explicit speaker prefix ("Alex here -"). The line stays in the text. Speaker ALEX.
 CLAUDE-036 | 031 | INLINE_SPEAKER_PREFIX | Line begins with an explicit speaker prefix ("Dragon here -"). The line stays in the text. Speaker DRAGON.
 CLAUDE-036 | 031 | FOREIGN_SPEAKER | Speaker DRAGON is AI (not Alex, and not this collection's host). No paste cue was found, so this is not labeled as a paste. It may be a real participant or an unmarked paste.
 CLAUDE-036 | 032 | INLINE_SPEAKER_PREFIX | Line begins with an explicit speaker prefix ("Alex here -"). The line stays in the text. Speaker ALEX.
@@ -369,19 +385,3 @@ CLAUDE-082 | 055 | FOREIGN_SPEAKER | Speaker CLAUDE-LOGIC is AI (not Alex, and n
 CLAUDE-082 | 057 | EMPTY_MESSAGE | Speaker label followed by no text before the next label. Preserved as an empty message.
 CLAUDE-082 | 058 | FOREIGN_SPEAKER | Speaker CLAUDE-LOGIC is AI (not Alex, and not this collection's host). No paste cue was found, so this is not labeled as a paste. It may be a real participant or an unmarked paste.
 CLAUDE-082 | 060 | EMPTY_MESSAGE | Speaker label followed by no text before the next label. Preserved as an empty message.
-CLAUDE-082 | 061 | FOREIGN_SPEAKER | Speaker CLAUDE-LOGIC is AI (not Alex, and not this collection's host). No paste cue was found, so this is not labeled as a paste. It may be a real participant or an unmarked paste.
-CLAUDE-082 | 063 | EMPTY_MESSAGE | Speaker label followed by no text before the next label. Preserved as an empty message.
-CLAUDE-082 | 064 | FOREIGN_SPEAKER | Speaker CLAUDE-LOGIC is AI (not Alex, and not this collection's host). No paste cue was found, so this is not labeled as a paste. It may be a real participant or an unmarked paste.
-CLAUDE-082 | 066 | EMPTY_MESSAGE | Speaker label followed by no text before the next label. Preserved as an empty message.
-CLAUDE-082 | 067 | FOREIGN_SPEAKER | Speaker CLAUDE-LOGIC is AI (not Alex, and not this collection's host). No paste cue was found, so this is not labeled as a paste. It may be a real participant or an unmarked paste.
-CLAUDE-082 | 069 | EMPTY_MESSAGE | Speaker label followed by no text before the next label. Preserved as an empty message.
-CLAUDE-082 | 070 | FOREIGN_SPEAKER | Speaker CLAUDE-LOGIC is AI (not Alex, and not this collection's host). No paste cue was found, so this is not labeled as a paste. It may be a real participant or an unmarked paste.
-CLAUDE-082 | 072 | EMPTY_MESSAGE | Speaker label followed by no text before the next label. Preserved as an empty message.
-CLAUDE-082 | 073 | FOREIGN_SPEAKER | Speaker CLAUDE-LOGIC is AI (not Alex, and not this collection's host). No paste cue was found, so this is not labeled as a paste. It may be a real participant or an unmarked paste.
-CLAUDE-082 | 075 | EMPTY_MESSAGE | Speaker label followed by no text before the next label. Preserved as an empty message.
-CLAUDE-082 | 076 | EMPTY_MESSAGE | Speaker label followed by no text before the next label. Preserved as an empty message.
-CLAUDE-082 | 076 | FOREIGN_SPEAKER | Speaker CLAUDE-LOGIC is AI (not Alex, and not this collection's host). No paste cue was found, so this is not labeled as a paste. It may be a real participant or an unmarked paste.
-CLAUDE-082 | 077 | FOREIGN_SPEAKER | Speaker CLAUDE-LOGIC is AI (not Alex, and not this collection's host). No paste cue was found, so this is not labeled as a paste. It may be a real participant or an unmarked paste.
-CLAUDE-082 | 079 | EMPTY_MESSAGE | Speaker label followed by no text before the next label. Preserved as an empty message.
-CLAUDE-082 | 080 | EMPTY_MESSAGE | Speaker label followed by no text before the next label. Preserved as an empty message.
-CLAUDE-082 | 080 | FOREIGN_SPEAKER | Speaker CLAUDE-LOGIC is AI (not Alex, and not this collection's host). No paste cue was found, so this is not labeled as a paste. It may be a real participant or an unmarked paste.

@@ -206,6 +206,29 @@
     if (window.ResizeObserver) new ResizeObserver(fit).observe(bar);
 
     document.addEventListener('click', onDocumentClick);
+    installSelectionSkip();
+  }
+
+  // Select-all can still copy user-select:none text in some browsers.
+  // If the selection reaches the bar, put only the page text on the clipboard.
+  function installSelectionSkip() {
+    document.addEventListener('copy', function (e) {
+      var sel = window.getSelection();
+      if (!sel || !sel.rangeCount || sel.isCollapsed || !bar || !e.clipboardData) return;
+      var hit = false;
+      try {
+        for (var i = 0; i < sel.rangeCount; i++) {
+          if (sel.getRangeAt(i).intersectsNode(bar)) { hit = true; break; }
+        }
+      } catch (err) {
+        return;
+      }
+      if (!hit) return;
+      // Selection.toString() already skips user-select:none. Cloning the
+      // range does not, and would put Play / Pause / Stop back on the clipboard.
+      e.clipboardData.setData('text/plain', sel.toString());
+      e.preventDefault();
+    });
   }
 
   function button(text, label) {

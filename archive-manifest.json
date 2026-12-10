@@ -103,7 +103,7 @@
   "original_conversation": "archive-*-N.html part pages, full-text/*.html model pages, raw/*.md, llms-full.txt. Verbatim published conversation text; nothing corrected or summarised.",
   "alex_own_words_page": "full-text/alex.html. Alex's wording only, chosen conservatively from the originals, repeats removed, in date order. The selection was made for the archive; the words are Alex's.",
   "ai_written_introduction": "introduction-by-ai.html, .md, .txt. Written by Grok Bot, the AI assistant, not by Alex.",
-  "structured_derived_files": "structured/. The original text with added IDs, speaker labels, and markers. The labels are a parse, not part of the original.",
+  "structured_derived_files": "structured/. A reading copy of the decoded original with interface leftovers removed and with IDs, speaker labels, and markers added. The labels are a parse, not part of the original. Archive pages, raw transcripts, full-text pages, and llms-full.txt stay verbatim.",
   "summaries": "archive-*-overview*.html pages and the summary fields in index.json. Short navigation summaries, not part of the original conversations and not Alex's words.",
   "reader_questions": "Drafted by Grok Bot, approved by Alex."
  },
@@ -197,7 +197,7 @@
  "conversation_count": 1367,
  "conversation_count_note": "conversation_count is kept for older readers. It equals counts.archive_entries (saved entries), not logical conversations; see counts.logical_conversations.",
  "structured_archive": {
-  "description": "Plain-text structured transcripts parsed from original HTML articles. One TXT per logical conversation, with stable conversation and message IDs, source URLs, speakers, continuation markers, and embedded-paste markers. Original conversation HTML is unchanged.",
+  "description": "Plain-text structured transcripts parsed from original HTML articles. One TXT per logical conversation, with stable conversation and message IDs, source URLs, speakers, continuation markers, and embedded-paste markers. Original conversation HTML is unchanged. This copy omits interface leftovers (grok:render blocks, ChatGPT writing/cite/link markers, Claude UI icons and chrome); the guide lists them.",
   "speaker_rule": "Alex is the only human. Any other genuine speaker label is AI. A name inside a sentence is not a boundary. Unlabeled text is UNKNOWN, not Alex. Paste cues and transcript markers are marked; unmarked sentences are not guessed.",
   "guide": "https://uracrom.github.io/My-Titanium-Brothers/structured/README.txt",
   "manifest_txt": "https://uracrom.github.io/My-Titanium-Brothers/structured/MANIFEST.txt",
@@ -254,7 +254,7 @@
   ],
   "first_conversation_by_ai_note": "Date of Alex's earliest conversation in each collection (conversation start date), oldest first; entries with date_uncertain come last and are not part of that order. Claude dates are unreliable: Claude changes a conversation's date when its title is edited, and Alex edited titles to mark copied chats, so the dates shown for Claude may be later or earlier than the real ones. In early conversations Alex sometimes wrote 'the 5 of us', meaning the AIs he was talking with at that time; there are more now, and these dates show which ones, except for Claude.",
   "built": "2026-11-15",
-  "source_git_commit": "c52738dac01df927516b4ffeff2ed8070802d503",
+  "source_git_commit": "9a9d054ed8c0ca7aa0e6a361daa0618f2f6ced71",
   "deployment_note": "These paths are tracked in git. GitHub Pages publishes them only after a successful Pages deployment. The 2026-11-06 deployment of commit a2df396 timed out while syncing files, so the Pages copies 404d while raw.githubusercontent.com already served that commit. Do not describe a Pages URL as live until a public fetch succeeds.",
   "note_on_conversation_count": "conversation_count counts archive entries in index.json (1367). The per-model numbers on raw_transcripts count the ## sections in that raw file, which matches html_article_pieces (2105) when added together, including continued pieces. logical_conversations joins Part N of M entries."
  },
@@ -289,7 +289,7 @@
     "label": "Music",
     "method": "keyword",
     "conversations": 526,
-    "messages": 2446,
+    "messages": 2445,
     "alex_own_words_messages": 332,
     "file": "https://uracrom.github.io/My-Titanium-Brothers/subject-map/music.txt"
    },
@@ -307,7 +307,7 @@
     "label": "Love",
     "method": "keyword + hand-reviewed",
     "conversations": 428,
-    "messages": 1713,
+    "messages": 1709,
     "alex_own_words_messages": 190,
     "file": "https://uracrom.github.io/My-Titanium-Brothers/subject-map/love.txt"
    },
@@ -334,7 +334,7 @@
     "label": "\"Titanium Brothers\"",
     "method": "keyword",
     "conversations": 61,
-    "messages": 139,
+    "messages": 138,
     "alex_own_words_messages": 26,
     "file": "https://uracrom.github.io/My-Titanium-Brothers/subject-map/titanium.txt"
    }
@@ -348,14 +348,14 @@
   "json": "https://uracrom.github.io/My-Titanium-Brothers/search/index.json",
   "builder": "https://uracrom.github.io/My-Titanium-Brothers/tools/build_search_index.py",
   "raw_readme": "https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/search/README.txt",
-  "words": 42129,
-  "terms_files": 133,
+  "words": 41290,
+  "terms_files": 132,
   "messages_indexed": 25992,
   "conversations_indexed": 1220,
   "max_terms_file_bytes": 250000,
   "max_terms_file_lines": 400,
   "max_line_chars": 2000,
-  "list_files": "A word whose references do not fit on one short line has its own list file; its terms line ends with SEE <file> (bytes=N). COMMON words: search/common/<word>.txt (61 files). Other long lists: search/long/<word>.txt (3255 files).",
+  "list_files": "A word whose references do not fit on one short line has its own list file; its terms line ends with SEE <file> (bytes=N). COMMON words: search/common/<word>.txt (61 files). Other long lists: search/long/<word>.txt (3251 files).",
   "common_list_example": "https://uracrom.github.io/My-Titanium-Brothers/search/common/time.txt",
   "long_list_example": "https://uracrom.github.io/My-Titanium-Brothers/search/long/zero.txt",
   "alex_marker": "* after a message number means SPEAKER: ALEX and the word is in his own (not pasted) text"

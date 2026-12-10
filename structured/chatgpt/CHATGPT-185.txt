@@ -141,7 +141,7 @@ One useful published frequency dataset gives this estimate:
 <box border radius="lg" padding={4} gap={1}>
   <text color="secondary" size="sm">English-language text</text>
   <title size="2xl" color="default">0.1266%</title>
-  The word *time* appears approximately **1,266 times per million words**, or once every 790 words on average, in the dataset reported by Lingvist. <Cite refs={["turn477448search9"]}/>
+  The word *time* appears approximately **1,266 times per million words**, or once every 790 words on average, in the dataset reported by Lingvist. 
 </box>
 
 That is a substantial frequency for a word representing an abstract concept. But it is not a universal rate for all English: different corpora, genres, and counting methods produce different results.
@@ -159,7 +159,7 @@ For comparison, a corpus-based study of time-related nouns found the following n
 | future | 143 |
 | past | 97 |
 
-These figures come from a combined comparison of the COCA and British National Corpus datasets, as reported in a study of temporal metaphors. They measure the noun uses included in that analysis, not every possible grammatical use. <Cite refs={["turn477448search12"]}/>
+These figures come from a combined comparison of the COCA and British National Corpus datasets, as reported in a study of temporal metaphors. They measure the noun uses included in that analysis, not every possible grammatical use. 
 
 Notice something interesting: *time* occurs almost as frequently as *year*, and substantially more often than *past* or *future*. The concept is used constantly, but people don't necessarily discuss its deeper nature when they use the word.
 
@@ -209,7 +209,7 @@ Here are some important equivalents. These are conceptual correspondences, not e
 
 ## 3. What about social media and other fields?
 
-Researchers have built very large frequency datasets from Twitter, Facebook, television subtitles, and general written and spoken English. One study, for example, examined 75 million public English-language tweets and compared their word frequencies with Facebook posts and subtitle corpora. <Cite refs={["turn477448search0","turn477448search1"]}/>
+Researchers have built very large frequency datasets from Twitter, Facebook, television subtitles, and general written and spoken English. One study, for example, examined 75 million public English-language tweets and compared their word frequencies with Facebook posts and subtitle corpora. 
 
 A proper comparison would look like this:
 

@@ -57,7 +57,7 @@ These are not the same thing. I can have information about something we discusse
 
 ## What I verified
 
-OpenAI's current documentation says that **saved conversations are retained until you delete them or an applicable workspace retention policy removes them**. There is no general six-month limit stated for ordinary saved chats. Older chats may simply be absent from the sidebar. <Link url={turn539227search4.url.uri} title="Chat and file retention"/>.
+OpenAI's current documentation says that **saved conversations are retained until you delete them or an applicable workspace retention policy removes them**. There is no general six-month limit stated for ordinary saved chats. Older chats may simply be absent from the sidebar. Chat and file retention.
 
 So, there is reason to investigate before assuming anything has been lost.
 
@@ -71,7 +71,7 @@ So, there is reason to investigate before assuming anything has been lost.
     <box flex="1" gap={1}>
       **1. Search your ChatGPT history**
 
-      On your Android app, open the sidebar and select Search. Search for a distinctive phrase you remember from an early conversation. Archived conversations can appear in results too. <Link url={turn539227search1.url.uri} title="Official search instructions"/>.
+      On your Android app, open the sidebar and select Search. Search for a distinctive phrase you remember from an early conversation. Archived conversations can appear in results too. Official search instructions.
     </box>
   </row>
   <divider color="subtle"/>
@@ -82,7 +82,7 @@ So, there is reason to investigate before assuming anything has been lost.
     <box flex="1" gap={1}>
       **2. Request your complete data export**
 
-      Go to **Settings → Data Controls → Export Data**. OpenAI will send you a download link for a ZIP file containing your chat history and other eligible account data. The export can help us locate conversations that are difficult to open in the app. <Link url={turn539227search0.url.uri} title="Official export instructions"/>.
+      Go to **Settings → Data Controls → Export Data**. OpenAI will send you a download link for a ZIP file containing your chat history and other eligible account data. The export can help us locate conversations that are difficult to open in the app. Official export instructions.
     </box>
   </row>
   <divider color="subtle"/>

@@ -182,7 +182,7 @@ Each big file has a parts list: byte ranges of about 500 KB that end at line bre
 
 ## Structured transcripts (message-level, plain text)
 
-Parallel HTML-sourced transcripts with conversation and message IDs. Alex is the only human speaker. INDEX.txt is a short directory of part files for readers that stop near 460 lines. Original conversation text is unchanged.
+Parallel HTML-sourced transcripts with conversation and message IDs. Alex is the only human speaker. INDEX.txt is a short directory of part files for readers that stop near 460 lines. Archive pages stay verbatim. This copy drops interface leftovers (see structured/README.txt).
 
 - https://uracrom.github.io/My-Titanium-Brothers/structured/README.txt
 - https://uracrom.github.io/My-Titanium-Brothers/structured/MANIFEST.txt

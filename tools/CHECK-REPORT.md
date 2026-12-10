@@ -31,12 +31,12 @@ None.
 - Subject map: 24 files, 8 topics; line limits, NEXT chains, counts, IDs and 63 quotes agree.
 - The subject map files equal a fresh run of tools/build_subject_map.py (24 files).
 - Checked 32 SHA-256 checksums stated next to repository files.
-- Search index: 133 terms files, 42129 words; every file is listed, under 250000 bytes and 400 lines, and on the NEXT chain.
-- Search lines: 3453 search files, no line over 2000 characters; 3316 SEE pointers (61 COMMON words, all in search/common/) each resolve to a list file of the stated size, and every list file is named once.
-- The search index equals a fresh run of tools/build_search_index.py (3453 files).
+- Search index: 132 terms files, 41290 words; every file is listed, under 250000 bytes and 400 lines, and on the NEXT chain.
+- Search lines: 3448 search files, no line over 2000 characters; 3312 SEE pointers (61 COMMON words, all in search/common/) each resolve to a list file of the stated size, and every list file is named once.
+- The search index equals a fresh run of tools/build_search_index.py (3448 files).
 - Checked 2 worked search examples in the guides against the index.
 - Checked 8624 listed file sizes in the subject map and structured indexes (1220 index rows); every conversation link has its size, and every conversation file of 250000 bytes or more names its parts list.
 - First conversation dates for 7 AIs agree in ai.txt, README-for-AIs.md, structured/MANIFEST.txt and archive-manifest.json with the structured index; uncertain dates (Claude) are flagged and kept out of the order.
-- The large-file parts lists equal a fresh run of tools/build_large_file_parts.py (54 large files, 394 parts).
+- The large-file parts lists equal a fresh run of tools/build_large_file_parts.py (54 large files, 393 parts).
 
 Approximate sizes such as "about 39.7 MB" or "about 3 KB" are notes, not exact byte claims, so they were not compared.

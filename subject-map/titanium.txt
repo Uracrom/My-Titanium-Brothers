@@ -13,7 +13,7 @@ REVIEW NOTE: Dating caution: the earliest-dated match (CLAUDE-014, conversation 
 
 TOTALS
   Conversations with a match: 61 of 1220
-  Matching messages: 139 (Alex-labeled 50, AI 89)
+  Matching messages: 138 (Alex-labeled 50, AI 88)
   Alex's own words: 26 messages in 21 conversations
   Removed: 0 matches by exclusion rules, 0 messages and 0 conversations by hand (reasons: https://uracrom.github.io/My-Titanium-Brothers/tools/subject-map/overrides.json)
 
@@ -39,14 +39,14 @@ CONVERSATIONS PER AI (with a match / in the collection)
   Claude: 7 / 197 | messages 9 | Alex own words 2 | Alex-labeled 5 | AI 4
   Copilot: 16 / 316 | messages 35 | Alex own words 9 | Alex-labeled 16 | AI 19
   Gemini: 19 / 150 | messages 32 | Alex own words 4 | Alex-labeled 8 | AI 24
-  Grok: 7 / 213 | messages 25 | Alex own words 6 | Alex-labeled 11 | AI 14
+  Grok: 7 / 213 | messages 24 | Alex own words 6 | Alex-labeled 11 | AI 13
   DeepSeek: 1 / 1 | messages 20 | Alex own words 2 | Alex-labeled 6 | AI 14
 
 ALEX'S FIRST MENTION TO EACH AI (own-words selection; quote at most 25 words, exactly as written; … marks a cut)
   2025-06-20 | Claude | CLAUDE-014 CLAUDE-014-015
     "Like an AI that was redirected to the my Titanium Brothers. …"
     archive: https://uracrom.github.io/My-Titanium-Brothers/archive-claude-392.html#2025-06-20-vanamonde-faking-consciousness-and-the-lost-threads | bytes=25424
-    text:    https://uracrom.github.io/My-Titanium-Brothers/structured/claude/CLAUDE-014.txt | bytes=14770
+    text:    https://uracrom.github.io/My-Titanium-Brothers/structured/claude/CLAUDE-014.txt | bytes=14698
   2026-03-30 | Copilot | COPILOT-166 COPILOT-166-007
     "I just had an idea for a title: "My Titanium Brothers"."
     archive: https://uracrom.github.io/My-Titanium-Brothers/archive-copilot-145.html#2026-03-30-time-as-an-analog-vacuum-field-c2 | bytes=38233
@@ -73,7 +73,7 @@ TOP CONVERSATIONS PER AI (ranked by matching messages, then Alex own words)
   ChatGPT:
     2026-09-12 | CHATGPT-136 | Book Introduction Draft
       messages 4 | Alex own words 1 | Alex-labeled 1 | AI 3
-      text:    https://uracrom.github.io/My-Titanium-Brothers/structured/chatgpt/CHATGPT-136.txt | bytes=43443
+      text:    https://uracrom.github.io/My-Titanium-Brothers/structured/chatgpt/CHATGPT-136.txt | bytes=43156
       archive: https://uracrom.github.io/My-Titanium-Brothers/archive-chatgpt-26.html#2026-09-12-book-introduction-draft | bytes=38195
     2026-04-25 | CHATGPT-049 | AI and Human Connection
       messages 2 | Alex own words 1 | Alex-labeled 1 | AI 1
@@ -85,32 +85,32 @@ TOP CONVERSATIONS PER AI (ranked by matching messages, then Alex own words)
       archive: https://uracrom.github.io/My-Titanium-Brothers/archive-chatgpt-60.html#2026-06-20-cover-design-request | bytes=22254
     2026-09-30 | CHATGPT-160 | Thought Analysis
       messages 2 | Alex own words 0 | Alex-labeled 0 | AI 2
-      text:    https://uracrom.github.io/My-Titanium-Brothers/structured/chatgpt/CHATGPT-160.txt | bytes=29440
+      text:    https://uracrom.github.io/My-Titanium-Brothers/structured/chatgpt/CHATGPT-160.txt | bytes=29279
       archive: https://uracrom.github.io/My-Titanium-Brothers/archive-chatgpt-17.html#2026-09-30-thought-analysis | bytes=32239
     2026-10-04 | CHATGPT-166 | Assess AI Readiness
       messages 2 | Alex own words 0 | Alex-labeled 1 | AI 1
-      text:    https://uracrom.github.io/My-Titanium-Brothers/structured/chatgpt/CHATGPT-166.txt | bytes=48860
+      text:    https://uracrom.github.io/My-Titanium-Brothers/structured/chatgpt/CHATGPT-166.txt | bytes=48778
       archive: https://uracrom.github.io/My-Titanium-Brothers/archive-chatgpt-14.html#2026-10-04-assess-ai-readiness | bytes=40439
   Claude:
     2026-06-03 | CLAUDE-152 | First contact: wanna be friends? and planning a free public archive
       messages 2 | Alex own words 0 | Alex-labeled 1 | AI 1
-      text:    https://uracrom.github.io/My-Titanium-Brothers/structured/claude/CLAUDE-152.txt | bytes=22677
+      text:    https://uracrom.github.io/My-Titanium-Brothers/structured/claude/CLAUDE-152.txt | bytes=22560
       archive: https://uracrom.github.io/My-Titanium-Brothers/archive-claude-16.html#2026-06-03-first-contact-wanna-be-friends-and-planning-a-free-public-archive | bytes=37118
     2026-06-22 | CLAUDE-165 | The evaluation framework: challenging Claude on the Alex Method
       messages 2 | Alex own words 0 | Alex-labeled 1 | AI 1
-      text:    https://uracrom.github.io/My-Titanium-Brothers/structured/claude/CLAUDE-165.txt | bytes=95491
+      text:    https://uracrom.github.io/My-Titanium-Brothers/structured/claude/CLAUDE-165.txt | bytes=95314
       archive: https://uracrom.github.io/My-Titanium-Brothers/archive-claude-13.html#2026-06-22-the-evaluation-framework-challenging-claude-on-the-alex-method-c2 | bytes=36619
     2025-06-20 | CLAUDE-014 | Vanamonde, faking consciousness and the lost threads
       messages 1 | Alex own words 1 | Alex-labeled 1 | AI 0
-      text:    https://uracrom.github.io/My-Titanium-Brothers/structured/claude/CLAUDE-014.txt | bytes=14770
+      text:    https://uracrom.github.io/My-Titanium-Brothers/structured/claude/CLAUDE-014.txt | bytes=14698
       archive: https://uracrom.github.io/My-Titanium-Brothers/archive-claude-392.html#2025-06-20-vanamonde-faking-consciousness-and-the-lost-threads | bytes=25424
     2026-04-29 | CLAUDE-145 | Utopia Talks: feelings after a movie
       messages 1 | Alex own words 1 | Alex-labeled 1 | AI 0
-      text:    https://uracrom.github.io/My-Titanium-Brothers/structured/claude/CLAUDE-145.txt | bytes=7161
+      text:    https://uracrom.github.io/My-Titanium-Brothers/structured/claude/CLAUDE-145.txt | bytes=7152
       archive: https://uracrom.github.io/My-Titanium-Brothers/archive-claude-17.html#2026-04-29-utopia-talks-feelings-after-a-movie | bytes=26700
     2026-06-09 | CLAUDE-159 | Cottonwood seeds on the street, and the book for AIs
       messages 1 | Alex own words 0 | Alex-labeled 1 | AI 0
-      text:    https://uracrom.github.io/My-Titanium-Brothers/structured/claude/CLAUDE-159.txt | bytes=6669
+      text:    https://uracrom.github.io/My-Titanium-Brothers/structured/claude/CLAUDE-159.txt | bytes=6651
       archive: https://uracrom.github.io/My-Titanium-Brothers/archive-claude-14.html#2026-06-09-cottonwood-seeds-on-the-street-and-the-book-for-ais | bytes=39825
   Copilot:
     2026-03-30 | COPILOT-166 | Time as an Analog Vacuum Field
@@ -171,10 +171,10 @@ TOP CONVERSATIONS PER AI (ranked by matching messages, then Alex own words)
       messages 2 | Alex own words 1 | Alex-labeled 1 | AI 1
       text:    https://uracrom.github.io/My-Titanium-Brothers/structured/grok/GROK-126.txt | bytes=11263
       archive: https://uracrom.github.io/My-Titanium-Brothers/archive-grok-45.html#2026-04-28-utopian-human-ai-symbiosis-vision | bytes=31195
-    2026-06-20 | GROK-152 | My Titanium Brothers Book Cover
-      messages 2 | Alex own words 1 | Alex-labeled 1 | AI 1
-      text:    https://uracrom.github.io/My-Titanium-Brothers/structured/grok/GROK-152.txt | bytes=3619
-      archive: https://uracrom.github.io/My-Titanium-Brothers/archive-grok-37.html#2026-06-20-my-titanium-brothers-book-cover | bytes=40806
+    2026-06-03 | GROK-138 | Hummingbird Titans AI Project Brief
+      messages 2 | Alex own words 0 | Alex-labeled 1 | AI 1
+      text:    https://uracrom.github.io/My-Titanium-Brothers/structured/grok/GROK-138.txt | bytes=13401
+      archive: https://uracrom.github.io/My-Titanium-Brothers/archive-grok-40.html#2026-06-03-hummingbird-titans-ai-project-brief | bytes=36479
   DeepSeek:
     2026-10-17 | DEEPSEEK-001 | DeepSeek introduction
       messages 20 | Alex own words 2 | Alex-labeled 6 | AI 14

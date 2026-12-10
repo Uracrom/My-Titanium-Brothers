@@ -5,6 +5,10 @@
 #read-aloud-bar,
 #read-aloud-bar * {
   box-sizing: border-box;
+  /* The bar is injected as text nodes (Play, Pause, Stop, Speed).
+     Keep those labels out of a selection of the page text. */
+  -webkit-user-select: none;
+  user-select: none;
 }
 
 #read-aloud-bar {
