@@ -163,8 +163,30 @@ def message_blocks(path):
     return blocks
 
 
+def check_claude_001_date(errors):
+    """CLAUDE-001 keeps its number and anchors, and shows the corrected date."""
+    path = os.path.join(ROOT, 'structured/claude/CLAUDE-001.txt')
+    text = open(path, encoding='utf-8').read()
+    if not text.startswith('CONVERSATION: CLAUDE-001\n'):
+        errors.append('CLAUDE-001 conversation id changed')
+    if 'DATE: 2025-07-01\n' not in text:
+        errors.append('CLAUDE-001 DATE is not 2025-07-01')
+    if 'DATE=2025-07-01' not in text:
+        errors.append('CLAUDE-001 SOURCE_ENTRY date is not 2025-07-01')
+    if 'DATE: 2024-07-01' in text or 'DATE=2024-07-01' in text:
+        errors.append('CLAUDE-001 still shows 2024-07-01')
+    anchor = 'archive-claude-409.html#2024-07-01-intelligence-as-a-temporal-sense'
+    if anchor not in text or anchor + '-c2' not in text:
+        errors.append('CLAUDE-001 anchor was rewritten')
+    if 'NKQjMuPa1Ju5e9OgFvQ8' not in text:
+        errors.append('CLAUDE-001 original id missing')
+    if 'I was thinking that maybe I don’t need to code' not in text:
+        errors.append('CLAUDE-001 conversation text missing')
+
+
 def check_regressions():
     errors = []
+    check_claude_001_date(errors)
     grok118 = message_blocks(os.path.join(ROOT, 'structured/grok/GROK-118.txt'))
     ask = [b for b in grok118 if any(line.startswith('I asked Copilot to gather everything we talked about logic') for line in b[1])]
     if len(ask) != 1 or ask[0][0]['SPEAKER'] != 'ALEX':
@@ -313,7 +335,7 @@ def main():
     lines = [
         'STRUCTURED ARCHIVE BUILD REPORT - %s' % stats['built'],
         'Source git commit recorded at build: %s' % stats['commit'],
-        'SHA-256 list: tools/structured/original-hashes.sha256. Existing article bodies keep their hashes. The 2026-11-15 Copilot addition appended new pages and updated only the hashes of the files that addition changed.',
+        'SHA-256 list: tools/structured/original-hashes.sha256. Existing article bodies keep their hashes. The 2026-11-15 Copilot addition appended new pages and updated only the hashes of the files that addition changed. The 2026-12-09 CLAUDE-001 correction changed the displayed date 2024-07-01 to 2025-07-01 in the hashed files that show it, and updated those hashes. Conversation text was not changed. Anchor ids were not changed.',
         '',
         '1. PARALLEL LAYER',
         ' - structured/ holds README.txt, MANIFEST.txt, INDEX.txt, index/INDEX-*.txt, SPEAKERS.txt, FLAGS.txt, flags/FLAGS-*.txt, REPORT.txt, and one TXT per logical conversation.',

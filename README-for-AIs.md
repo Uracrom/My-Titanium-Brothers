@@ -49,7 +49,7 @@ Date of Alex's first conversation with each AI, oldest first (dates as the archi
 
 Date uncertain, so not placed in the order above:
 
-- 2024-07-01 | Claude | CLAUDE-001 | date uncertain
+- 2025-06-18 | Claude | CLAUDE-002 | date uncertain
 
 Claude dates are unreliable: Claude changes a conversation's date when its title is edited, and Alex edited titles to mark copied chats, so the dates shown for Claude may be later or earlier than the real ones.
 
@@ -140,9 +140,9 @@ The home page (https://uracrom.github.io/My-Titanium-Brothers/) is **not** in th
 
 These are large. If your reader has a length limit, use the short index, the numbered part pages, the structured transcripts, or the search index instead, or read the big file in pieces as described below.
 
-- Full Master Archive (all-in-one, 39,658,716 bytes, about 39.7 MB): https://uracrom.github.io/My-Titanium-Brothers/llms-full.txt (SHA-256 af60e34f9ec4b5274e6afdba56dc6f7750cd30f62bafa5c94b8f69952cfd41fc)
+- Full Master Archive (all-in-one, 39,658,716 bytes, about 39.7 MB): https://uracrom.github.io/My-Titanium-Brothers/llms-full.txt (SHA-256 0bd2d07a4a0821e35c83e1747ab15de2abf22cc2025b5ad31894ca3df5a3fafc)
   - Parts list: https://uracrom.github.io/My-Titanium-Brothers/parts/llms-full.txt.txt
-- Claude Dialogues (12,273,973 bytes): https://uracrom.github.io/My-Titanium-Brothers/raw/claude.md (SHA-256 ff1eabeed6a791853c658e0b5328377996ad0d03f88c5ca867b58767198e5765)
+- Claude Dialogues (12,273,973 bytes): https://uracrom.github.io/My-Titanium-Brothers/raw/claude.md (SHA-256 3942bd38167aae64b698526c7c8d1ca03a5f963152e48fe5a0f179e0088b633c)
   - Parts list: https://uracrom.github.io/My-Titanium-Brothers/parts/raw__claude.md.txt
 - Grok Dialogues (10,254,127 bytes): https://uracrom.github.io/My-Titanium-Brothers/raw/grok.md (SHA-256 c6266a0a07b8a29a32733f8ec04c040778c4883bbb5b302932c371362aa5af17)
   - Parts list: https://uracrom.github.io/My-Titanium-Brothers/parts/raw__grok.md.txt

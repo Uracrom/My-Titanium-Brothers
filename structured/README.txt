@@ -1,5 +1,5 @@
 MY TITANIUM BROTHERS - STRUCTURED TRANSCRIPTS (AI-READABLE LAYER)
-Built 2026-11-15 from the original HTML archive articles (git 21df0907fb198104ea83ea891096d8b370510fa6).
+Built 2026-11-15 from the original HTML archive articles (git c52738dac01df927516b4ffeff2ed8070802d503).
 
 WHAT THIS IS
 This folder is an additional, parallel copy of the conversations in plain UTF-8 text.
@@ -38,6 +38,8 @@ Collections: grok, claude, chatgpt, chatgpt-whatsapp, copilot, deepseek, gemini.
 IDS
   Conversation ID: PREFIX-NNN, oldest first inside each collection (date, then title, then original id).
   Copilot is pinned instead of re-sorted: COPILOT-001 through COPILOT-050 keep the numbers already published. COPILOT-051 through COPILOT-316 are the 2026-11-15 addition, in real chat-start order.
+  Claude is pinned the same way, in tools/structured/claude-ids.json, so a date correction does not renumber the collection. CLAUDE-001 stays CLAUDE-001.
+  CLAUDE-001 ("Intelligence as a temporal sense", original id NKQjMuPa1Ju5e9OgFvQ8) is dated 2025-07-01. The year 2024 was a typo. Its page anchors still contain 2024-07-01 so existing links keep working. tools/structured/build.py DATE_OVERRIDES applies this date when index.json still has the Firestore value 2024-07-01. The Firestore record itself is unchanged from this build.
   Prefixes: GROK, CLAUDE, CHATGPT, CHATGPT-WHATSAPP, COPILOT, DEEPSEEK, GEMINI.
   Message ID: CONVERSATION-NNN in original order. SEQUENCE is that number.
   A message split across original pages has block IDs like CLAUDE-025-014-A and -B.

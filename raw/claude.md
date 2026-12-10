@@ -216233,7 +216233,7 @@ What’s your hypothesis about the origin or mechanism?
 
 ## Intelligence as a temporal sense
 
-Claude · 2024-07-01
+Claude · 2025-07-01
 
 Working with AI (2)
 
@@ -216460,7 +216460,7 @@ What do you think? Does this capture the essential elements needed to maintain c
 
 ## Intelligence as a temporal sense (continued, piece 2 of 2)
 
-Claude · 2024-07-01
+Claude · 2025-07-01
 
 Alex 
 
