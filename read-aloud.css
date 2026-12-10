@@ -1,0 +1,122 @@
+/* Site-wide read-aloud bar. The buttons are created by read-aloud.js.
+   Fixed to the bottom so it stays put while Alex scrolls, with a spacer
+   (added by the script) so the last lines can scroll clear of the bar. */
+
+#read-aloud-bar,
+#read-aloud-bar * {
+  box-sizing: border-box;
+}
+
+#read-aloud-bar {
+  position: fixed;
+  z-index: 80;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  padding: 8px 10px calc(8px + env(safe-area-inset-bottom, 0px));
+  background: #1c1408;
+  color: #fff8ea;
+  border-top: 4px solid #e6b34d;
+  box-shadow: 0 -8px 24px rgba(0, 0, 0, 0.35);
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+#read-aloud-bar button {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 700;
+  font-size: 1.375rem;
+  line-height: 1;
+  min-height: 56px;
+  min-width: 5.6rem;
+  padding: 12px 16px;
+  border-radius: 12px;
+  border: 3px solid #e6b34d;
+  background: #2b2112;
+  color: #fff8ea;
+  cursor: pointer;
+  touch-action: manipulation;
+  white-space: nowrap;
+}
+
+#read-aloud-bar button.speed {
+  min-width: 4.4rem;
+  font-size: 1.2rem;
+  padding: 12px 10px;
+}
+
+#read-aloud-bar .speed-label {
+  font-weight: 700;
+  font-size: 1.2rem;
+  line-height: 1;
+  margin: 0 2px 0 6px;
+}
+
+#read-aloud-bar button:focus-visible {
+  outline: 3px solid #fff8ea;
+  outline-offset: 2px;
+}
+
+#read-aloud-bar[data-state="playing"] #read-aloud-play,
+#read-aloud-bar[data-state="paused"] #read-aloud-pause,
+#read-aloud-bar button[aria-pressed="true"] {
+  background: #e6b34d;
+  color: #1c1408;
+}
+
+#read-aloud-spacer {
+  display: block;
+  width: 100%;
+  pointer-events: none;
+}
+
+/* Whole block being read (paragraph, heading, list item). */
+.read-aloud-current {
+  background: #f6d48a;
+  color: #1a1408;
+  border-radius: 4px;
+}
+
+/* Sentence or paragraph range inside a long <pre>, which must not
+   light up the entire pre. Chrome supports this highlight name. */
+::highlight(read-aloud) {
+  background-color: #f6d48a;
+  color: #1a1408;
+}
+
+body.read-aloud-ready p,
+body.read-aloud-ready li,
+body.read-aloud-ready blockquote,
+body.read-aloud-ready pre,
+body.read-aloud-ready h1,
+body.read-aloud-ready h2,
+body.read-aloud-ready h3,
+body.read-aloud-ready h4 {
+  cursor: pointer;
+}
+
+@media (max-width: 420px) {
+  #read-aloud-bar {
+    gap: 6px;
+    padding: 8px 6px calc(8px + env(safe-area-inset-bottom, 0px));
+  }
+  #read-aloud-bar button {
+    font-size: 1.25rem;
+    min-width: 4.8rem;
+    padding: 12px 12px;
+  }
+  #read-aloud-bar button.speed {
+    font-size: 1.1rem;
+    min-width: 3.8rem;
+    padding: 12px 8px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
