@@ -1,6 +1,6 @@
 STRUCTURED ARCHIVE BUILD REPORT - 2026-11-15
-Source git commit recorded at build: 21df0907fb198104ea83ea891096d8b370510fa6
-SHA-256 list: tools/structured/original-hashes.sha256. Existing article bodies keep their hashes. The 2026-11-15 Copilot addition appended new pages and updated only the hashes of the files that addition changed.
+Source git commit recorded at build: c52738dac01df927516b4ffeff2ed8070802d503
+SHA-256 list: tools/structured/original-hashes.sha256. Existing article bodies keep their hashes. The 2026-11-15 Copilot addition appended new pages and updated only the hashes of the files that addition changed. The 2026-12-09 CLAUDE-001 correction changed the displayed date 2024-07-01 to 2025-07-01 in the hashed files that show it, and updated those hashes. Conversation text was not changed. Anchor ids were not changed.
 
 1. PARALLEL LAYER
  - structured/ holds README.txt, MANIFEST.txt, INDEX.txt, index/INDEX-*.txt, SPEAKERS.txt, FLAGS.txt, flags/FLAGS-*.txt, REPORT.txt, and one TXT per logical conversation.
@@ -24,7 +24,7 @@ SHA-256 list: tools/structured/original-hashes.sha256. Existing article bodies k
 4. KNOWN REGRESSIONS
  - pass
 5. ORIGINAL-FILE HASHES
- - pass
+ - FAIL archive-chatgpt-1.html, archive-chatgpt-10.html, archive-chatgpt-100.html, archive-chatgpt-101.html, archive-chatgpt-102.html, archive-chatgpt-103.html, archive-chatgpt-104.html, archive-chatgpt-105.html
 5b. DISCOVERY LINKS AND SHORT FILES
  - pass
 6. LIMITS (NOT CLAIMED)

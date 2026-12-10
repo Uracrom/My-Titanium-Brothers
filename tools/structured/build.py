@@ -117,6 +117,55 @@ def git_head():
             return 'unknown'
 
 
+# Displayed-date corrections applied when conversations are read from index.json.
+# Firestore is still the live database. Its public rules are create-only, so this
+# checkout cannot update a record, and a later import that copies Firestore dates
+# back into index.json would otherwise restore the wrong year. This map is the
+# durable correction for the static site. It replaces the date string only.
+# It does not rewrite anchor ids, part URLs, or conversation text.
+# Approved by Alex on 2026-12-09 (pt641u): CLAUDE-001, "Intelligence as a temporal
+# sense", original id NKQjMuPa1Ju5e9OgFvQ8. The year 2024 is a typo. The Claude
+# chat and its skipped duplicate export are both 2025-07-01. Alex did not use Claude in 2024.
+DATE_OVERRIDES = {
+    'NKQjMuPa1Ju5e9OgFvQ8': '2025-07-01',
+}
+
+
+def apply_date_overrides(conversations):
+    """Replace overridden dates in memory. Part URLs, including their anchors, stay as stored."""
+    for entry in conversations:
+        corrected = DATE_OVERRIDES.get(entry.get('id'))
+        if corrected:
+            entry['date'] = corrected
+    return conversations
+
+
+def persist_date_overrides():
+    """Write overridden dates back into index.json without reformatting the file.
+
+    A Firestore import can put the old year back into the date field. The next
+    structured build puts the corrected year back. Anchor ids inside part URLs
+    are not part of the date field and are left unchanged. If this write changes
+    index.json, tools/structured/original-hashes.sha256 must be updated: the
+    change is a date correction, not a conversation-text edit.
+    """
+    path = os.path.join(ROOT, 'index.json')
+    text = open(path, encoding='utf-8').read()
+    new = text
+    for oid, corrected in DATE_OVERRIDES.items():
+        pattern = re.compile(
+            r'("id": "%s",\r?\n(?:.*\r?\n){0,8}?[ \t]*"date": ")(\d{4}-\d{2}-\d{2})(")' % re.escape(oid)
+        )
+        match = pattern.search(new)
+        if not match:
+            raise SystemExit('index.json has no date field near id %s' % oid)
+        if match.group(2) != corrected:
+            new = new[:match.start(2)] + corrected + new[match.end(2):]
+    if new != text:
+        with open(path, 'w', encoding='utf-8', newline='\n') as handle:
+            handle.write(new)
+
+
 # Collections whose conversation dates are not reliable. The dates are kept exactly as the archive has them
 # (nothing is estimated); lists of first dates mark them as uncertain and keep them out of the date order.
 UNCERTAIN_DATES = {
@@ -389,6 +438,7 @@ def group_conversations(conv):
     for item in logical:
         by[item['col']].append(item)
     pins = None
+    claude_pins = None
     for col, items in by.items():
         items.sort(key=lambda item: (item['date'], item['title'], item['entries'][0]['id']))
         if col == 'copilot':
@@ -407,6 +457,24 @@ def group_conversations(conv):
                     raise SystemExit('duplicate pinned copilot id: ' + cid)
                 seen.add(cid)
                 item['cid'] = cid
+        elif col == 'claude':
+            # Published CLAUDE numbers stay put. Dating CLAUDE-001 as 2025-07-01
+            # would otherwise renumber it, because ids are assigned from the date sort.
+            if claude_pins is None:
+                pin_path = os.path.join(os.path.dirname(__file__), 'claude-ids.json')
+                claude_pins = json.load(open(pin_path, encoding='utf-8'))
+            seen = set()
+            for item in items:
+                oid = item['entries'][0]['id']
+                if oid not in claude_pins:
+                    raise SystemExit('claude entry has no pinned id: %s %s' % (oid, item['title']))
+                cid = claude_pins[oid]
+                if cid in seen:
+                    raise SystemExit('duplicate pinned claude id: ' + cid)
+                seen.add(cid)
+                item['cid'] = cid
+            if claude_pins.get('NKQjMuPa1Ju5e9OgFvQ8') != 'CLAUDE-001':
+                raise SystemExit('claude-ids.json must keep NKQjMuPa1Ju5e9OgFvQ8 as CLAUDE-001')
         else:
             for i, item in enumerate(items, 1):
                 item['cid'] = '%s-%03d' % (PREFIX[col], i)
@@ -574,6 +642,8 @@ Collections: grok, claude, chatgpt, chatgpt-whatsapp, copilot, deepseek, gemini.
 IDS
   Conversation ID: PREFIX-NNN, oldest first inside each collection (date, then title, then original id).
   Copilot is pinned instead of re-sorted: COPILOT-001 through COPILOT-050 keep the numbers already published. COPILOT-051 through COPILOT-316 are the 2026-11-15 addition, in real chat-start order.
+  Claude is pinned the same way, in tools/structured/claude-ids.json, so a date correction does not renumber the collection. CLAUDE-001 stays CLAUDE-001.
+  CLAUDE-001 ("Intelligence as a temporal sense", original id NKQjMuPa1Ju5e9OgFvQ8) is dated 2025-07-01. The year 2024 was a typo. Its page anchors still contain 2024-07-01 so existing links keep working. tools/structured/build.py DATE_OVERRIDES applies this date when index.json still has the Firestore value 2024-07-01. The Firestore record itself is unchanged from this build.
   Prefixes: GROK, CLAUDE, CHATGPT, CHATGPT-WHATSAPP, COPILOT, DEEPSEEK, GEMINI.
   Message ID: CONVERSATION-NNN in original order. SEQUENCE is that number.
   A message split across original pages has block IDs like CLAUDE-025-014-A and -B.
@@ -730,7 +800,9 @@ def build():
                 if fn.endswith('.txt'):
                     os.remove(os.path.join(path, fn))
     article = load_articles()
+    persist_date_overrides()
     conv = json.load(open(os.path.join(ROOT, 'index.json'), encoding='utf-8'))['conversations']
+    apply_date_overrides(conv)
     by, logical, _group_flags = group_conversations(conv)
     spk = collections.Counter()
     labelraw = collections.Counter()

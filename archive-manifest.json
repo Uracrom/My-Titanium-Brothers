@@ -45,13 +45,13 @@
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/llms-full.txt",
    "bytes": 39658716,
-   "sha256": "af60e34f9ec4b5274e6afdba56dc6f7750cd30f62bafa5c94b8f69952cfd41fc",
+   "sha256": "0bd2d07a4a0821e35c83e1747ab15de2abf22cc2025b5ad31894ca3df5a3fafc",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/llms-full.txt.txt"
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/claude.md",
    "bytes": 12273973,
-   "sha256": "ff1eabeed6a791853c658e0b5328377996ad0d03f88c5ca867b58767198e5765",
+   "sha256": "3942bd38167aae64b698526c7c8d1ca03a5f963152e48fe5a0f179e0088b633c",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/raw__claude.md.txt"
   },
   {
@@ -246,15 +246,15 @@
    },
    {
     "ai": "Claude",
-    "date": "2024-07-01",
-    "conversation": "CLAUDE-001",
+    "date": "2025-06-18",
+    "conversation": "CLAUDE-002",
     "date_uncertain": true,
     "date_note": "Claude dates are unreliable: Claude changes a conversation's date when its title is edited, and Alex edited titles to mark copied chats, so the dates shown for Claude may be later or earlier than the real ones."
    }
   ],
   "first_conversation_by_ai_note": "Date of Alex's earliest conversation in each collection (conversation start date), oldest first; entries with date_uncertain come last and are not part of that order. Claude dates are unreliable: Claude changes a conversation's date when its title is edited, and Alex edited titles to mark copied chats, so the dates shown for Claude may be later or earlier than the real ones. In early conversations Alex sometimes wrote 'the 5 of us', meaning the AIs he was talking with at that time; there are more now, and these dates show which ones, except for Claude.",
   "built": "2026-11-15",
-  "source_git_commit": "21df0907fb198104ea83ea891096d8b370510fa6",
+  "source_git_commit": "c52738dac01df927516b4ffeff2ed8070802d503",
   "deployment_note": "These paths are tracked in git. GitHub Pages publishes them only after a successful Pages deployment. The 2026-11-06 deployment of commit a2df396 timed out while syncing files, so the Pages copies 404d while raw.githubusercontent.com already served that commit. Do not describe a Pages URL as live until a public fetch succeeds.",
   "note_on_conversation_count": "conversation_count counts archive entries in index.json (1367). The per-model numbers on raw_transcripts count the ## sections in that raw file, which matches html_article_pieces (2105) when added together, including continued pieces. logical_conversations joins Part N of M entries."
  },

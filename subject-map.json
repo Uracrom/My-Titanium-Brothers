@@ -48344,15 +48344,15 @@
    },
    "plain_word_messages": null,
    "first_match_any_speaker": {
-    "date": "2024-07-01",
-    "ai": "Claude",
-    "conversation": "CLAUDE-001",
-    "message": "CLAUDE-001-014",
-    "speaker": "AI",
-    "archive": "https://uracrom.github.io/My-Titanium-Brothers/archive-claude-409.html#2024-07-01-intelligence-as-a-temporal-sense",
-    "archive_bytes": 39076,
-    "text": "https://uracrom.github.io/My-Titanium-Brothers/structured/claude/CLAUDE-001.txt",
-    "text_bytes": 45141
+    "date": "2025-05-20",
+    "ai": "ChatGPT (WhatsApp)",
+    "conversation": "CHATGPT-WHATSAPP-006",
+    "message": "CHATGPT-WHATSAPP-006-026",
+    "speaker": "CHATGPT",
+    "archive": "https://uracrom.github.io/My-Titanium-Brothers/archive-chatgpt-whatsapp-47.html#2025-05-20-summarizing-an-author-s-books",
+    "archive_bytes": 38594,
+    "text": "https://uracrom.github.io/My-Titanium-Brothers/structured/chatgpt-whatsapp/CHATGPT-WHATSAPP-006.txt",
+    "text_bytes": 113617
    },
    "first_in_alex_own_words": {
     "date": "2025-06-18",
@@ -48588,10 +48588,9 @@
     }
    },
    "conversations_by_start_month": {
-    "2024-07": 1,
     "2025-05": 1,
     "2025-06": 35,
-    "2025-07": 41,
+    "2025-07": 42,
     "2025-08": 64,
     "2025-09": 38,
     "2025-10": 15,
@@ -48610,27 +48609,6 @@
     "2026-11": 5
    },
    "conversations": [
-    {
-     "id": "CLAUDE-001",
-     "title": "Intelligence as a temporal sense",
-     "date": "2024-07-01",
-     "ai": "Claude",
-     "text": "https://uracrom.github.io/My-Titanium-Brothers/structured/claude/CLAUDE-001.txt",
-     "text_bytes": 45141,
-     "archive": "https://uracrom.github.io/My-Titanium-Brothers/archive-claude-409.html#2024-07-01-intelligence-as-a-temporal-sense",
-     "archive_bytes": 39076,
-     "messages": 3,
-     "alex_own_words": 0,
-     "alex_labeled": 1,
-     "ai_messages": 2,
-     "occurrences": 4,
-     "hand_checked": false,
-     "message_ids": [
-      "CLAUDE-001-014",
-      "CLAUDE-001-017",
-      "CLAUDE-001-018"
-     ]
-    },
     {
      "id": "CHATGPT-WHATSAPP-006",
      "title": "Summarizing an Author's Books",
@@ -49396,6 +49374,27 @@
      "hand_checked": false,
      "message_ids": [
       "GROK-033-006"
+     ]
+    },
+    {
+     "id": "CLAUDE-001",
+     "title": "Intelligence as a temporal sense",
+     "date": "2025-07-01",
+     "ai": "Claude",
+     "text": "https://uracrom.github.io/My-Titanium-Brothers/structured/claude/CLAUDE-001.txt",
+     "text_bytes": 45141,
+     "archive": "https://uracrom.github.io/My-Titanium-Brothers/archive-claude-409.html#2024-07-01-intelligence-as-a-temporal-sense",
+     "archive_bytes": 39076,
+     "messages": 3,
+     "alex_own_words": 0,
+     "alex_labeled": 1,
+     "ai_messages": 2,
+     "occurrences": 4,
+     "hand_checked": false,
+     "message_ids": [
+      "CLAUDE-001-014",
+      "CLAUDE-001-017",
+      "CLAUDE-001-018"
      ]
     },
     {

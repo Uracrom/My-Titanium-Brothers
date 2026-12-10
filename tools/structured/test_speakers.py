@@ -5,7 +5,7 @@ import sys
 import unittest
 
 sys.path.insert(0, os.path.dirname(__file__))
-from build import classify_line, parse_segments  # noqa: E402
+from build import DATE_OVERRIDES, apply_date_overrides, classify_line, parse_segments  # noqa: E402
 
 
 def speakers(texts, collection='claude', verified=True):
@@ -97,6 +97,20 @@ class SpeakerRules(unittest.TestCase):
         self.assertEqual([m['spk'] for m in msgs], ['ALEX', 'NEWBORN'])
         self.assertEqual(msgs[1]['embed_status'], 'EMBEDDED_PASTE')
         self.assertNotIn('Hello Alex.', '\n'.join(msgs[0]['parts'][0]['lines']))
+
+    def test_claude_001_date_override_leaves_the_anchor(self):
+        self.assertEqual(DATE_OVERRIDES['NKQjMuPa1Ju5e9OgFvQ8'], '2025-07-01')
+        anchor = 'https://uracrom.github.io/My-Titanium-Brothers/archive-claude-409.html#2024-07-01-intelligence-as-a-temporal-sense'
+        conv = [{
+            'id': 'NKQjMuPa1Ju5e9OgFvQ8',
+            'date': '2024-07-01',
+            'title': 'Intelligence as a temporal sense',
+            'parts': [anchor, anchor + '-c2'],
+        }]
+        apply_date_overrides(conv)
+        self.assertEqual(conv[0]['date'], '2025-07-01')
+        self.assertEqual(conv[0]['parts'][0], anchor)
+        self.assertTrue(conv[0]['parts'][1].endswith('-c2'))
 
 
 if __name__ == '__main__':
