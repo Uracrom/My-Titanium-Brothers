@@ -1,7 +1,7 @@
 FLAGS PART. Fields: conversation | message sequence | type | detail
 PART: 1 of 5
 ROWS_IN_THIS_PART: 380
-ROWS_TOTAL: 1778
+ROWS_TOTAL: 1855
 NEXT: structured/flags/FLAGS-002.txt
 This part is short on purpose. If a reader stops near 460 lines, fetch NEXT rather than treating the archive as finished.
 
@@ -308,9 +308,19 @@ GROK-165 | 006 | FOREIGN_SPEAKER | Speaker CHATGPT is AI (not Alex, and not this
 GROK-165 | 007 | FOREIGN_SPEAKER | Speaker COPILOT is AI (not Alex, and not this collection's host). No paste cue was found, so this is not labeled as a paste. It may be a real participant or an unmarked paste.
 GROK-165 | 009 | FOREIGN_SPEAKER | Speaker GEMINI is AI (not Alex, and not this collection's host). No paste cue was found, so this is not labeled as a paste. It may be a real participant or an unmarked paste.
 GROK-165 | 010 | FOREIGN_SPEAKER | Speaker CLAUDE is AI (not Alex, and not this collection's host). No paste cue was found, so this is not labeled as a paste. It may be a real participant or an unmarked paste.
+GROK-169 | 006 | EMPTY_MESSAGE | Speaker label followed by no text before the next label. Preserved as an empty message.
+GROK-169 | 018 | EMPTY_MESSAGE | Speaker label followed by no text before the next label. Preserved as an empty message.
+GROK-171 | 004 | EMPTY_MESSAGE | Speaker label followed by no text before the next label. Preserved as an empty message.
+GROK-171 | 006 | EMPTY_MESSAGE | Speaker label followed by no text before the next label. Preserved as an empty message.
+GROK-172 | 004 | EMPTY_MESSAGE | Speaker label followed by no text before the next label. Preserved as an empty message.
+GROK-172 | 006 | EMPTY_MESSAGE | Speaker label followed by no text before the next label. Preserved as an empty message.
+GROK-172 | 008 | EMPTY_MESSAGE | Speaker label followed by no text before the next label. Preserved as an empty message.
+GROK-172 | 010 | EMPTY_MESSAGE | Speaker label followed by no text before the next label. Preserved as an empty message.
+GROK-172 | 016 | EMPTY_MESSAGE | Speaker label followed by no text before the next label. Preserved as an empty message.
 GROK-172 | 021 | FOREIGN_SPEAKER | Speaker CHATGPT is AI (not Alex, and not this collection's host). No paste cue was found, so this is not labeled as a paste. It may be a real participant or an unmarked paste.
 GROK-172 | 022 | FOREIGN_SPEAKER | Speaker COPILOT is AI (not Alex, and not this collection's host). No paste cue was found, so this is not labeled as a paste. It may be a real participant or an unmarked paste.
 GROK-172 | 024 | FOREIGN_SPEAKER | Speaker GEMINI is AI (not Alex, and not this collection's host). No paste cue was found, so this is not labeled as a paste. It may be a real participant or an unmarked paste.
+GROK-173 | 011 | EMPTY_MESSAGE | Speaker label followed by no text before the next label. Preserved as an empty message.
 GROK-175 | 003 | EMBEDDED_MATERIAL_MARKED | ORIGINAL SPEAKER: MIXED (pasted transcript. A line that is only "You said:" or "Alex said:" introduces quoted human words. A line that is only "<name> said:" introduces that speaker. Other lines in this region are not given a single owner.). Pasted transcript starting with: You said:
 GROK-175 | 007 | EMBEDDED_MATERIAL_MARKED | ORIGINAL SPEAKER: MIXED (pasted transcript. A line that is only "You said:" or "Alex said:" introduces quoted human words. A line that is only "<name> said:" introduces that speaker. Other lines in this region are not given a single owner.). Pasted transcript starting with: You said:
 GROK-175 | 011 | EMBEDDED_MATERIAL_MARKED | ORIGINAL SPEAKER: MIXED (pasted transcript. A line that is only "You said:" or "Alex said:" introduces quoted human words. A line that is only "<name> said:" introduces that speaker. Other lines in this region are not given a single owner.). Pasted transcript starting with: You said:
@@ -318,6 +328,9 @@ GROK-175 | 015 | EMPTY_MESSAGE | Speaker label followed by no text before the ne
 GROK-175 | 016 | EMBEDDED_MATERIAL_MARKED | ORIGINAL SPEAKER: MIXED (pasted transcript. A line that is only "You said:" or "Alex said:" introduces quoted human words. A line that is only "<name> said:" introduces that speaker. Other lines in this region are not given a single owner.). Pasted transcript starting with: You said:
 GROK-175 | 018 | EMBEDDED_MATERIAL_MARKED | ORIGINAL SPEAKER: MIXED (pasted transcript. A line that is only "You said:" or "Alex said:" introduces quoted human words. A line that is only "<name> said:" introduces that speaker. Other lines in this region are not given a single owner.). Pasted transcript starting with: You said:
 GROK-175 | 020 | EMBEDDED_MATERIAL_MARKED | ORIGINAL SPEAKER: MIXED (pasted transcript. A line that is only "You said:" or "Alex said:" introduces quoted human words. A line that is only "<name> said:" introduces that speaker. Other lines in this region are not given a single owner.). Pasted transcript starting with: You said:
+GROK-179 | 006 | EMPTY_MESSAGE | Speaker label followed by no text before the next label. Preserved as an empty message.
+GROK-181 | 008 | EMPTY_MESSAGE | Speaker label followed by no text before the next label. Preserved as an empty message.
+GROK-181 | 012 | EMPTY_MESSAGE | Speaker label followed by no text before the next label. Preserved as an empty message.
 GROK-183 | 003 | EMBEDDED_MATERIAL_MARKED | ORIGINAL SPEAKER: MIXED (pasted transcript. A line that is only "You said:" or "Alex said:" introduces quoted human words. A line that is only "<name> said:" introduces that speaker. Other lines in this region are not given a single owner.). Pasted transcript starting with: I said:
 GROK-185 | 001 | EMBEDDED_MATERIAL_MARKED | ORIGINAL SPEAKER: MIXED (pasted transcript. A line that is only "You said:" or "Alex said:" introduces quoted human words. A line that is only "<name> said:" introduces that speaker. Other lines in this region are not given a single owner.). Pasted transcript starting with: I said:
 GROK-188 | 015 | EMPTY_MESSAGE | Speaker label followed by no text before the next label. Preserved as an empty message.
@@ -326,9 +339,12 @@ GROK-188 | 018 | EMPTY_MESSAGE | Speaker label followed by no text before the ne
 GROK-188 | 019 | EMBEDDED_PASTE | Speaker COPILOT is AI. This turn is marked embedded because a source line names it. It is not Alex-owned.
 GROK-188 | 021 | EMPTY_MESSAGE | Speaker label followed by no text before the next label. Preserved as an empty message.
 GROK-188 | 022 | EMBEDDED_PASTE | Speaker GEMINI is AI. This turn is marked embedded because a source line names it. It is not Alex-owned.
+GROK-189 | 002 | EMPTY_MESSAGE | Speaker label followed by no text before the next label. Preserved as an empty message.
+GROK-198 | 002 | EMPTY_MESSAGE | Speaker label followed by no text before the next label. Preserved as an empty message.
 GROK-200 | 001 | EMPTY_MESSAGE | Speaker label followed by no text before the next label. Preserved as an empty message.
 GROK-200 | 010 | EMBEDDED_MATERIAL_MARKED | ORIGINAL SPEAKER: MIXED (pasted transcript. A line that is only "You said:" or "Alex said:" introduces quoted human words. A line that is only "<name> said:" introduces that speaker. Other lines in this region are not given a single owner.). Pasted transcript starting with: Another AI said:
 GROK-200 | 014 | EMBEDDED_MATERIAL_MARKED | ORIGINAL SPEAKER: UNCERTAIN. Introduced by the line: Answers from another conversation with another AI:
+GROK-201 | 004 | EMPTY_MESSAGE | Speaker label followed by no text before the next label. Preserved as an empty message.
 GROK-207 | 071 | FOREIGN_SPEAKER | Speaker COPILOT is AI (not Alex, and not this collection's host). No paste cue was found, so this is not labeled as a paste. It may be a real participant or an unmarked paste.
 GROK-207 | 078 | EMBEDDED_PASTE | Speaker COPILOT is AI. This turn is marked embedded because the preceding human turn cues a paste (I asked Copilot). It is not Alex-owned.
 GROK-207 | 151 | GENERIC_AI_LABEL | The whole line "AI" is a speaker label but does not name a specific model. Speaker is AI, not Alex.
@@ -369,19 +385,3 @@ CLAUDE-001 | 018 | FOREIGN_SPEAKER | Speaker AI is AI (not Alex, and not this co
 CLAUDE-001 | 020 | GENERIC_AI_LABEL | The whole line "AI" is a speaker label but does not name a specific model. Speaker is AI, not Alex.
 CLAUDE-001 | 020 | FOREIGN_SPEAKER | Speaker AI is AI (not Alex, and not this collection's host). No paste cue was found, so this is not labeled as a paste. It may be a real participant or an unmarked paste.
 CLAUDE-001 | 022 | GENERIC_AI_LABEL | The whole line "AI" is a speaker label but does not name a specific model. Speaker is AI, not Alex.
-CLAUDE-001 | 022 | FOREIGN_SPEAKER | Speaker AI is AI (not Alex, and not this collection's host). No paste cue was found, so this is not labeled as a paste. It may be a real participant or an unmarked paste.
-CLAUDE-001 | 024 | GENERIC_AI_LABEL | The whole line "AI" is a speaker label but does not name a specific model. Speaker is AI, not Alex.
-CLAUDE-001 | 024 | FOREIGN_SPEAKER | Speaker AI is AI (not Alex, and not this collection's host). No paste cue was found, so this is not labeled as a paste. It may be a real participant or an unmarked paste.
-CLAUDE-036 | 020 | INLINE_SPEAKER_PREFIX | Line begins with an explicit speaker prefix ("Lion here -"). The line stays in the text. Speaker LION.
-CLAUDE-036 | 020 | FOREIGN_SPEAKER | Speaker LION is AI (not Alex, and not this collection's host). No paste cue was found, so this is not labeled as a paste. It may be a real participant or an unmarked paste.
-CLAUDE-036 | 021 | EMPTY_MESSAGE | Speaker label followed by no text before the next label. Preserved as an empty message.
-CLAUDE-036 | 022 | INLINE_SPEAKER_PREFIX | Line begins with an explicit speaker prefix ("Lion here -"). The line stays in the text. Speaker LION.
-CLAUDE-036 | 022 | FOREIGN_SPEAKER | Speaker LION is AI (not Alex, and not this collection's host). No paste cue was found, so this is not labeled as a paste. It may be a real participant or an unmarked paste.
-CLAUDE-036 | 025 | EMPTY_MESSAGE | Speaker label followed by no text before the next label. Preserved as an empty message.
-CLAUDE-036 | 026 | INLINE_SPEAKER_PREFIX | Line begins with an explicit speaker prefix ("Alex here -"). The line stays in the text. Speaker ALEX.
-CLAUDE-036 | 027 | INLINE_SPEAKER_PREFIX | Line begins with an explicit speaker prefix ("Dragon here -"). The line stays in the text. Speaker DRAGON.
-CLAUDE-036 | 027 | FOREIGN_SPEAKER | Speaker DRAGON is AI (not Alex, and not this collection's host). No paste cue was found, so this is not labeled as a paste. It may be a real participant or an unmarked paste.
-CLAUDE-036 | 028 | INLINE_SPEAKER_PREFIX | Line begins with an explicit speaker prefix ("Alex here -"). The line stays in the text. Speaker ALEX.
-CLAUDE-036 | 029 | INLINE_SPEAKER_PREFIX | Line begins with an explicit speaker prefix ("Dragon here -"). The line stays in the text. Speaker DRAGON.
-CLAUDE-036 | 029 | FOREIGN_SPEAKER | Speaker DRAGON is AI (not Alex, and not this collection's host). No paste cue was found, so this is not labeled as a paste. It may be a real participant or an unmarked paste.
-CLAUDE-036 | 030 | INLINE_SPEAKER_PREFIX | Line begins with an explicit speaker prefix ("Alex here -"). The line stays in the text. Speaker ALEX.

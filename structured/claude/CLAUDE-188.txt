@@ -28,7 +28,7 @@ CONTENT:
 
 How big of a text can I paste here?
 
-
+
 
 
 END CONTENT
@@ -45,11 +45,11 @@ SOURCE_ARTICLE: archive-claude-1.html#2026-07-22-how-big-a-text-can-i-paste-here
 CONTENT:
 
 
-
+
 
 These are third-party sources, not official docs, so let me check directly.
 
-
+
 
 There’s no hard character cap on pasting — the real limit is the context window, not the paste box itself.
 
@@ -59,12 +59,12 @@ If you truly exceed the limit, Claude will tell you the prompt exceeds the avail
 
 For your book material — if you’re pasting a big chunk of a specimen writeup or a full cascade log, it’ll fit easily. If you’re trying to paste something approaching hundreds of pages in one go, better to upload it as a file or split it.
 
-
-
+
+
 
 This same question, starting a conversation with ChatGPT, Copilot, Grok and Gemini. I didn't paste it into Claude because he doesn't have "back" memories: Alex For all you can remember what is or would be the most interesting of my ideas or views or phrases to tell other humans? ChatGPT I've
 
-
+
 
 
 END CONTENT
@@ -101,8 +101,8 @@ Copilot’s “Translator Surface” — this is the vaguest one. “Not in your
 
 So: three or four of these are real. The cosmology ones are the weak spot, and they’re the ones you should be most careful putting in front of AI readers for the book, since “AI validated my physics” is a trap you’d be building for yourself.
 
-
-
+
+
 END CONTENT
 ----- END MESSAGE CLAUDE-188-003 -----
 

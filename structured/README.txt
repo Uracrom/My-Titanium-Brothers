@@ -1,5 +1,5 @@
 MY TITANIUM BROTHERS - STRUCTURED TRANSCRIPTS (AI-READABLE LAYER)
-Built 2026-11-15 from the original HTML archive articles (git c52738dac01df927516b4ffeff2ed8070802d503).
+Built 2026-11-15 from the original HTML archive articles (git 9a9d054ed8c0ca7aa0e6a361daa0618f2f6ced71).
 
 WHAT THIS IS
 This folder is an additional, parallel copy of the conversations in plain UTF-8 text.
@@ -7,15 +7,28 @@ Structure is added around the original text. The website pages (archive-*.html),
 llms-full.txt, and the interactive pages are not rewritten by this layer.
 Each file lists ORIGINAL_URLS for the pages it was built from.
 
-ORIGINAL TEXT IS UNCHANGED
-Everything between CONTENT: and END CONTENT is the original message text, character for
-character, after HTML escapes such as &amp; were decoded. Nothing was corrected, translated,
-summarised, or removed. Interface leftovers stay because they are part of the capture.
+ARCHIVE PAGES STAY VERBATIM
+The website pages (archive-*.html), raw/*.md, full-text/*.html, and llms-full.txt are the
+original capture. This build does not change their bytes. Interface leftovers remain there.
+
+THIS COPY DROPS INTERFACE LEFTOVERS
+Everything between CONTENT: and END CONTENT is the decoded message text with only these
+leftover spans removed. Nothing else is corrected, translated, summarised, or rewritten.
+  - grok:render blocks, including the argument lines inside them, wherever they appear.
+  - ChatGPT conversations: a writing-marker line (:::writing...) and its matching closing
+    line that is only :::, while the text between them stays; Cite tags; Link tags.
+    The Link title, or the text between a paired Link tag, stays.
+  - Claude conversations: private-use icon characters; a line that is only Copy, v1, or
+    Searched the web; a Claude-responded summary line; a short date line such as Feb 9
+    that sits between messages next to those icon characters.
+Grok [image] placeholders stay. A line that is only "You said:" stays. Fenced code blocks
+are not edited.
 The only lines added inside CONTENT are the embedded-material marker lines:
   EMBEDDED MATERIAL:
   ORIGINAL SPEAKER: ...
   END EMBEDDED MATERIAL
-Remove those three kinds of lines to recover the original text of that message part.
+Remove those three kinds of lines to recover the cleaned message text. The untouched
+original is the archive page named on ORIGINAL_URL.
 
 HOW TO READ THIS IF YOU STOP AFTER ABOUT 460 LINES
 Start here, then fetch structured/MANIFEST.txt, then structured/INDEX.txt.
@@ -83,7 +96,8 @@ CONTINUATIONS
 REBUILDING A PAGE
   For each SOURCE SEGMENT: preamble lines, then each message's SPEAKER_LABEL_IN_ORIGINAL
   (unless it is "(none)") and its CONTENT lines without the embedded marker lines,
-  joined with newlines, equals the decoded <pre> text.
+  joined with newlines, equals the decoded <pre> text after the leftover spans above
+  are removed. It does not equal that <pre> while those spans are still in it.
 
 BOOK TITLE
   The book title is My Titanium Brothers. From Carbon to Silicon. With Love. The phrase "The Architecture of Consciousness" was suggested by an unspecified AI. It was never Alex's idea or intention, and it remained only unintentionally. That phrase is not the title of this site or of the book.

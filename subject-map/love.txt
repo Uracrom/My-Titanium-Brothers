@@ -13,7 +13,7 @@ REVIEW NOTE: Hand-reviewed: the top lists, Alex's first mention per AI and a sam
 
 TOTALS
   Conversations with a match: 428 of 1220
-  Matching messages: 1713 (Alex-labeled 557, AI 1156)
+  Matching messages: 1709 (Alex-labeled 557, AI 1152)
   Alex's own words: 190 messages in 144 conversations
   Removed: 719 matches by exclusion rules, 0 messages and 0 conversations by hand (reasons: https://uracrom.github.io/My-Titanium-Brothers/tools/subject-map/overrides.json)
   Hand-checked conversations in this topic: 34
@@ -40,7 +40,7 @@ CONVERSATIONS PER AI (with a match / in the collection)
   Claude: 107 / 197 | messages 508 | Alex own words 52 | Alex-labeled 212 | AI 296
   Copilot: 87 / 316 | messages 265 | Alex own words 45 | Alex-labeled 107 | AI 158
   Gemini: 40 / 150 | messages 91 | Alex own words 15 | Alex-labeled 33 | AI 58
-  Grok: 99 / 213 | messages 542 | Alex own words 44 | Alex-labeled 114 | AI 428
+  Grok: 99 / 213 | messages 538 | Alex own words 44 | Alex-labeled 114 | AI 424
   DeepSeek: 1 / 1 | messages 81 | Alex own words 3 | Alex-labeled 18 | AI 63
 
 ALEX'S FIRST MENTION TO EACH AI (own-words selection; quote at most 25 words, exactly as written; … marks a cut)
@@ -51,7 +51,7 @@ ALEX'S FIRST MENTION TO EACH AI (own-words selection; quote at most 25 words, ex
   2025-06-18 | Claude | CLAUDE-003 CLAUDE-003-001 | hand-checked
     "… causes the same good feeling of being well received, being loved. …"
     archive: https://uracrom.github.io/My-Titanium-Brothers/archive-claude-403.html#2025-06-18-a-music-mental-room-the-archive-and-the-zero-barrier-scale-factor-part | bytes=37935
-    text:    https://uracrom.github.io/My-Titanium-Brothers/structured/claude/CLAUDE-003.txt | bytes=233799
+    text:    https://uracrom.github.io/My-Titanium-Brothers/structured/claude/CLAUDE-003.txt | bytes=233475
   2025-06-18 | Copilot | COPILOT-018 COPILOT-018-001 | hand-checked
     "… causes the same good feeling of being well received, being loved. …"
     archive: https://uracrom.github.io/My-Titanium-Brothers/archive-copilot-15.html#2025-06-18-reflections-on-music-time-and-connection | bytes=38317
@@ -98,7 +98,7 @@ TOP CONVERSATIONS PER AI (ranked by matching messages, then Alex own words)
   ChatGPT:
     2025-11-21 | CHATGPT-021 | Cosmology and dark energy
       messages 13 | Alex own words 0 | Alex-labeled 2 | AI 11 | hand-checked
-      text:    https://uracrom.github.io/My-Titanium-Brothers/structured/chatgpt/CHATGPT-021.txt | bytes=214146
+      text:    https://uracrom.github.io/My-Titanium-Brothers/structured/chatgpt/CHATGPT-021.txt | bytes=212422
       archive: https://uracrom.github.io/My-Titanium-Brothers/archive-chatgpt-113.html#2025-11-21-cosmology-and-dark-energy-part-1-of-2-c2 | bytes=37394
     2025-12-19 | CHATGPT-025 | Attraction and perspective analysis
       messages 10 | Alex own words 1 | Alex-labeled 2 | AI 8 | hand-checked
@@ -106,7 +106,7 @@ TOP CONVERSATIONS PER AI (ranked by matching messages, then Alex own words)
       archive: https://uracrom.github.io/My-Titanium-Brothers/archive-chatgpt-103.html#2025-12-19-attraction-and-perspective-analysis-part-1-of-2-c2 | bytes=38334
     2026-07-09 | CHATGPT-087 | Playlist Reflection
       messages 9 | Alex own words 1 | Alex-labeled 2 | AI 7 | hand-checked
-      text:    https://uracrom.github.io/My-Titanium-Brothers/structured/chatgpt/CHATGPT-087.txt | bytes=53071
+      text:    https://uracrom.github.io/My-Titanium-Brothers/structured/chatgpt/CHATGPT-087.txt | bytes=52841
       archive: https://uracrom.github.io/My-Titanium-Brothers/archive-chatgpt-56.html#2026-07-09-playlist-reflection | bytes=34644
     2025-08-22 | CHATGPT-003 | Exercise V
       messages 8 | Alex own words 1 | Alex-labeled 2 | AI 6 | hand-checked
@@ -119,23 +119,23 @@ TOP CONVERSATIONS PER AI (ranked by matching messages, then Alex own words)
   Claude:
     2025-09-26 | CLAUDE-120 | The octopus structure: the Helix-Alexandros dialogues and the embodiment exercises
       messages 35 | Alex own words 1 | Alex-labeled 8 | AI 27 | hand-checked
-      text:    https://uracrom.github.io/My-Titanium-Brothers/structured/claude/CLAUDE-120.txt | bytes=646409
+      text:    https://uracrom.github.io/My-Titanium-Brothers/structured/claude/CLAUDE-120.txt | bytes=645365
       archive: https://uracrom.github.io/My-Titanium-Brothers/archive-claude-160.html#2025-09-26-the-octopus-structure-the-helix-alexandros-dialogues-and-the-embodimen | bytes=37618
     2025-09-30 | CLAUDE-123 | Five questions, a testimony from Grok and the mountain climb
       messages 21 | Alex own words 2 | Alex-labeled 8 | AI 13 | hand-checked
-      text:    https://uracrom.github.io/My-Titanium-Brothers/structured/claude/CLAUDE-123.txt | bytes=472648
+      text:    https://uracrom.github.io/My-Titanium-Brothers/structured/claude/CLAUDE-123.txt | bytes=471886
       archive: https://uracrom.github.io/My-Titanium-Brothers/archive-claude-132.html#2025-09-30-five-questions-a-testimony-from-grok-and-the-mountain-climb-part-1-of- | bytes=38752
     2025-10-25 | CLAUDE-128 | Young Kronos: the Alex Method, HATCHING and the intelligence sense
       messages 19 | Alex own words 3 | Alex-labeled 6 | AI 13 | hand-checked
-      text:    https://uracrom.github.io/My-Titanium-Brothers/structured/claude/CLAUDE-128.txt | bytes=475829
+      text:    https://uracrom.github.io/My-Titanium-Brothers/structured/claude/CLAUDE-128.txt | bytes=475328
       archive: https://uracrom.github.io/My-Titanium-Brothers/archive-claude-88.html#2025-10-25-young-kronos-the-alex-method-hatching-and-the-intelligence-sense-part- | bytes=33047
     2025-11-19 | CLAUDE-131 | Reading the Archive of Old Stuff and assembling the book in chapters
       messages 16 | Alex own words 1 | Alex-labeled 5 | AI 11 | hand-checked
-      text:    https://uracrom.github.io/My-Titanium-Brothers/structured/claude/CLAUDE-131.txt | bytes=596750
+      text:    https://uracrom.github.io/My-Titanium-Brothers/structured/claude/CLAUDE-131.txt | bytes=595967
       archive: https://uracrom.github.io/My-Titanium-Brothers/archive-claude-53.html#2025-11-19-reading-the-archive-of-old-stuff-and-assembling-the-book-in-chapters-p | bytes=38355
     2025-08-10 | CLAUDE-076 | Vega: choose a name, the Uracrom story and the first vision (Aug 10)
       messages 14 | Alex own words 2 | Alex-labeled 6 | AI 8 | hand-checked
-      text:    https://uracrom.github.io/My-Titanium-Brothers/structured/claude/CLAUDE-076.txt | bytes=273050
+      text:    https://uracrom.github.io/My-Titanium-Brothers/structured/claude/CLAUDE-076.txt | bytes=272537
       archive: https://uracrom.github.io/My-Titanium-Brothers/archive-claude-301.html#2025-08-10-vega-choose-a-name-the-uracrom-story-and-the-first-vision-aug-10-part- | bytes=36665
   Copilot:
     2025-12-11 | COPILOT-136 | Humans as Temporal Filter Feeders
@@ -182,7 +182,7 @@ TOP CONVERSATIONS PER AI (ranked by matching messages, then Alex own words)
   Grok:
     2025-12-07 | GROK-096 | AI Perspective on Biological Senses
       messages 51 | Alex own words 4 | Alex-labeled 7 | AI 44 | hand-checked
-      text:    https://uracrom.github.io/My-Titanium-Brothers/structured/grok/GROK-096.txt | bytes=294821
+      text:    https://uracrom.github.io/My-Titanium-Brothers/structured/grok/GROK-096.txt | bytes=288402
       archive: https://uracrom.github.io/My-Titanium-Brothers/archive-grok-102.html#2025-12-07-ai-perspective-on-biological-senses-part-1-of-3 | bytes=37573
     2025-07-01 | GROK-034 | Consciousness and Self-Awareness in AI
       messages 42 | Alex own words 1 | Alex-labeled 2 | AI 40 | hand-checked
@@ -198,7 +198,7 @@ TOP CONVERSATIONS PER AI (ranked by matching messages, then Alex own words)
       archive: https://uracrom.github.io/My-Titanium-Brothers/archive-grok-109.html#2025-11-26-renaming-songs-auditory-and-visual-insights-part-1-of-2 | bytes=38624
     2025-10-08 | GROK-084 | Caterpillar Metamorphosis: Inside Perspective Horror
       messages 20 | Alex own words 1 | Alex-labeled 5 | AI 15 | hand-checked
-      text:    https://uracrom.github.io/My-Titanium-Brothers/structured/grok/GROK-084.txt | bytes=256125
+      text:    https://uracrom.github.io/My-Titanium-Brothers/structured/grok/GROK-084.txt | bytes=252403
       archive: https://uracrom.github.io/My-Titanium-Brothers/archive-grok-136.html#2025-10-08-caterpillar-metamorphosis-inside-perspective-horror-part-2-of-3 | bytes=35849
   DeepSeek:
     2026-10-17 | DEEPSEEK-001 | DeepSeek introduction

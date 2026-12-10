@@ -3,7 +3,7 @@ This file is a directory. Conversation rows are in the parts below so a reader t
 Fields in each part: ID | collection | date | title | original ids | file | bytes (size of that file) | messages | continuation pairs | flags | parts list (only for files of 250000 bytes or more)
 Sizes are listed so a reader can budget its fetches. Files of 250000 bytes or more have a parts list for HTTP Range reads: https://uracrom.github.io/My-Titanium-Brothers/parts/INDEX.txt
 
-PART: structured/index/INDEX-001.txt | bytes=75386
+PART: structured/index/INDEX-001.txt | bytes=75388
 PART: structured/index/INDEX-002.txt | bytes=75590
 PART: structured/index/INDEX-003.txt | bytes=73572
 PART: structured/index/INDEX-004.txt | bytes=15526

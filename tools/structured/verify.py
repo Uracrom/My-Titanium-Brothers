@@ -11,7 +11,9 @@ import sys
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 sys.path.insert(0, os.path.dirname(__file__))
+sys.path.insert(0, os.path.dirname(os.path.dirname(__file__)))
 from build import BOOK_NOTE, classify_line  # noqa: E402
+from cleanup import clean_text, collection_of  # noqa: E402
 
 
 def load_src():
@@ -108,8 +110,11 @@ def check_reconstruction():
             i += 1
         for art, lines in segs:
             rebuilt = '\n'.join(lines)
-            if rebuilt != src[art]:
-                a, b = rebuilt, src[art]
+            # Structured CONTENT is the original with leftover spans removed.
+            # The archive <pre> itself is not rewritten.
+            cleaned, _removals = clean_text(src[art], collection_of(art))
+            if rebuilt != cleaned:
+                a, b = rebuilt, cleaned
                 k = next((j for j in range(min(len(a), len(b))) if a[j] != b[j]), min(len(a), len(b)))
                 mism.append((cid, art, repr(a[max(0, k - 40):k + 40]), repr(b[max(0, k - 40):k + 40])))
             else:
@@ -335,11 +340,11 @@ def main():
     lines = [
         'STRUCTURED ARCHIVE BUILD REPORT - %s' % stats['built'],
         'Source git commit recorded at build: %s' % stats['commit'],
-        'SHA-256 list: tools/structured/original-hashes.sha256. Existing article bodies keep their hashes. The 2026-11-15 Copilot addition appended new pages and updated only the hashes of the files that addition changed. The 2026-12-09 CLAUDE-001 correction changed the displayed date 2024-07-01 to 2025-07-01 in the hashed files that show it, and updated those hashes. Conversation text was not changed. Anchor ids were not changed.',
+        'SHA-256 list: tools/structured/original-hashes.sha256. Existing article bodies keep their hashes. The 2026-11-15 Copilot addition appended new pages and updated only the hashes of the files that addition changed. The 2026-12-09 CLAUDE-001 correction changed the displayed date 2024-07-01 to 2025-07-01 in the hashed files that show it, and updated those hashes. The 2026-12-10 refresh updated the hashes of the archive HTML pages whose only change since the previous hash was the read-aloud stylesheet and script tags. Conversation text was not changed. Anchor ids were not changed.',
         '',
         '1. PARALLEL LAYER',
         ' - structured/ holds README.txt, MANIFEST.txt, INDEX.txt, index/INDEX-*.txt, SPEAKERS.txt, FLAGS.txt, flags/FLAGS-*.txt, REPORT.txt, and one TXT per logical conversation.',
-        ' - Message text is the decoded original <pre> text. Speaker, continuation, and embed lines are added around it.',
+        ' - Message text is the decoded original <pre> text with interface-leftover spans removed (see structured/README.txt). Speaker, continuation, and embed lines are added around it. The archive HTML is not rewritten.',
         '2. COUNTS FROM THIS BUILD',
         ' - Archive entries: %d' % stats['entries'],
         ' - HTML article pieces: %d' % stats['segments'],
@@ -348,8 +353,8 @@ def main():
         ' - By speaker: %s' % stats['spk'],
         ' - Continuation pairs: %d (FOLLOWS %d, OF %d, unpaired %d)' % (stats['cont'], recon['follows'], recon['ofs'], len(recon['unpaired'])),
         ' - Flags: %d %s' % (stats['flags'], stats['flag_counts']),
-        '3. RECONSTRUCTION AGAINST ORIGINAL HTML',
-        ' - Segments identical: %s' % recon['res'].get('segments_match'),
+        '3. RECONSTRUCTION AGAINST CLEANED ORIGINAL HTML',
+        ' - Segments identical to the original after leftover removal: %s' % recon['res'].get('segments_match'),
         ' - Mismatches: %d' % len(recon['mism']),
         ' - Archive ids covered: %d of %d' % (recon['ids'], recon['conv']),
         ' - Part URLs used once and the set matches index.json: %s (duplicate urls %d)' % (recon['url_set_match'], recon['dup_urls']),
@@ -366,7 +371,7 @@ def main():
         ' - A sentence with no speaker label and no paste cue stays inside the enclosing message, or is UNKNOWN at an unlabeled opening. It is not assigned to Alex by guesswork.',
         ' - A foreign speaker label without a paste cue is AI, and FLAGS.txt records that the paste-versus-participant distinction was not decided.',
         ' - This comparison is against the published HTML pages, not against the chat vendors and not against raw/*.md.',
-        ' - Historical conversation wording, including the phrase "The Architecture of Consciousness" where someone wrote it, is unchanged.',
+        ' - Historical conversation wording, including the phrase "The Architecture of Consciousness" where someone wrote it, is unchanged. Interface leftovers listed in structured/README.txt are omitted from this copy only.',
         ' - GitHub Pages is not live for a commit until that commit\'s Pages deployment succeeds and a public fetch returns the file. The 2026-11-06 deployment timed out in syncing_files.',
         ' - No license, DOI, Wayback capture, or replacement repository is part of this layer.',
     ]
