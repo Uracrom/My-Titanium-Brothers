@@ -2,7 +2,7 @@ FLAGS PART. Fields: conversation | message sequence | type | detail
 PART: 1 of 5
 ROWS_IN_THIS_PART: 380
 ROWS_TOTAL: 1855
-NEXT: structured/flags/FLAGS-002.txt
+NEXT: https://uracrom.github.io/My-Titanium-Brothers/structured/flags/FLAGS-002.txt
 This part is short on purpose. If a reader stops near 460 lines, fetch NEXT rather than treating the archive as finished.
 
 GROK-014 | 002 | FOREIGN_SPEAKER | Speaker CLAUDE is AI (not Alex, and not this collection's host). No paste cue was found, so this is not labeled as a paste. It may be a real participant or an unmarked paste.

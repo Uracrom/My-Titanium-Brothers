@@ -30,11 +30,17 @@ The only lines added inside CONTENT are the embedded-material marker lines:
 Remove those three kinds of lines to recover the cleaned message text. The untouched
 original is the archive page named on ORIGINAL_URL.
 
+CHAT AI READERS
+Chat fetchers that stop near 100 KB should read the lean copies (speaker lines and text, pages under 80 KB, full https next and previous links):
+https://uracrom.github.io/My-Titanium-Brothers/read/INDEX.txt
+https://uracrom.github.io/My-Titanium-Brothers/read/lists/INDEX.txt
+This folder is the detailed parse.
+
 HOW TO READ THIS IF YOU STOP AFTER ABOUT 460 LINES
-Start here, then fetch structured/MANIFEST.txt, then structured/INDEX.txt.
-INDEX.txt is a short directory. The conversation rows are in structured/index/INDEX-001.txt
+Start here, then fetch https://uracrom.github.io/My-Titanium-Brothers/structured/MANIFEST.txt, then https://uracrom.github.io/My-Titanium-Brothers/structured/INDEX.txt.
+INDEX.txt is a short directory. The conversation rows are in https://uracrom.github.io/My-Titanium-Brothers/structured/index/INDEX-001.txt
 and the following parts. FLAGS.txt is a short directory of the same kind.
-Each part names NEXT. A short file is not the whole archive.
+Each part names NEXT as a full https URL. A short file is not the whole archive.
 
 FILES
   README.txt     this guide

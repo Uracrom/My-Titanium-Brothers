@@ -287,16 +287,21 @@ def check_discovery_files():
     if BOOK_NOTE not in home:
         errors.append('book-title clarification missing from home intro')
     page = open(os.path.join(ROOT, 'index.html'), encoding='utf-8').read()
-    ai = open(os.path.join(ROOT, 'ai.txt'), encoding='utf-8').read().rstrip('\n')
-    pre_start = page.find('<pre style="white-space:pre-wrap')
-    pre_gt = page.find('>', pre_start)
-    pre_end = page.find('</pre>', pre_gt)
-    # The homepage omits one sentence that ai.txt still carries, so the embedded map
-    # is ai.txt without that sentence and its newline. Placeholders such as
-    # <name> are escaped in the HTML so a browser shows them; compare after unescaping.
-    omitted = 'The phrase "The Architecture of Consciousness" was suggested by an unspecified AI. It was never Alex\'s idea or intention, and it remained only unintentionally. It is not the title of this site or of the book.\n'
-    if html.unescape(page[pre_gt + 1:pre_end]) != ai.replace(omitted, '', 1):
-        errors.append('homepage discovery map does not match ai.txt')
+    ai = open(os.path.join(ROOT, 'ai.txt'), encoding='utf-8').read()
+    # ai.txt is a short pointer. The long map stays in the collapsed <pre> on the home page.
+    if ai.count('\n') > 80:
+        errors.append('ai.txt is %d lines; it should stay a short pointer' % ai.count('\n'))
+    if 'short pointer' not in ai or 'https://uracrom.github.io/My-Titanium-Brothers/llms.txt' not in ai:
+        errors.append('ai.txt should point at llms.txt as the main entry')
+    start = page.split('<header', 1)[0]
+    for needle in (
+        'https://uracrom.github.io/My-Titanium-Brothers/read/lists/INDEX.txt',
+        'https://uracrom.github.io/My-Titanium-Brothers/read/lists/claude.txt',
+        'https://uracrom.github.io/My-Titanium-Brothers/read/topics/INDEX.txt',
+        'https://uracrom.github.io/My-Titanium-Brothers/README-for-AIs.md',
+    ):
+        if needle not in start:
+            errors.append('homepage start block missing ' + needle)
     if '<details' not in page or '<details open' in page:
         errors.append('homepage discovery map should stay collapsed')
     for needle in ('structured/README.txt', 'structured/INDEX.txt', 'structured/MANIFEST.txt'):

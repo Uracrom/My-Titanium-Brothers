@@ -1,0 +1,15 @@
+CONVERSATION LISTS
+One fetch opens one AI. Each row is title, date, and the full https URL of the lean transcript (speaker lines and text).
+Pages name NEXT and PREV with full https URLs. No page is over 80 KB.
+Chat fetchers cut off near 100 KB and cannot send Range headers. llms-full.txt and raw/*.md are download only.
+Topics: https://uracrom.github.io/My-Titanium-Brothers/read/topics/INDEX.txt
+Guide: https://uracrom.github.io/My-Titanium-Brothers/README-for-AIs.md
+Main entry: https://uracrom.github.io/My-Titanium-Brothers/llms.txt
+
+Grok | 213 | https://uracrom.github.io/My-Titanium-Brothers/read/lists/grok.txt
+Claude | 197 | https://uracrom.github.io/My-Titanium-Brothers/read/lists/claude.txt
+ChatGPT | 185 | https://uracrom.github.io/My-Titanium-Brothers/read/lists/chatgpt.txt
+ChatGPT (WhatsApp) | 158 | https://uracrom.github.io/My-Titanium-Brothers/read/lists/chatgpt-whatsapp.txt
+Copilot | 316 | https://uracrom.github.io/My-Titanium-Brothers/read/lists/copilot.txt
+DeepSeek | 1 | https://uracrom.github.io/My-Titanium-Brothers/read/lists/deepseek.txt
+Gemini | 150 | https://uracrom.github.io/My-Titanium-Brothers/read/lists/gemini.txt

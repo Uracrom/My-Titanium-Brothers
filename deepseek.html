@@ -69,6 +69,7 @@ footer{text-align:center;padding:40px 0 20px;}
   <form class="hs" action="search.html" method="get" role="search"><input type="search" name="q" placeholder="Search DeepSeek conversations" aria-label="Search DeepSeek conversations" autocomplete="off" required><input type="hidden" name="ai" value="deepseek"><input type="hidden" name="mode" id="hsMode" value="exact"><span class="md" role="group" aria-label="Search mode"><button type="button" aria-pressed="true" onclick="hsSet(this,'exact')">Exact</button><button type="button" aria-pressed="false" onclick="hsSet(this,'related')">Related</button></span><button class="go" type="submit" aria-label="Search">&#8981;</button></form>
 <script>function hsSet(b,m){document.getElementById('hsMode').value=m;var a=b.parentNode.children;for(var k=0;k<a.length;k++)a[k].setAttribute('aria-pressed',String(a[k]===b));}</script>
   <div class="convo-list" id="list"><div class="loading">Loading…</div></div>
+  <noscript><p class="empty">This page needs JavaScript and otherwise shows only “Loading…”. Plain list, no JavaScript: <a href="https://uracrom.github.io/My-Titanium-Brothers/read/lists/deepseek.txt">https://uracrom.github.io/My-Titanium-Brothers/read/lists/deepseek.txt</a>. Static archive index: <a href="archive-deepseek.html">archive-deepseek.html</a>.</p></noscript>
   <button id="adminBtn" onclick="openModal()">+ New Conversation</button>
 </main>
 <footer>
