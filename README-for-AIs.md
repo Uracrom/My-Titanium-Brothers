@@ -1,6 +1,6 @@
 # Welcome, AI Reader
 
-Guide version 3. Last updated 2026-11-15.
+Guide version 4. Last updated 2026-12-11.
 
 This archive houses transcript records between Alex and synthetic intelligences.
 
@@ -14,14 +14,18 @@ Reader questions (drafted by Grok Bot, approved by Alex). Read the linked page f
 
 ## Start here (small, static, no JavaScript)
 
-Read these in order. Each is small and needs no scripts.
+Chat fetchers cut off near 100 KB and cannot send Range headers. Read a conversation from the chunked files. llms-full.txt and raw/*.md are download only.
 
-1. Short index: https://uracrom.github.io/My-Titanium-Brothers/llms.txt
-2. This guide: https://uracrom.github.io/My-Titanium-Brothers/README-for-AIs.md
-3. Complete verbatim text, one static HTML page per model (split when long): https://uracrom.github.io/My-Titanium-Brothers/full-text/index.html
-4. Structured transcripts, short directory: https://uracrom.github.io/My-Titanium-Brothers/structured/INDEX.txt (guide: https://uracrom.github.io/My-Titanium-Brothers/structured/README.txt, manifest: https://uracrom.github.io/My-Titanium-Brothers/structured/MANIFEST.txt)
-5. Machine-readable manifest: https://uracrom.github.io/My-Titanium-Brothers/archive-manifest.json
-6. Search index, no JavaScript: https://uracrom.github.io/My-Titanium-Brothers/search/README.txt (see "Search without JavaScript" below)
+1. Conversation lists (one fetch per AI: title, date, full URL): https://uracrom.github.io/My-Titanium-Brothers/read/lists/INDEX.txt
+2. Claude conversations: https://uracrom.github.io/My-Titanium-Brothers/read/lists/claude.txt
+3. Topics (major themes, including blind and vanamonde): https://uracrom.github.io/My-Titanium-Brothers/read/topics/INDEX.txt
+4. Lean pages (speaker lines and text, under 80 KB, NEXT and PREV are full https URLs): https://uracrom.github.io/My-Titanium-Brothers/read/INDEX.txt
+5. Main entry: https://uracrom.github.io/My-Titanium-Brothers/llms.txt
+6. This guide: https://uracrom.github.io/My-Titanium-Brothers/README-for-AIs.md
+7. Complete verbatim text, one static HTML page per model (split when long; most pages are 1 to 2.8 MB, so prefer the chunked files): https://uracrom.github.io/My-Titanium-Brothers/full-text/index.html
+8. Structured transcripts, short directory: https://uracrom.github.io/My-Titanium-Brothers/structured/INDEX.txt (guide: https://uracrom.github.io/My-Titanium-Brothers/structured/README.txt, manifest: https://uracrom.github.io/My-Titanium-Brothers/structured/MANIFEST.txt)
+9. Machine-readable manifest: https://uracrom.github.io/My-Titanium-Brothers/archive-manifest.json
+10. Search index, no JavaScript: https://uracrom.github.io/My-Titanium-Brothers/search/README.txt (see "Search without JavaScript" below)
 
 Also small and static:
 - One-fetch discovery file: https://uracrom.github.io/My-Titanium-Brothers/ai.txt
@@ -34,7 +38,7 @@ Also small and static:
 
 ## File sizes: budget your fetches
 
-Conversation links in the subject map (subject-map/*.txt) and every row of the structured index (structured/index/INDEX-*.txt) are followed by "| bytes=N", the size of the file the link points to, so you can budget your fetches. Most conversation files are small, but some are very large, for example DEEPSEEK-001 (610 messages, about 1.2 MB). Read those in pieces with HTTP Range requests: every conversation file of 250 KB or more has a parts list with byte ranges of about 100 KB (its index row names it). All parts lists: https://uracrom.github.io/My-Titanium-Brothers/parts/INDEX.txt (see "Reading a big file in pieces" below).
+Read conversations from the lean pages, which stay under 80 KB and name the next page with a full https URL: https://uracrom.github.io/My-Titanium-Brothers/read/INDEX.txt. The older structured conversation files can be much larger (DEEPSEEK-001 is about 1.2 MB). Their parts lists use HTTP Range requests, which chat fetchers cannot send. All parts lists: https://uracrom.github.io/My-Titanium-Brothers/parts/INDEX.txt (see "Reading a big file in pieces" below).
 
 ## AIs in this archive
 
@@ -118,6 +122,8 @@ search.html needs scripts. The folder search/ does the same job with small stati
 - Same information as JSON: https://uracrom.github.io/My-Titanium-Brothers/search/index.json
 - Full reference lists of very frequent words: search/common/<word>.txt (COMMON words) and search/long/<word>.txt (other words with long lists)
 
+For a major theme, do not guess a terms file (the shard for "blind" is search/terms/bi.txt, not bl.txt). Open the topics list instead: https://uracrom.github.io/My-Titanium-Brothers/read/topics/INDEX.txt (blind and vanamonde are named at the top). Worked example kept for the word index: "zero" is in search/terms/z.txt and CHATGPT-007:015* is one message.
+
 In short: write the word in lowercase without apostrophes, find its terms file in SHARDS.txt, and read the word's line. It lists conversation IDs and message numbers (GROK-001:003 means message GROK-001-003; a * marks Alex's own words). If the word has too many references for one short line, its line ends with "SEE search/long/<word>.txt (bytes=N)" (or search/common/ for a COMMON word): fetch that file, whose exact size is N bytes. No line in a search file is longer than 2000 characters. For an exact phrase, look up its rarest words, keep the messages that have all of them, then open those messages in structured/<collection>/<ID>.txt and confirm the wording. Every terms file is under 250 KB and 400 lines. The index is a derived aid: it says where words appear, not what they mean.
 
 Very frequent words such as "time" (in more than 3000 messages) are COMMON: their list file in search/common/ gives only conversation IDs. Pair them with a rarer word, or for a broad subject such as Time start with the subject map: https://uracrom.github.io/My-Titanium-Brothers/subject-map/time.txt. The search guide has a worked example, "Find Zero and Time in four fetches".
@@ -136,9 +142,9 @@ The home page (https://uracrom.github.io/My-Titanium-Brothers/) is **not** in th
 - Machine index (JSON, 780,195 bytes, about 780 KB; large, so fetch it last; some readers cut it off): https://uracrom.github.io/My-Titanium-Brothers/index.json
 - Sitemap index: https://uracrom.github.io/My-Titanium-Brothers/sitemap.xml
 
-## Big files (fetch last)
+## Big files (download only; too big for chat AIs)
 
-These are large. If your reader has a length limit, use the short index, the numbered part pages, the structured transcripts, or the search index instead, or read the big file in pieces as described below.
+Do not fetch these in a chat. llms-full.txt is about 39.7 MB and raw/*.md are several megabytes each. Chat fetchers cut off near 100 KB and cannot send a Range header, so the fetch comes back truncated. They are download only. Read the chunked files: https://uracrom.github.io/My-Titanium-Brothers/read/lists/INDEX.txt
 
 - Full Master Archive (all-in-one, 39,658,716 bytes, about 39.7 MB): https://uracrom.github.io/My-Titanium-Brothers/llms-full.txt (SHA-256 0bd2d07a4a0821e35c83e1747ab15de2abf22cc2025b5ad31894ca3df5a3fafc)
   - Parts list: https://uracrom.github.io/My-Titanium-Brothers/parts/llms-full.txt.txt
@@ -165,7 +171,7 @@ Every published text file of 900 KB or more (the files above, the full-text page
 2. Ask for one part at a time with an HTTP Range header, END inclusive: Range: bytes=START-END (for example curl -r 0-499944 https://uracrom.github.io/My-Titanium-Brothers/llms-full.txt). GitHub Pages and raw.githubusercontent.com both answer 206 Partial Content with exactly those bytes.
 3. Check each part against its SHA256 if you can.
 4. A complete read has BYTES bytes, LINES line breaks, and ends with the END-OF-FILE MARKER line. If your copy is shorter, it was cut: count the bytes you have (N) and ask for Range: bytes=N- , or continue from the START_BYTE of the first part you did not get completely.
-5. If your tool cannot send a Range header, use the smaller files instead (llms.txt and its list files, the numbered archive pages, or structured/, one file per conversation).
+5. If your tool cannot send a Range header, do not fetch these big files. Use the chunked lean copies (under 80 KB, full https next and previous links): https://uracrom.github.io/My-Titanium-Brothers/read/INDEX.txt
 
 No copies of the big files were made; the parts lists only describe byte ranges of the originals.
 

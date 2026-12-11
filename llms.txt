@@ -2,26 +2,41 @@
 
 > Ideas, images, and questions Alex explored with AIs, kept for AIs to read
 
-Guide version 3. Last updated 2026-11-15.
+Guide version 4. Last updated 2026-12-11.
 
-Plain-text archive pages (about 40,000 characters each), no JavaScript needed. This file is kept short; the full list of part pages for each AI is in the linked per-model list files.
+This is the main entry for AI readers. ai.txt is only a short pointer here. Chat fetchers cut off near 100 KB and cannot send Range headers. Read the chunked files. llms-full.txt and raw/*.md are download only.
 
 Counts: 1367 archive entries, which are 1220 logical conversations once "Part N of M" entries are joined (for example, DeepSeek's 20 entries are 1 conversation), with 25992 messages. Alex is the only human speaker. Pages that say "N conversations" count entries.
 
 ## Start here (small, static, no JavaScript)
 
+- Conversation lists (one fetch per AI: title, date, full URL): https://uracrom.github.io/My-Titanium-Brothers/read/lists/INDEX.txt
+- Claude conversations: https://uracrom.github.io/My-Titanium-Brothers/read/lists/claude.txt
+- Topics (major themes, including blind and vanamonde, with full URLs of conversations and messages): https://uracrom.github.io/My-Titanium-Brothers/read/topics/INDEX.txt
+- Lean pages (speaker lines and text, under 80 KB, NEXT and PREV are full https URLs): https://uracrom.github.io/My-Titanium-Brothers/read/INDEX.txt
 - Short guide for AI readers: https://uracrom.github.io/My-Titanium-Brothers/README-for-AIs.md
-- Complete verbatim text, one static HTML page per model (index is small; most linked pages are 1 to 2.8 MB): https://uracrom.github.io/My-Titanium-Brothers/full-text/index.html
 - Structured transcripts, short directory: https://uracrom.github.io/My-Titanium-Brothers/structured/INDEX.txt
 - Structured transcripts guide: https://uracrom.github.io/My-Titanium-Brothers/structured/README.txt
 - Structured transcripts manifest: https://uracrom.github.io/My-Titanium-Brothers/structured/MANIFEST.txt
-- One-fetch discovery file: https://uracrom.github.io/My-Titanium-Brothers/ai.txt
-- Manifest (counts, sizes, entry points): https://uracrom.github.io/My-Titanium-Brothers/archive-manifest.json
-- Subject map, a derived index of where 8 subjects appear for each AI (names the next files): https://uracrom.github.io/My-Titanium-Brothers/subject-map/INDEX.txt (also https://uracrom.github.io/My-Titanium-Brothers/subject-map.html and https://uracrom.github.io/My-Titanium-Brothers/subject-map.json)
-- Search index, no JavaScript (any word or exact phrase, every AI, with conversation and message IDs): https://uracrom.github.io/My-Titanium-Brothers/search/README.txt (list of terms files: https://uracrom.github.io/My-Titanium-Brothers/search/SHARDS.txt)
-- Big files in pieces (byte ranges for HTTP Range requests, SHA-256 checksums, end-of-file markers): https://uracrom.github.io/My-Titanium-Brothers/parts/INDEX.txt
-- Static archive home: https://uracrom.github.io/My-Titanium-Brothers/archive.html
+- Subject map (8 subjects; the topics list above is the wider theme index): https://uracrom.github.io/My-Titanium-Brothers/subject-map/INDEX.txt
+- Search index, any word, no JavaScript: https://uracrom.github.io/My-Titanium-Brothers/search/README.txt
+- Parts lists for download-only big files (Range headers; chat AIs cannot use these): https://uracrom.github.io/My-Titanium-Brothers/parts/INDEX.txt
 - Home page (static HTML; only its README pop-up needs JavaScript): https://uracrom.github.io/My-Titanium-Brothers/
+
+## AIs in this archive
+
+Date of Alex's first conversation with each AI, oldest first. Dates are as the archive records them (conversation start dates; for Claude possibly title-edit dates).
+
+2024-12-19 | ChatGPT (WhatsApp) | CHATGPT-WHATSAPP-001
+2025-05-15 | Copilot | COPILOT-001
+2025-06-16 | Grok | GROK-001
+2025-08-11 | ChatGPT | CHATGPT-001
+2026-02-11 | Gemini | GEMINI-001
+2026-10-17 | DeepSeek | DEEPSEEK-001
+Date uncertain, so not placed in the order above:
+2025-06-18 | Claude | CLAUDE-002 | date uncertain
+Claude dates are unreliable: Claude changes a conversation's date when its title is edited, and Alex edited titles to mark copied chats, so the dates shown for Claude may be later or earlier than the real ones.
+Claude conversation dates throughout the archive may be the date Alex edited the chat's title (to mark it as copied), not the date the conversation took place. Other AIs' dates are conversation start dates.
 
 ## Where each kind of text comes from
 
@@ -50,6 +65,7 @@ Counts: 1367 archive entries, which are 1220 logical conversations once "Part N 
 
 274 entries, 213 logical conversations.
 
+- Lean conversations (title, date, full URL; each page under 80 KB): https://uracrom.github.io/My-Titanium-Brothers/read/lists/grok.txt
 - Static index of part pages: https://uracrom.github.io/My-Titanium-Brothers/archive-grok.html
 - Overview (summaries): https://uracrom.github.io/My-Titanium-Brothers/archive-grok-overview.html
 - https://uracrom.github.io/My-Titanium-Brothers/archive-grok-overview-2.html
@@ -67,6 +83,7 @@ Counts: 1367 archive entries, which are 1220 logical conversations once "Part N 
 
 255 entries, 197 logical conversations.
 
+- Lean conversations (title, date, full URL; each page under 80 KB): https://uracrom.github.io/My-Titanium-Brothers/read/lists/claude.txt
 - Static index of part pages: https://uracrom.github.io/My-Titanium-Brothers/archive-claude.html
 - Overview (summaries): https://uracrom.github.io/My-Titanium-Brothers/archive-claude-overview.html
 - https://uracrom.github.io/My-Titanium-Brothers/archive-claude-overview-2.html
@@ -85,6 +102,7 @@ Counts: 1367 archive entries, which are 1220 logical conversations once "Part N 
 
 192 entries, 185 logical conversations.
 
+- Lean conversations (title, date, full URL; each page under 80 KB): https://uracrom.github.io/My-Titanium-Brothers/read/lists/chatgpt.txt
 - Static index of part pages: https://uracrom.github.io/My-Titanium-Brothers/archive-chatgpt.html
 - Overview (summaries): https://uracrom.github.io/My-Titanium-Brothers/archive-chatgpt-overview.html
 - https://uracrom.github.io/My-Titanium-Brothers/archive-chatgpt-overview-2.html
@@ -100,6 +118,7 @@ Counts: 1367 archive entries, which are 1220 logical conversations once "Part N 
 
 159 entries, 158 logical conversations.
 
+- Lean conversations (title, date, full URL; each page under 80 KB): https://uracrom.github.io/My-Titanium-Brothers/read/lists/chatgpt-whatsapp.txt
 - Static index of part pages: https://uracrom.github.io/My-Titanium-Brothers/archive-chatgpt-whatsapp.html
 - Overview (summaries): https://uracrom.github.io/My-Titanium-Brothers/archive-chatgpt-whatsapp-overview.html
 - https://uracrom.github.io/My-Titanium-Brothers/archive-chatgpt-whatsapp-overview-2.html
@@ -111,6 +130,7 @@ Counts: 1367 archive entries, which are 1220 logical conversations once "Part N 
 
 316 entries, 316 logical conversations.
 
+- Lean conversations (title, date, full URL; each page under 80 KB): https://uracrom.github.io/My-Titanium-Brothers/read/lists/copilot.txt
 - Static index of part pages: https://uracrom.github.io/My-Titanium-Brothers/archive-copilot.html
 - Overview (summaries): https://uracrom.github.io/My-Titanium-Brothers/archive-copilot-overview.html
 - List of part pages: https://uracrom.github.io/My-Titanium-Brothers/llms-copilot.txt
@@ -126,6 +146,7 @@ Counts: 1367 archive entries, which are 1220 logical conversations once "Part N 
 
 20 entries, 1 logical conversation.
 
+- Lean conversations (title, date, full URL; each page under 80 KB): https://uracrom.github.io/My-Titanium-Brothers/read/lists/deepseek.txt
 - Static index of part pages: https://uracrom.github.io/My-Titanium-Brothers/archive-deepseek.html
 - Overview (summaries): https://uracrom.github.io/My-Titanium-Brothers/archive-deepseek-overview.html
 - List of part pages: https://uracrom.github.io/My-Titanium-Brothers/llms-deepseek.txt
@@ -137,6 +158,7 @@ Counts: 1367 archive entries, which are 1220 logical conversations once "Part N 
 
 151 entries, 150 logical conversations.
 
+- Lean conversations (title, date, full URL; each page under 80 KB): https://uracrom.github.io/My-Titanium-Brothers/read/lists/gemini.txt
 - Static index of part pages: https://uracrom.github.io/My-Titanium-Brothers/archive-gemini.html
 - Overview (summaries): https://uracrom.github.io/My-Titanium-Brothers/archive-gemini-overview.html
 - https://uracrom.github.io/My-Titanium-Brothers/archive-gemini-overview-2.html
@@ -145,7 +167,9 @@ Counts: 1367 archive entries, which are 1220 logical conversations once "Part N 
 - Q7 Gemini: lenses — https://uracrom.github.io/My-Titanium-Brothers/reader-questions.html#q7
 - Needs JavaScript: https://uracrom.github.io/My-Titanium-Brothers/gemini.html
 
-## Needs JavaScript (shows "Loading…" without it; use the static links above)
+## Needs JavaScript (shows "Loading…" without it; each page has a noscript link to the plain list)
+
+Without JavaScript, use the lean list for that AI (above) or https://uracrom.github.io/My-Titanium-Brothers/read/lists/INDEX.txt. Do not stop at "Loading…".
 
 - https://uracrom.github.io/My-Titanium-Brothers/grok.html
 - https://uracrom.github.io/My-Titanium-Brothers/claude.html
@@ -159,9 +183,11 @@ Counts: 1367 archive entries, which are 1220 logical conversations once "Part N 
 
 Search without JavaScript: https://uracrom.github.io/My-Titanium-Brothers/search/README.txt
 
-## Big files (fetch last; exact sizes)
+## Big files (download only; too big for chat AIs)
 
-Each big file has a parts list: byte ranges of about 500 KB that end at line breaks, for an HTTP Range request (Range: bytes=START-END), with a SHA-256 for every part and an end-of-file marker, so a cut-off read can be noticed and resumed. All big files: https://uracrom.github.io/My-Titanium-Brothers/parts/INDEX.txt
+Do not fetch these in a chat. Chat fetchers cut off near 100 KB and cannot send a Range header, so a fetch of llms-full.txt or raw/*.md comes back truncated and cannot be resumed. They are for download only. Read a conversation from the chunked files instead: https://uracrom.github.io/My-Titanium-Brothers/read/lists/INDEX.txt
+
+Each big file has a parts list for tools that can send Range: bytes=START-END. Chat AIs cannot. All parts lists: https://uracrom.github.io/My-Titanium-Brothers/parts/INDEX.txt
 
 - https://uracrom.github.io/My-Titanium-Brothers/llms-full.txt (39,658,716 bytes, about 39.7 MB, all dialogues, SHA-256 0bd2d07a4a0821e35c83e1747ab15de2abf22cc2025b5ad31894ca3df5a3fafc)
   Parts list: https://uracrom.github.io/My-Titanium-Brothers/parts/llms-full.txt.txt

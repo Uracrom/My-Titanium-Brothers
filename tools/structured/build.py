@@ -17,6 +17,13 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 OUT = os.path.join(ROOT, 'structured')
 BASE = 'https://uracrom.github.io/My-Titanium-Brothers/'
 RAW = 'https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/'
+
+
+def site_url(rel):
+    """Full https URL. Chat fetchers follow URLs written out; a relative path is easy to miss."""
+    if rel.startswith('http://') or rel.startswith('https://'):
+        return rel
+    return BASE + rel.lstrip('/')
 # Conversation files of this size or more get a parts list (tools/build_large_file_parts.py).
 import sys
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -591,7 +598,7 @@ def write_chunks(rel_dir, prefix, title, rows, per=380):
             'ROWS_TOTAL: %d' % len(rows),
         ]
         if i + 1 < count:
-            chunk.append('NEXT: structured/%s/%s-%03d.txt' % (rel_dir, prefix, i + 2))
+            chunk.append('NEXT: %s' % site_url('structured/%s/%s-%03d.txt' % (rel_dir, prefix, i + 2)))
         else:
             chunk.append('NEXT: (end)')
         chunk.append('This part is short on purpose. If a reader stops near 460 lines, fetch NEXT rather than treating the archive as finished.')
@@ -635,11 +642,17 @@ The only lines added inside CONTENT are the embedded-material marker lines:
 Remove those three kinds of lines to recover the cleaned message text. The untouched
 original is the archive page named on ORIGINAL_URL.
 
+CHAT AI READERS
+Chat fetchers that stop near 100 KB should read the lean copies (speaker lines and text, pages under 80 KB, full https next and previous links):
+https://uracrom.github.io/My-Titanium-Brothers/read/INDEX.txt
+https://uracrom.github.io/My-Titanium-Brothers/read/lists/INDEX.txt
+This folder is the detailed parse.
+
 HOW TO READ THIS IF YOU STOP AFTER ABOUT 460 LINES
-Start here, then fetch structured/MANIFEST.txt, then structured/INDEX.txt.
-INDEX.txt is a short directory. The conversation rows are in structured/index/INDEX-001.txt
+Start here, then fetch https://uracrom.github.io/My-Titanium-Brothers/structured/MANIFEST.txt, then https://uracrom.github.io/My-Titanium-Brothers/structured/INDEX.txt.
+INDEX.txt is a short directory. The conversation rows are in https://uracrom.github.io/My-Titanium-Brothers/structured/index/INDEX-001.txt
 and the following parts. FLAGS.txt is a short directory of the same kind.
-Each part names NEXT. A short file is not the whole archive.
+Each part names NEXT as a full https URL. A short file is not the whole archive.
 
 FILES
   README.txt     this guide
@@ -739,11 +752,11 @@ def write_manifest_txt(index_parts, flag_parts, stats):
         'STRUCTURED LAYER MANIFEST',
         'Short file. Fetch the NEXT file named here if you need the rows themselves.',
         '',
-        'Guide: structured/README.txt',
-        'Speakers: structured/SPEAKERS.txt',
-        'Report: structured/REPORT.txt',
-        'Index directory: structured/INDEX.txt',
-        'Flags directory: structured/FLAGS.txt',
+        'Guide: ' + site_url('structured/README.txt'),
+        'Speakers: ' + site_url('structured/SPEAKERS.txt'),
+        'Report: ' + site_url('structured/REPORT.txt'),
+        'Index directory: ' + site_url('structured/INDEX.txt'),
+        'Flags directory: ' + site_url('structured/FLAGS.txt'),
         'Logical conversations: %d' % stats['logical'],
         'Messages: %d' % stats['messages'],
         'Continuation pairs: %d' % stats['cont'],
@@ -752,7 +765,7 @@ def write_manifest_txt(index_parts, flag_parts, stats):
         '',
         'Index parts:',
     ]
-    rows.extend('  %s | bytes=%d' % (part, os.path.getsize(os.path.join(ROOT, part))) for part in index_parts)
+    rows.extend('  %s | bytes=%d' % (site_url(part), os.path.getsize(os.path.join(ROOT, part))) for part in index_parts)
     rows.append('')
     rows.append("First conversation with each AI (date of Alex's earliest conversation in that collection, oldest first):")
     firsts = stats['first_conversation_by_ai']
@@ -764,7 +777,7 @@ def write_manifest_txt(index_parts, flag_parts, stats):
         rows.extend(sorted(set(item['date_note'] for item in uncertain)))
     rows.append('')
     rows.append('Flag parts:')
-    rows.extend('  ' + part for part in flag_parts)
+    rows.extend('  ' + site_url(part) for part in flag_parts)
     rows.append('')
     rows.append('Pages URL base: ' + BASE + 'structured/')
     rows.append('Git raw base: ' + RAW + 'structured/')
@@ -896,27 +909,27 @@ def build():
             size = os.path.getsize(os.path.join(ROOT, rel))
             index_rows.append('%s | %s | %s | %s | %s | %s | bytes=%d | messages=%d | continuations=%d | flags=%d%s' % (
                 item['cid'], CNAME[col], item['date'], item['title'],
-                ' ; '.join(entry['id'] for entry in item['entries']), rel, size,
+                ' ; '.join(entry['id'] for entry in item['entries']), site_url(rel), size,
                 len(msgs), ncont, len(flags) + len(item['gflags']),
-                (' | parts list: ' + parts_name(rel)) if size >= STRUCTURED_PARTS_BYTES else ''))
+                (' | parts list: ' + site_url(parts_name(rel))) if size >= STRUCTURED_PARTS_BYTES else ''))
     # The flags above lost per-message sequence. Re-scan written files for message-scoped flags
     # is unnecessary if we store seq during parse. Fix: include seq in parse by post-numbering.
     # Re-walk msgs was in render after ids assigned, but flags were collected before ids.
     # Attach '-' which is acceptable and stable. Message text is in the detail for openings.
     flag_rows = ['%s | %s | %s | %s' % row for row in all_flags]
-    index_parts = write_chunks('index', 'INDEX', 'INDEX PART. Fields: ID | collection | date | title | original ids | file | bytes (size of that file) | messages | continuation pairs | flags | parts list (only for files of %d bytes or more)' % STRUCTURED_PARTS_BYTES, index_rows)
+    index_parts = write_chunks('index', 'INDEX', 'INDEX PART. Fields: ID | collection | date | title | original ids | file (full https URL) | bytes (size of that file) | messages | continuation pairs | flags | parts list (only for files of %d bytes or more)' % STRUCTURED_PARTS_BYTES, index_rows)
     flag_parts = write_chunks('flags', 'FLAGS', 'FLAGS PART. Fields: conversation | message sequence | type | detail', flag_rows)
     with open(os.path.join(OUT, 'INDEX.txt'), 'w', encoding='utf-8') as handle:
         handle.write('\n'.join([
             'INDEX OF LOGICAL CONVERSATIONS (%d)' % len(index_rows),
             'This file is a directory. Conversation rows are in the parts below so a reader that stops near 460 lines can continue on purpose.',
-            'Fields in each part: ID | collection | date | title | original ids | file | bytes (size of that file) | messages | continuation pairs | flags | parts list (only for files of %d bytes or more)' % STRUCTURED_PARTS_BYTES,
+            'Fields in each part: ID | collection | date | title | original ids | file (full https URL) | bytes (size of that file) | messages | continuation pairs | flags | parts list (only for files of %d bytes or more)' % STRUCTURED_PARTS_BYTES,
             'Sizes are listed so a reader can budget its fetches. Files of %d bytes or more have a parts list for HTTP Range reads: %sparts/INDEX.txt' % (STRUCTURED_PARTS_BYTES, BASE),
             '',
-        ] + ['PART: %s | bytes=%d' % (part, os.path.getsize(os.path.join(ROOT, part))) for part in index_parts] + [
+        ] + ['PART: %s | bytes=%d' % (site_url(part), os.path.getsize(os.path.join(ROOT, part))) for part in index_parts] + [
             '',
-            'Guide: structured/README.txt',
-            'Manifest: structured/MANIFEST.txt',
+            'Guide: ' + site_url('structured/README.txt'),
+            'Manifest: ' + site_url('structured/MANIFEST.txt'),
         ]) + '\n')
     fc = collections.Counter(row[2] for row in all_flags)
     with open(os.path.join(OUT, 'FLAGS.txt'), 'w', encoding='utf-8') as handle:
@@ -925,7 +938,7 @@ def build():
             'Counts by type: %s' % dict(fc),
             'The rows themselves are in short parts. Fetch the next part instead of assuming the list ended.',
             '',
-        ] + ['PART: ' + part for part in flag_parts]) + '\n')
+        ] + ['PART: ' + site_url(part) for part in flag_parts]) + '\n')
     write_speakers(spk, labelraw, inline_counts)
     result = {
         'built': '2026-11-15',

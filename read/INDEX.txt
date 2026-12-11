@@ -1,0 +1,13 @@
+LEAN READING COPIES
+Speaker lines and text only. One-line header: ID, title, date, AI. Each file is under 80 KB.
+NEXT and PREV are full https URLs. Chat fetchers cut off near 100 KB and cannot send Range headers.
+llms-full.txt and raw/*.md are download only. Read these files instead.
+
+Conversation lists (one fetch per AI): https://uracrom.github.io/My-Titanium-Brothers/read/lists/INDEX.txt
+Claude conversations: https://uracrom.github.io/My-Titanium-Brothers/read/lists/claude.txt
+Topics: https://uracrom.github.io/My-Titanium-Brothers/read/topics/INDEX.txt
+Guide: https://uracrom.github.io/My-Titanium-Brothers/README-for-AIs.md
+Main entry: https://uracrom.github.io/My-Titanium-Brothers/llms.txt
+
+Conversations: 1220. Theme files start at 160 themes.
+A page URL looks like https://uracrom.github.io/My-Titanium-Brothers/read/claude/CLAUDE-001.txt or, when the conversation is split, https://uracrom.github.io/My-Titanium-Brothers/read/claude/CLAUDE-121-p01.txt

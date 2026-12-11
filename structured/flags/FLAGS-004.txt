@@ -2,7 +2,7 @@ FLAGS PART. Fields: conversation | message sequence | type | detail
 PART: 4 of 5
 ROWS_IN_THIS_PART: 380
 ROWS_TOTAL: 1855
-NEXT: structured/flags/FLAGS-005.txt
+NEXT: https://uracrom.github.io/My-Titanium-Brothers/structured/flags/FLAGS-005.txt
 This part is short on purpose. If a reader stops near 460 lines, fetch NEXT rather than treating the archive as finished.
 
 CLAUDE-123 | 196 | EMPTY_MESSAGE | Speaker label followed by no text before the next label. Preserved as an empty message.

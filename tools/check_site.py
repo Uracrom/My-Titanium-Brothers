@@ -320,7 +320,11 @@ class Checker(object):
                 targets.append(self.resolve_site_path(match.group(0)))
             if rel == 'structured/INDEX.txt':
                 for match in PART_LINE_RE.finditer(text):
-                    targets.append(('internal', match.group(1), ''))
+                    token = match.group(1)
+                    if token.startswith('http://') or token.startswith('https://'):
+                        targets.append(self.resolve_site_path(token))
+                    else:
+                        targets.append(('internal', token, ''))
             # One warning per template URL, not one per repeated copy.
             reported_templates = set()
             seen_targets = set()
@@ -421,21 +425,7 @@ class Checker(object):
                 self.ok('%s states the same entry, logical conversation, and message totals as the files.' % name)
 
     def _check_model_lines(self, by_entries, by_logical):
-        ai = read_text('ai.txt')
-        found = {}
-        for match in re.finditer(r'([A-Za-z][A-Za-z ()]*?) (\d+) / (\d+)', ai):
-            name = match.group(1).strip().rstrip(',')
-            if name in KEY_BY_NAME:
-                found[name] = (int(match.group(2)), int(match.group(3)))
-        for name in KEY_BY_NAME:
-            if name not in found:
-                self.error('ai.txt does not state entries / logical conversations for %s.' % name)
-                continue
-            key = KEY_BY_NAME[name]
-            entries, logical = found[name]
-            self._expect('ai.txt', '%s entries' % name, entries, by_entries[key])
-            self._expect('ai.txt', '%s logical conversations' % name, logical, by_logical[key])
-
+        # ai.txt is a short pointer. Per-model counts live in llms.txt (checked below).
         llms = read_text('llms.txt')
         for match in re.finditer(
             r'^## (.+)\n\n(\d+) entries, (\d+) logical conversation',
@@ -755,7 +745,8 @@ class Checker(object):
         claim_re = re.compile(r'"([a-z0-9]+)" is in (search/terms/[a-z0-9_]+\.txt)')
         ref_re = re.compile(r'\b([A-Z]+(?:-[A-Z]+)*-\d{3}):(\d{3})\*')
         checked = 0
-        for rel in ('ai.txt', 'README-for-AIs.md'):
+        # ai.txt is a short pointer. The worked example lives in the guide.
+        for rel in ('README-for-AIs.md',):
             for line in read_text(rel).splitlines():
                 for word, terms in claim_re.findall(line):
                     checked += 1
@@ -830,10 +821,16 @@ class Checker(object):
                         self.error('%s links to %s without its size (| bytes=N).' % (rel, path))
                 if is_index and ' | bytes=' in line:
                     path = line.split(' | ')[5]
+                    if path.startswith('http://') or path.startswith('https://'):
+                        kind, path, _fragment = self.resolve_site_path(path)
+                        if kind != 'internal':
+                            self.error('%s has a conversation URL that is not in this repository.' % rel)
+                            continue
                     size = file_size(path) or 0
                     expected = parts_name(path)
+                    full_expected = SITE + '/' + expected
                     if size >= STRUCTURED_LARGE_BYTES:
-                        if ('parts list: ' + expected) not in line:
+                        if ('parts list: ' + expected) not in line and ('parts list: ' + full_expected) not in line:
                             self.error('%s: %s is %d bytes but its row does not name %s.' % (rel, path, size, expected))
                         elif file_size(expected) is None:
                             self.error('%s names %s, which is missing. Run: python3 tools/build_large_file_parts.py' % (rel, expected))
@@ -870,7 +867,7 @@ class Checker(object):
             return
         row_re = re.compile(r'^(?:- |  )?(\d{4}-\d{2}-\d{2}) \| (.+?) \| ([A-Z]+(?:-[A-Z]+)*-\d{3})( \| date uncertain)?$')
         start = len(self.errors)
-        for rel, heading in (('ai.txt', '## AIs in this archive'), ('README-for-AIs.md', '## AIs in this archive'),
+        for rel, heading in (('llms.txt', '## AIs in this archive'), ('README-for-AIs.md', '## AIs in this archive'),
                              ('structured/MANIFEST.txt', 'First conversation with each AI')):
             text = read_text(rel)
             if heading not in text:
@@ -890,11 +887,11 @@ class Checker(object):
                   for x in data.get('first_conversation_by_ai') or []]
         if listed != expected:
             self.error('archive-manifest.json structured_archive.first_conversation_by_ai does not match the structured index.')
-        for rel in ('ai.txt', 'README-for-AIs.md'):
+        for rel in ('llms.txt', 'README-for-AIs.md'):
             if 'Claude conversation dates throughout the archive may be the date Alex edited' not in read_text(rel):
                 self.error('%s is missing the general note that Claude conversation dates may be title-edit dates.' % rel)
         if len(self.errors) == start:
-            self.ok('First conversation dates for %d AIs agree in ai.txt, README-for-AIs.md, structured/MANIFEST.txt and '
+            self.ok('First conversation dates for %d AIs agree in llms.txt, README-for-AIs.md, structured/MANIFEST.txt and '
                     'archive-manifest.json with the structured index; uncertain dates (%s) are flagged and kept out of the order.'
                     % (len(expected), ', '.join(sorted(UNCERTAIN_DATES))))
 
