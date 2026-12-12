@@ -1,0 +1,91 @@
+/* Large Home button for people reading on a phone.
+   Sticky at the top of every HTML page. A second copy sits at the
+   bottom of the page (not sticky) so a long conversation still ends
+   with a way home. The button is inside <nav>, which read-aloud.js
+   skips, so the word Home is not spoken as conversation text.
+
+   --site-home-height is the sticky bar's height. conversation.html's
+   search bar sticks just below it. */
+:root {
+  --site-home-button: 72px;
+  --site-home-pad: 12px;
+  --site-home-border: 4px;
+  --site-home-height: calc(
+    var(--site-home-button) + (var(--site-home-pad) * 2) + var(--site-home-border) + env(safe-area-inset-top, 0px)
+  );
+}
+
+nav.site-home,
+nav.site-home * {
+  box-sizing: border-box;
+}
+
+nav.site-home {
+  position: sticky;
+  top: 0;
+  z-index: 70;
+  display: flex;
+  align-items: center;
+  margin: 0 0 16px;
+  padding: var(--site-home-pad);
+  padding-top: calc(var(--site-home-pad) + env(safe-area-inset-top, 0px));
+  background: #1c1408;
+  border-bottom: var(--site-home-border) solid #e6b34d;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+}
+
+nav.site-home-end {
+  position: static;
+  margin-top: 2.5rem;
+  margin-bottom: 0;
+  padding-top: var(--site-home-pad);
+  border-bottom: 0;
+  border-top: var(--site-home-border) solid #e6b34d;
+  box-shadow: none;
+}
+
+.site-home a.site-home-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--site-home-button);
+  min-width: 8.5rem;
+  padding: 12px 28px;
+  border: 3px solid #fff8ea;
+  border-radius: 14px;
+  background: #e6b34d;
+  color: #1c1408;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: 0.01em;
+  text-decoration: none;
+  touch-action: manipulation;
+}
+
+.site-home a.site-home-btn:visited {
+  color: #1c1408;
+}
+
+.site-home a.site-home-btn:hover,
+.site-home a.site-home-btn:active {
+  background: #f3cc78;
+  color: #1c1408;
+}
+
+.site-home a.site-home-btn:focus-visible {
+  outline: 3px solid #fff8ea;
+  outline-offset: 3px;
+}
+
+/* The conversation viewer's search bar is also sticky. Keep it under Home. */
+.csbar {
+  top: var(--site-home-height);
+}
+
+@media (max-width: 700px) {
+  .site-home a.site-home-btn {
+    width: 100%;
+  }
+}

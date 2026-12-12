@@ -35,8 +35,8 @@ a{color:var(--accent);}
 
 @media(max-width:600px){header,main{padding-left:20px;padding-right:20px;}}
 </style>
-<link rel="stylesheet" href="read-aloud.css"><script src="read-aloud.js" defer></script></head>
-<body>
+<link rel="stylesheet" href="read-aloud.css"><script src="read-aloud.js" defer></script><link rel="stylesheet" href="home-nav.css"></head>
+<body><nav class="site-home" aria-label="Home"><a class="site-home-btn" href="https://uracrom.github.io/My-Titanium-Brothers/">Home</a></nav>
 <header>
   <a class="back" href="index.html">← Home</a>
   <h1>Reader questions</h1>
@@ -253,5 +253,5 @@ document.querySelectorAll('form.rq').forEach(function(f){
   });
 });
 </script>
-</body>
+<nav class="site-home site-home-end" aria-label="Home"><a class="site-home-btn" href="https://uracrom.github.io/My-Titanium-Brothers/">Home</a></nav></body>
 </html>
