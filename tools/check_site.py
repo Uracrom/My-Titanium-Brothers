@@ -914,6 +914,24 @@ class Checker(object):
                 % len(read_aloud_include.html_pages())
             )
 
+    def check_home_nav(self):
+        """Every HTML page has a large Home link back to the site root."""
+        sys.path.insert(0, os.path.join(ROOT, 'tools'))
+        import home_nav_include
+        bad = home_nav_include.problems()
+        if bad:
+            sample = ', '.join('%s (%s)' % (rel, why) for rel, why in bad[:8])
+            self.error(
+                '%d HTML page(s) are missing the Home button, for example %s. '
+                'Run: python3 tools/home_nav_include.py'
+                % (len(bad), sample)
+            )
+        else:
+            self.ok(
+                'Every HTML page has a Home button linking to %s (%d pages).'
+                % (home_nav_include.HOME_URL, len(home_nav_include.html_pages()))
+            )
+
     def check_large_file_parts(self):
         """The parts lists must describe the large files exactly as they are now."""
         sys.path.insert(0, os.path.join(ROOT, 'tools'))
@@ -1243,6 +1261,7 @@ def main():
     checker.check_stated_byte_phrases()
     checker.check_links()
     checker.check_read_aloud()
+    checker.check_home_nav()
     checker.check_index_pages(entries)
     checker.check_index_ids(entries)
     checker.check_discovery_sync()

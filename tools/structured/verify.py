@@ -345,7 +345,7 @@ def main():
     lines = [
         'STRUCTURED ARCHIVE BUILD REPORT - %s' % stats['built'],
         'Source git commit recorded at build: %s' % stats['commit'],
-        'SHA-256 list: tools/structured/original-hashes.sha256. Existing article bodies keep their hashes. The 2026-11-15 Copilot addition appended new pages and updated only the hashes of the files that addition changed. The 2026-12-09 CLAUDE-001 correction changed the displayed date 2024-07-01 to 2025-07-01 in the hashed files that show it, and updated those hashes. The 2026-12-10 refresh updated the hashes of the archive HTML pages whose only change since the previous hash was the read-aloud stylesheet and script tags. Conversation text was not changed. Anchor ids were not changed.',
+        'SHA-256 list: tools/structured/original-hashes.sha256. Existing article bodies keep their hashes. The 2026-11-15 Copilot addition appended new pages and updated only the hashes of the files that addition changed. The 2026-12-09 CLAUDE-001 correction changed the displayed date 2024-07-01 to 2025-07-01 in the hashed files that show it, and updated those hashes. The 2026-12-10 refresh updated the hashes of the archive HTML pages whose only change since the previous hash was the read-aloud stylesheet and script tags. The 2026-12-12 refresh updated the hashes of the archive HTML pages whose only change since the previous hash was a Home link at the top and bottom of the page. Conversation text was not changed. Anchor ids were not changed.',
         '',
         '1. PARALLEL LAYER',
         ' - structured/ holds README.txt, MANIFEST.txt, INDEX.txt, index/INDEX-*.txt, SPEAKERS.txt, FLAGS.txt, flags/FLAGS-*.txt, REPORT.txt, and one TXT per logical conversation.',
