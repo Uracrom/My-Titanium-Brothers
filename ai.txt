@@ -16,7 +16,7 @@ Guide: https://uracrom.github.io/My-Titanium-Brothers/README-for-AIs.md
 The archive has 1367 entries. Joined back together, they are 1220 logical conversations, with 25992 messages.
 
 Also indexed: structured/README.txt, structured/INDEX.txt, structured/MANIFEST.txt, subject-map/INDEX.txt, search/README.txt, parts/INDEX.txt.
-llms-full.txt (39,658,716 bytes, about 39.8 MB) and raw/*.md are too big for chat AIs. Download only. Use the chunked files above.
+llms-full.txt (39,759,571 bytes, about 39.8 MB) and raw/*.md are too big for chat AIs. Download only. Use the chunked files above.
 
 The home page itself is static HTML. Only its README pop-up needs JavaScript. The per-model pages (claude.html and the others), search.html, and conversation.html need JavaScript and show "Loading…" without it. Each has a noscript link to the plain list.
 Home: https://uracrom.github.io/My-Titanium-Brothers/

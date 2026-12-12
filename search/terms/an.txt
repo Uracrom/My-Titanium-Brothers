@@ -3,7 +3,7 @@ KEYS: an ao | 370 words, from "ana" to "aother". How to use: https://uracrom.git
 Line format: word | messages | Alexomata-own-words messages | conversations | MESSAGES or COMMON | CONVERSATION-ID:NNN,NNN*; ...   (* = Alexomata wrote the word himself). If the last field is "SEE search/common/<word>.txt (bytes=N)" or "SEE search/long/<word>.txt (bytes=N)", the full list is in that file (N bytes). COMMON words always use a list file and list CONVERSATION-ID(messages) only.
 NEXT: https://uracrom.github.io/My-Titanium-Brothers/search/terms/ap.txt
 
-ana | 7 | 4 | 4 | MESSAGES | CLAUDE-094:057*,058; COPILOT-176:001*,004; COPILOT-295:031*; GROK-131:001*,002
+ana | 3 | 2 | 2 | MESSAGES | CLAUDE-094:057*,058; COPILOT-295:031*
 anabolic | 1 | 0 | 1 | MESSAGES | GEMINI-042:002
 anac | 1 | 0 | 1 | MESSAGES | GROK-114:025
 anachronistic | 1 | 0 | 1 | MESSAGES | GROK-057:044
