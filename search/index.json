@@ -16,16 +16,16 @@
  "max_line_chars": 2000,
  "common_limit": 3000,
  "counts": {
-  "words": 41252,
+  "words": 41250,
   "shards": 132,
   "messages": 25992,
   "conversations": 1220,
-  "references": 2275239,
+  "references": 2275235,
   "common": 61,
   "common_list_files": 61,
   "long_list_files": 3251,
   "largest_shard_bytes": 84004,
-  "total_shard_bytes": 7385951,
+  "total_shard_bytes": 7385828,
   "largest_list_bytes": 23481
  },
  "shards": [
@@ -132,8 +132,8 @@
    "file": "search/terms/ai.txt",
    "first": "ai1",
    "last": "always",
-   "terms": 314,
-   "bytes": 49227,
+   "terms": 313,
+   "bytes": 49195,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/ai.txt"
   },
   {
@@ -1550,7 +1550,7 @@
    "first": "ph",
    "last": "pkg",
    "terms": 285,
-   "bytes": 55503,
+   "bytes": 55513,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/ph.txt"
   },
   {
@@ -1573,7 +1573,7 @@
    "first": "pl",
    "last": "pontys",
    "terms": 390,
-   "bytes": 69703,
+   "bytes": 69668,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/pl.txt"
   },
   {
@@ -1810,8 +1810,8 @@
    "file": "search/terms/ro.txt",
    "first": "road",
    "last": "s8",
-   "terms": 303,
-   "bytes": 50708,
+   "terms": 302,
+   "bytes": 50642,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/ro.txt"
   },
   {

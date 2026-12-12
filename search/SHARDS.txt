@@ -3,7 +3,7 @@ How to use: https://uracrom.github.io/My-Titanium-Brothers/search/README.txt
 Make the shard key of your word (remove accents, lowercase, apostrophes removed, every character outside a-z and 0-9 becomes _, then add _ at the end).
 Find the LONGEST key in the KEYS column that is the start of your shard key; FILE on that row is your terms file.
 Example: "titanium" -> shard key "titanium_" -> the row whose KEYS contain the longest start of "titanium_" (such as "ti" or "tit").
-41252 words in 132 terms files. Base URL for FILE: https://uracrom.github.io/My-Titanium-Brothers/ (raw mirror: https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/)
+41250 words in 132 terms files. Base URL for FILE: https://uracrom.github.io/My-Titanium-Brothers/ (raw mirror: https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/)
 
 FILE | KEYS (space-separated) | FIRST WORD | LAST WORD | WORDS | BYTES
 search/terms/0.txt | 0 | 00000000000465 | 0xffffff | 85 | 13516
@@ -13,7 +13,7 @@ search/terms/5.txt | 5 6 7 8 9 | 5000 | 9the | 331 | 40691
 search/terms/_.txt | _ a1 a2 a3 a4 aa ab | ø₀ | abysses | 263 | 36515
 search/terms/ac.txt | ac | ac | acutely | 292 | 62462
 search/terms/ad.txt | ad ae af ag ah | ad5a | ahn | 381 | 78163
-search/terms/ai.txt | ai aj ak al | ai1 | always | 314 | 49227
+search/terms/ai.txt | ai aj ak al | ai1 | always | 313 | 49195
 search/terms/am.txt | am | ama | amygdala | 134 | 24318
 search/terms/an.txt | an ao | ana | aother | 369 | 63603
 search/terms/ap.txt | ap aq | apagá | aquire | 241 | 38240
@@ -93,8 +93,8 @@ search/terms/ou.txt | ou ov ow ox oz p0 p5 pa_ pac pad | ou | pádua | 387 | 562
 search/terms/pag.txt | pag pai pal pam pan pao pap par pas | paga | pasture | 389 | 70849
 search/terms/pat.txt | pat pau pav paw pay paz pb pc pd pe_ pea peb pec ped pee peg peh pei pej pel pen peo pep peq | patagonia | pequenos | 258 | 44706
 search/terms/per.txt | per pes pet pey pf | per | pfo | 322 | 57794
-search/terms/ph.txt | ph pi pk | ph | pkg | 285 | 55503
-search/terms/pl.txt | pl pm pn po_ poa poc pod poe poi pok pol pom pon | pl | pontys | 390 | 69703
+search/terms/ph.txt | ph pi pk | ph | pkg | 285 | 55513
+search/terms/pl.txt | pl pm pn po_ poa poc pod poe poi pok pol pom pon | pl | pontys | 390 | 69668
 search/terms/poo.txt | poo pop por pos pot pou pov pow pox pp pq pr_ pra | poof | prazo | 317 | 56058
 search/terms/pre.txt | pre | pre | preythe | 363 | 61072
 search/terms/pri.txt | pri pro_ proa prob proc prod prof prog proh proi proj prok prol prom pron proo | price | prookes | 339 | 71935
@@ -108,7 +108,7 @@ search/terms/rei.txt | rei rej rek rel rem ren reo | reidentification | reorient
 search/terms/rep.txt | rep req rer | repaid | rerun | 185 | 42561
 search/terms/res.txt | res ret reu | res | reusing | 362 | 78516
 search/terms/rev.txt | rev rew rex rey rg rh ri rl rm rn | reveal | rnas | 328 | 65967
-search/terms/ro.txt | ro rp rs rt ru rv rw ry s0 s1 s2 s3 s4 s8 | road | s8 | 303 | 50708
+search/terms/ro.txt | ro rp rs rt ru rv rw ry s0 s1 s2 s3 s4 s8 | road | s8 | 302 | 50642
 search/terms/sa.txt | sa | saatchi | says | 281 | 45403
 search/terms/sc.txt | sc sd se_ sea seb sec sed see sef seg seh sei sej | scaffold | sejam | 389 | 80385
 search/terms/sel.txt | sel sem sen seo sep seq ser ses set seu sev sew sex sf sg | selada | sgr | 317 | 61772

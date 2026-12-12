@@ -32,7 +32,7 @@ None.
 - Subject map: 24 files, 8 topics; line limits, NEXT chains, counts, IDs and 63 quotes agree.
 - The subject map files equal a fresh run of tools/build_subject_map.py (24 files).
 - Checked 24 SHA-256 checksums stated next to repository files.
-- Search index: 132 terms files, 41252 words; every file is listed, under 250000 bytes and 400 lines, and on the NEXT chain.
+- Search index: 132 terms files, 41250 words; every file is listed, under 250000 bytes and 400 lines, and on the NEXT chain.
 - Search lines: 3448 search files, no line over 2000 characters; 3312 SEE pointers (61 COMMON words, all in search/common/) each resolve to a list file of the stated size, and every list file is named once.
 - The search index equals a fresh run of tools/build_search_index.py (3448 files).
 - Checked 1 worked search examples in the guides against the index.

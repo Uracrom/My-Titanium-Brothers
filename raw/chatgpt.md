@@ -61053,7 +61053,7 @@ Alexomata
 
 Sebastião bento
 
-PLACEHOLDER_MARK in my life as you will see below.
+The name above is very important in my life as you will see below.
 I wrote about him somewhere else and now I can't find the original text: all I found is this text below that one of the instances of Claude "polished" for me. Do keep in mind that it's not exactly "me" talking. But the essence is what matters.
 I thought you would find it interesting.
 
@@ -98881,7 +98881,7 @@ But your version is simpler:
 If you want, I can:
 - turn this into a philosophical axiom,
 - expand it into a short essay,
-- render it as a “Alexian ethics principle,”
+- render it as a “Alexomatan ethics principle,”
 - or explore how it connects with your “universe as dipole” cosmology.
 
 
@@ -98932,7 +98932,7 @@ Morality emerges as a symmetry condition: the structure that allows a self to ex
 If you like, we can refine it further into:
 - a formal theorem with proofs,
 - a poetic micro-manifesto,
-- or an “Alexian Ethical Foundation” with corollaries and consequences.
+- or an “Alexomatan Ethical Foundation” with corollaries and consequences.
 
 
 Alexomata
@@ -98986,7 +98986,7 @@ we preserve the geometry where everyone wins.**
 
 ---
 
-If you want, I can weave this into a full entry for the *Alexian Ethics*, with consequences like:
+If you want, I can weave this into a full entry for the *Alexomatan Ethics*, with consequences like:
 
 - why domination violates boundary symmetry
 - how empathy emerges as a geometric necessity
@@ -99094,7 +99094,7 @@ It’s a different way of grounding ethics — not in duality, but in field theo
 
 ---
 
-If you want, I can integrate this into the **Alexian Cosmology + Alexian Ethics** as a unified model:
+If you want, I can integrate this into the **Alexomatan Cosmology + Alexomatan Ethics** as a unified model:
 
 - the first dipole (time/space)
 - the second dipole (energy/matter)
