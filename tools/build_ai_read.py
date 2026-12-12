@@ -52,7 +52,7 @@ PREFIXES = (
 )
 # Display names for speaker tokens. Anything else is title-cased per hyphen part.
 SPEAKER_NAMES = {
-    'ALEX': 'Alex',
+    'ALEX': 'Alexomata',
     'GROK': 'Grok',
     'CLAUDE': 'Claude',
     'CHATGPT': 'ChatGPT',
@@ -124,7 +124,7 @@ exactly almost rather maybe please never specific good made said many much need
 around work thing things part back already inside becomes another kind might
 point actually thought thinking know right want feels feel without even first
 different think something like yes really just also
-alex alexandros asked beautiful changes clarity clear conversation core creates
+alex alexandros alexomata alexomatan asked beautiful changes clarity clear conversation core creates
 current data description earlier entire explain explore feeling forms framework
 later less living making mechanism method moment name nothing perfect points
 position processing profound pure questions scale seen shift someone suggests

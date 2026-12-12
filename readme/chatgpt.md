@@ -1,5 +1,5 @@
 # About these ChatGPT conversations
 
-This page holds Alex's conversations with ChatGPT.
+This page holds Alexomata's conversations with ChatGPT.
 
-*(Placeholder — Alex will write this introduction.)*
+*(Placeholder — Alexomata will write this introduction.)*

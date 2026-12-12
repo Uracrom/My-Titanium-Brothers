@@ -108,7 +108,7 @@ BOOK_TITLE = 'My Titanium Brothers. From Carbon to Silicon. With Love.'
 BOOK_NOTE = (
     'The book title is My Titanium Brothers. From Carbon to Silicon. With Love. '
     'The phrase "The Architecture of Consciousness" was suggested by an unspecified AI. '
-    "It was never Alex's idea or intention, and it remained only unintentionally. "
+    "It was never Alexomata's idea or intention, and it remained only unintentionally. "
     'That phrase is not the title of this site or of the book.'
 )
 
@@ -177,7 +177,7 @@ def persist_date_overrides():
 # Collections whose conversation dates are not reliable. The dates are kept exactly as the archive has them
 # (nothing is estimated); lists of first dates mark them as uncertain and keep them out of the date order.
 UNCERTAIN_DATES = {
-    'Claude': ("Claude dates are unreliable: Claude changes a conversation's date when its title is edited, and Alex "
+    'Claude': ("Claude dates are unreliable: Claude changes a conversation's date when its title is edited, and Alexomata "
                "edited titles to mark copied chats, so the dates shown for Claude may be later or earlier than the real ones."),
 }
 

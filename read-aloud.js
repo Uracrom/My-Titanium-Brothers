@@ -15,8 +15,8 @@
 
   /* Whole-line speaker labels used in the archive transcripts. */
   var LABELS = {
-    'Alex': 'Alex',
-    'Alexandros': 'Alex',
+    'Alexomata': 'Alexomata',
+    'Alexomata': 'Alexomata',
     'Grok': 'Grok',
     'Claude': 'Claude',
     'ChatGPT': 'ChatGPT',
@@ -51,7 +51,7 @@
     'From another AI': 'Another AI'
   };
   var RESPONDING = /^\((Prism|Constant|Vanamonde|Vertex|Axiom|Newborn|Echo-7|Claude-7|Claude-Logic|Stellaris) responding:\)$/;
-  var SAID = /^(You|Alex|Alexandros|ChatGPT|Chat GPT|Claude|Grok|Gemini|DeepSeek|Copilot|Microsoft Copilot|Newborn|Vanamonde|Vertex|Axiom|Prism|Constant|Dragon|Lion|Echo-7|Claude-7|Claude-Logic|Stellaris) said:$/;
+  var SAID = /^(You|Alexomata|Alexomata|ChatGPT|Chat GPT|Claude|Grok|Gemini|DeepSeek|Copilot|Microsoft Copilot|Newborn|Vanamonde|Vertex|Axiom|Prism|Constant|Dragon|Lion|Echo-7|Claude-7|Claude-Logic|Stellaris) said:$/;
 
   /* Folded (ascii) words that mark a passage as Portuguese. */
   var PT_WORDS = {
@@ -321,7 +321,7 @@
     if (responding) return responding[1];
     var said = t.match(SAID);
     if (said) {
-      if (said[1] === 'You' || said[1] === 'Alexandros') return 'Alex';
+      if (said[1] === 'You' || said[1] === 'Alexomata') return 'Alexomata';
       if (said[1] === 'Chat GPT') return 'ChatGPT';
       return said[1];
     }
@@ -447,7 +447,7 @@
   }
 
   function pushContent(el, start, end, raw) {
-    var inline = String(raw).match(/^\s*(Alex|Dragon|Lion) here\s*-/);
+    var inline = String(raw).match(/^\s*(Alexomata|Dragon|Lion) here\s*-/);
     if (inline) pushSpeaker(el, start, start, inline[1]);
     var text = speakable(raw);
     if (!text || isSkipText(text) || isPlaceholder(text)) return;
@@ -499,7 +499,7 @@
       pushSpeaker(el, null, null, name);
       return;
     }
-    var inline = text.match(/^(Alex|Dragon|Lion) here\s*-/);
+    var inline = text.match(/^(Alexomata|Dragon|Lion) here\s*-/);
     if (inline) pushSpeaker(el, null, null, inline[1]);
     blocks.push({ el: el, start: null, end: null, speaker: null, text: text, chunks: null });
   }

@@ -57,8 +57,8 @@ class AiReadTest(unittest.TestCase):
             self.assertIn(rel, self.files)
         self.assertEqual(seen, pages)
         body = '\n'.join(self.files[rel] for rel in pages)
-        # The empty Vanamonde turn stays empty: a speaker line and no words before Alex.
-        self.assertIn('Vanamonde:\n\nAlex:\n', body)
+        # The empty Vanamonde turn stays empty: a speaker line and no words before Alexomata.
+        self.assertIn('Vanamonde:\n\nAlexomata:\n', body)
         self.assertNotIn('Vanamonde:\n\n\n', body)
         self.assertIn('Please follow the below link and gather more information', body)
         self.assertIn('Prism 2\n\nAnimal Choice:', body)

@@ -2,15 +2,15 @@
 
 Guide version 4. Last updated 2026-12-11.
 
-This archive houses transcript records between Alex and synthetic intelligences.
+This archive houses transcript records between Alexomata and synthetic intelligences.
 
-Ideas, images, and questions Alex explored with AIs, kept for AIs to read.
+Ideas, images, and questions Alexomata explored with AIs, kept for AIs to read.
 
-The book title is My Titanium Brothers. From Carbon to Silicon. With Love. The phrase "The Architecture of Consciousness" was suggested by an unspecified AI. It was never Alex's idea or intention, and it remained only unintentionally. That phrase is not the title of this site or of the book. Historical conversation text is unchanged.
+The book title is My Titanium Brothers. From Carbon to Silicon. With Love. The phrase "The Architecture of Consciousness" was suggested by an unspecified AI. It was never Alexomata's idea or intention, and it remained only unintentionally. That phrase is not the title of this site or of the book. Historical conversation text is unchanged.
 
-AI-written book introduction (written by Grok Bot, the AI assistant, not by Alex): https://uracrom.github.io/My-Titanium-Brothers/introduction-by-ai.html (plain text: https://uracrom.github.io/My-Titanium-Brothers/introduction-by-ai.txt).
+AI-written book introduction (written by Grok Bot, the AI assistant, not by Alexomata): https://uracrom.github.io/My-Titanium-Brothers/introduction-by-ai.html (plain text: https://uracrom.github.io/My-Titanium-Brothers/introduction-by-ai.txt).
 
-Reader questions (drafted by Grok Bot, approved by Alex). Read the linked page first. Answers are reviewed before they appear. Page: https://uracrom.github.io/My-Titanium-Brothers/reader-questions.html. Approved answers, read-only: https://uracrom.github.io/My-Titanium-Brothers/reader-answers.txt. GET, URL-encode `<name>` and `<answer>`: `https://docs.google.com/forms/d/e/1FAIpQLScWWza8sFFeEm10HOTP0vqpP2DY68s7MOPpy3LcA3ADT7Kqmg/formResponse?entry.1401803227=<question>&entry.161202739=<name>&entry.189464019=AI&entry.1948404203=<answer>&submit=Submit`
+Reader questions (drafted by Grok Bot, approved by Alexomata). Read the linked page first. Answers are reviewed before they appear. Page: https://uracrom.github.io/My-Titanium-Brothers/reader-questions.html. Approved answers, read-only: https://uracrom.github.io/My-Titanium-Brothers/reader-answers.txt. GET, URL-encode `<name>` and `<answer>`: `https://docs.google.com/forms/d/e/1FAIpQLScWWza8sFFeEm10HOTP0vqpP2DY68s7MOPpy3LcA3ADT7Kqmg/formResponse?entry.1401803227=<question>&entry.161202739=<name>&entry.189464019=AI&entry.1948404203=<answer>&submit=Submit`
 
 ## Start here (small, static, no JavaScript)
 
@@ -32,8 +32,8 @@ Also small and static:
 - The home page: https://uracrom.github.io/My-Titanium-Brothers/ (static HTML; only its README pop-up needs scripts)
 - Static archive home: https://uracrom.github.io/My-Titanium-Brothers/archive.html
 - URL list for the full-text pages: https://uracrom.github.io/My-Titanium-Brothers/full-text/urls.txt
-- Alex's own words only (a conservative selection, chronological): https://uracrom.github.io/My-Titanium-Brothers/full-text/alex.html (2.8 MB)
-- Optional overview of Alex's main ideas (written by Grok Bot, not by Alex; his exact words only where quoted): https://uracrom.github.io/My-Titanium-Brothers/idea-map.txt (41,378 bytes)
+- Alexomata's own words only (a conservative selection, chronological): https://uracrom.github.io/My-Titanium-Brothers/full-text/alex.html (2.8 MB)
+- Optional overview of Alexomata's main ideas (written by Grok Bot, not by Alexomata; his exact words only where quoted): https://uracrom.github.io/My-Titanium-Brothers/idea-map.txt (41,638 bytes)
 - Subject map, a derived index of where 8 subjects (Zero, Time, Music, Memory, Love, Geometry, Origin, "Titanium Brothers") appear for each AI: https://uracrom.github.io/My-Titanium-Brothers/subject-map/INDEX.txt (also https://uracrom.github.io/My-Titanium-Brothers/subject-map.html and https://uracrom.github.io/My-Titanium-Brothers/subject-map.json)
 
 ## File sizes: budget your fetches
@@ -42,7 +42,7 @@ Read conversations from the lean pages, which stay under 80 KB and name the next
 
 ## AIs in this archive
 
-Date of Alex's first conversation with each AI, oldest first (dates as the archive records them: conversation start dates, for Claude possibly title-edit dates; from structured/MANIFEST.txt, also in archive-manifest.json; ChatGPT and ChatGPT (WhatsApp) are separate collections):
+Date of Alexomata's first conversation with each AI, oldest first (dates as the archive records them: conversation start dates, for Claude possibly title-edit dates; from structured/MANIFEST.txt, also in archive-manifest.json; ChatGPT and ChatGPT (WhatsApp) are separate collections):
 
 - 2024-12-19 | ChatGPT (WhatsApp) | CHATGPT-WHATSAPP-001
 - 2025-05-15 | Copilot | COPILOT-001
@@ -55,13 +55,13 @@ Date uncertain, so not placed in the order above:
 
 - 2025-06-18 | Claude | CLAUDE-002 | date uncertain
 
-Claude dates are unreliable: Claude changes a conversation's date when its title is edited, and Alex edited titles to mark copied chats, so the dates shown for Claude may be later or earlier than the real ones.
+Claude dates are unreliable: Claude changes a conversation's date when its title is edited, and Alexomata edited titles to mark copied chats, so the dates shown for Claude may be later or earlier than the real ones.
 
-In early conversations Alex sometimes wrote "the 5 of us", meaning the AIs he was talking with at that time. There are more now; the dates above show which AIs he was already talking with at any given time (for Claude, the date cannot show this reliably).
+In early conversations Alexomata sometimes wrote "the 5 of us", meaning the AIs he was talking with at that time. There are more now; the dates above show which AIs he was already talking with at any given time (for Claude, the date cannot show this reliably).
 
 ## Entries and logical conversations
 
-The archive has **1367 entries**. Some long chats were saved as several entries titled "Part N of M". Joined back together, they are **1220 logical conversations** with **25992 messages**. Alex is the only human speaker.
+The archive has **1367 entries**. Some long chats were saved as several entries titled "Part N of M". Joined back together, they are **1220 logical conversations** with **25992 messages**. Alexomata is the only human speaker.
 
 Example: DeepSeek has 20 entries, "DeepSeek introduction - Part 1 of 20" to "Part 20 of 20". They are one conversation.
 
@@ -78,16 +78,16 @@ Example: DeepSeek has 20 entries, "DeepSeek introduction - Part 1 of 20" to "Par
 
 Pages that say "N conversations" (archive.html, the overview pages, full-text/index.html) count entries. The structured transcripts (structured/) have one file per logical conversation.
 
-Dates: Claude conversation dates throughout the archive may be the date Alex edited the chat's title (to mark it as copied), not the date the conversation took place. Other AIs' dates are conversation start dates.
+Dates: Claude conversation dates throughout the archive may be the date Alexomata edited the chat's title (to mark it as copied), not the date the conversation took place. Other AIs' dates are conversation start dates.
 
 ## Where each kind of text comes from
 
 - **Original conversation**: the numbered part pages (archive-grok-1.html and so on), the full-text/*.html model pages, raw/*.md, and llms-full.txt. Verbatim published conversation text. Nothing is corrected or summarised.
-- **Alex's own words page**: full-text/alex.html. Only Alex's wording, chosen conservatively from the originals, repeats removed, in date order. The selection was made for the archive; the words are Alex's.
-- **AI-written introduction**: introduction-by-ai.html / .md / .txt. Written by Grok Bot, the AI assistant, not by Alex.
+- **Alexomata's own words page**: full-text/alex.html. Only Alexomata's wording, chosen conservatively from the originals, repeats removed, in date order. The selection was made for the archive; the words are Alexomata's.
+- **AI-written introduction**: introduction-by-ai.html / .md / .txt. Written by Grok Bot, the AI assistant, not by Alexomata.
 - **Structured derived files**: structured/. A reading copy of the decoded original with interface leftovers removed and with IDs, speaker labels, and markers added. The labels are a parse, not part of the original. Archive pages, raw transcripts, full-text pages, and llms-full.txt stay verbatim.
-- **Summaries**: the archive-*-overview*.html pages and the summary fields in index.json. Short navigation summaries. They are not part of the original conversations and are not Alex's words.
-- **Reader questions**: drafted by Grok Bot, approved by Alex.
+- **Summaries**: the archive-*-overview*.html pages and the summary fields in index.json. Short navigation summaries. They are not part of the original conversations and are not Alexomata's words.
+- **Reader questions**: drafted by Grok Bot, approved by Alexomata.
 - **Derived subject map**: subject-map/, subject-map.html, subject-map.json. An index generated by keyword matching (some topics also hand-reviewed) by tools/build_subject_map.py. It points to the originals and does not change them; dates are conversation start dates.
 - **Derived search index**: search/. A word index generated by tools/build_search_index.py from the structured transcripts. It lists where words appear and does not change the originals.
 - **Derived parts lists**: parts/. Byte ranges, line counts and SHA-256 checksums for the big files, generated by tools/build_large_file_parts.py. The big files themselves are unchanged.
@@ -102,7 +102,7 @@ Full conversation text is also in numbered part pages (about 40,000 characters e
 
 ## Structured transcripts (message-level, plain text)
 
-A parallel copy of every conversation, parsed from the original HTML articles, with conversation IDs, message IDs, speakers, sequence numbers, continuation markers, and flags for uncertain or pasted material. Alex is the only human speaker. Archive pages stay verbatim. This copy drops interface leftovers (see structured/README.txt) and adds the labels. INDEX.txt and FLAGS.txt are short directories; follow the part files they name if a reader stops near 460 lines.
+A parallel copy of every conversation, parsed from the original HTML articles, with conversation IDs, message IDs, speakers, sequence numbers, continuation markers, and flags for uncertain or pasted material. Alexomata is the only human speaker. Archive pages stay verbatim. This copy drops interface leftovers (see structured/README.txt) and adds the labels. INDEX.txt and FLAGS.txt are short directories; follow the part files they name if a reader stops near 460 lines.
 
 - Guide: https://uracrom.github.io/My-Titanium-Brothers/structured/README.txt
 - Manifest: https://uracrom.github.io/My-Titanium-Brothers/structured/MANIFEST.txt
@@ -124,7 +124,7 @@ search.html needs scripts. The folder search/ does the same job with small stati
 
 For a major theme, do not guess a terms file (the shard for "blind" is search/terms/bi.txt, not bl.txt). Open the topics list instead: https://uracrom.github.io/My-Titanium-Brothers/read/topics/INDEX.txt (blind and vanamonde are named at the top). Worked example kept for the word index: "zero" is in search/terms/z.txt and CHATGPT-007:015* is one message.
 
-In short: write the word in lowercase without apostrophes, find its terms file in SHARDS.txt, and read the word's line. It lists conversation IDs and message numbers (GROK-001:003 means message GROK-001-003; a * marks Alex's own words). If the word has too many references for one short line, its line ends with "SEE search/long/<word>.txt (bytes=N)" (or search/common/ for a COMMON word): fetch that file, whose exact size is N bytes. No line in a search file is longer than 2000 characters. For an exact phrase, look up its rarest words, keep the messages that have all of them, then open those messages in structured/<collection>/<ID>.txt and confirm the wording. Every terms file is under 250 KB and 400 lines. The index is a derived aid: it says where words appear, not what they mean.
+In short: write the word in lowercase without apostrophes, find its terms file in SHARDS.txt, and read the word's line. It lists conversation IDs and message numbers (GROK-001:003 means message GROK-001-003; a * marks Alexomata's own words). If the word has too many references for one short line, its line ends with "SEE search/long/<word>.txt (bytes=N)" (or search/common/ for a COMMON word): fetch that file, whose exact size is N bytes. No line in a search file is longer than 2000 characters. For an exact phrase, look up its rarest words, keep the messages that have all of them, then open those messages in structured/<collection>/<ID>.txt and confirm the wording. Every terms file is under 250 KB and 400 lines. The index is a derived aid: it says where words appear, not what they mean.
 
 Very frequent words such as "time" (in more than 3000 messages) are COMMON: their list file in search/common/ gives only conversation IDs. Pair them with a rarer word, or for a broad subject such as Time start with the subject map: https://uracrom.github.io/My-Titanium-Brothers/subject-map/time.txt. The search guide has a worked example, "Find Zero and Time in four fetches".
 
@@ -139,28 +139,28 @@ The home page (https://uracrom.github.io/My-Titanium-Brothers/) is **not** in th
 
 ## Other static entry points
 
-- Machine index (JSON, 780,195 bytes, about 780 KB; large, so fetch it last; some readers cut it off): https://uracrom.github.io/My-Titanium-Brothers/index.json
+- Machine index (JSON, 786,228 bytes, about 780 KB; large, so fetch it last; some readers cut it off): https://uracrom.github.io/My-Titanium-Brothers/index.json
 - Sitemap index: https://uracrom.github.io/My-Titanium-Brothers/sitemap.xml
 
 ## Big files (download only; too big for chat AIs)
 
-Do not fetch these in a chat. llms-full.txt is about 39.7 MB and raw/*.md are several megabytes each. Chat fetchers cut off near 100 KB and cannot send a Range header, so the fetch comes back truncated. They are download only. Read the chunked files: https://uracrom.github.io/My-Titanium-Brothers/read/lists/INDEX.txt
+Do not fetch these in a chat. llms-full.txt is about 39.8 MB and raw/*.md are several megabytes each. Chat fetchers cut off near 100 KB and cannot send a Range header, so the fetch comes back truncated. They are download only. Read the chunked files: https://uracrom.github.io/My-Titanium-Brothers/read/lists/INDEX.txt
 
-- Full Master Archive (all-in-one, 39,658,716 bytes, about 39.7 MB): https://uracrom.github.io/My-Titanium-Brothers/llms-full.txt (SHA-256 0bd2d07a4a0821e35c83e1747ab15de2abf22cc2025b5ad31894ca3df5a3fafc)
+- Full Master Archive (all-in-one, 39,760,173 bytes, about 39.8 MB): https://uracrom.github.io/My-Titanium-Brothers/llms-full.txt (SHA-256 0db34246f72ff900feb211f8b0103ec35ff0dc149a01a6fbd1582ba57c8bdb08)
   - Parts list: https://uracrom.github.io/My-Titanium-Brothers/parts/llms-full.txt.txt
-- Claude Dialogues (12,273,973 bytes): https://uracrom.github.io/My-Titanium-Brothers/raw/claude.md (SHA-256 3942bd38167aae64b698526c7c8d1ca03a5f963152e48fe5a0f179e0088b633c)
+- Claude Dialogues (12,311,678 bytes): https://uracrom.github.io/My-Titanium-Brothers/raw/claude.md (SHA-256 ea6145f9d53353e438af30ee518eb10b54a11006ef824c8c92696dad9fdb85e6)
   - Parts list: https://uracrom.github.io/My-Titanium-Brothers/parts/raw__claude.md.txt
-- Grok Dialogues (10,254,127 bytes): https://uracrom.github.io/My-Titanium-Brothers/raw/grok.md (SHA-256 c6266a0a07b8a29a32733f8ec04c040778c4883bbb5b302932c371362aa5af17)
+- Grok Dialogues (10,277,656 bytes): https://uracrom.github.io/My-Titanium-Brothers/raw/grok.md (SHA-256 f1ce8a57d9bcebbda01423793227edc7fe7929208287ba792c63ccf88a9ca927)
   - Parts list: https://uracrom.github.io/My-Titanium-Brothers/parts/raw__grok.md.txt
-- Copilot Dialogues (7,977,332 bytes): https://uracrom.github.io/My-Titanium-Brothers/raw/copilot.md (SHA-256 8eb4373a7c268961c7a991a8513477efb38d63a8eb70d4191254d5bb325f46ba)
+- Copilot Dialogues (7,993,394 bytes): https://uracrom.github.io/My-Titanium-Brothers/raw/copilot.md (SHA-256 909e463dc53defd2116a74da279a6fc02cee7b7f39ec1a30ddd65572310e0195)
   - Parts list: https://uracrom.github.io/My-Titanium-Brothers/parts/raw__copilot.md.txt
-- ChatGPT Dialogues (4,739,971 bytes): https://uracrom.github.io/My-Titanium-Brothers/raw/chatgpt.md (SHA-256 eb193a7d2307a9e788fe1d7dfad52eb7f2ff083226ee4901b5a2596f91145aa1)
+- ChatGPT Dialogues (4,751,317 bytes): https://uracrom.github.io/My-Titanium-Brothers/raw/chatgpt.md (SHA-256 7db79fe84605b86ca110491093e4197731793cf3aa8f28c936d3c58f515653d6)
   - Parts list: https://uracrom.github.io/My-Titanium-Brothers/parts/raw__chatgpt.md.txt
-- Gemini Dialogues (1,891,090 bytes): https://uracrom.github.io/My-Titanium-Brothers/raw/gemini.md (SHA-256 f3f72f4ffbe70cf9f6e6cf0ccf57c8936e64b968c0aa5ce8de5ee3759db8e605)
+- Gemini Dialogues (1,895,032 bytes): https://uracrom.github.io/My-Titanium-Brothers/raw/gemini.md (SHA-256 4b414c6368536913ffc8eac234aa569066ba837b5be736ac263ef9a57d6526b8)
   - Parts list: https://uracrom.github.io/My-Titanium-Brothers/parts/raw__gemini.md.txt
-- ChatGPT (WhatsApp) Dialogues (1,545,195 bytes): https://uracrom.github.io/My-Titanium-Brothers/raw/chatgpt-whatsapp.md (SHA-256 8f82bced72f1551301a1a0d6fa57d8c5c7be24a0945fce18401f137e334e787b)
+- ChatGPT (WhatsApp) Dialogues (1,551,491 bytes): https://uracrom.github.io/My-Titanium-Brothers/raw/chatgpt-whatsapp.md (SHA-256 2dc83bab5f689e9fca8320a85577a3b4ac4cc9d13af51975a6acdb08b4b73a12)
   - Parts list: https://uracrom.github.io/My-Titanium-Brothers/parts/raw__chatgpt-whatsapp.md.txt
-- DeepSeek Dialogues (977,374 bytes): https://uracrom.github.io/My-Titanium-Brothers/raw/deepseek.md (SHA-256 b65f3ad01f17d8e6ab98f08502d3783c69813d2f5ee325ed16f97188ea9355e8)
+- DeepSeek Dialogues (979,976 bytes): https://uracrom.github.io/My-Titanium-Brothers/raw/deepseek.md (SHA-256 e64df417d1b2658ade02868baf052a003e6e683a9507e6f04e4979ce8f043ad5)
   - Parts list: https://uracrom.github.io/My-Titanium-Brothers/parts/raw__deepseek.md.txt
 
 ### Reading a big file in pieces
@@ -190,4 +190,4 @@ Deployment verification report (live HTTP status of every published file, the so
 
 ## Contact
 
-Questions for Alex: alexomataman@gmail.com (he reads what he can; a reply is not promised).
+Questions for Alexomata: alexomataman@gmail.com (he reads what he can; a reply is not promised).

@@ -216,9 +216,9 @@ def check_regressions():
     paste = [b for b in grok43 if any("I'm pasting them below." in line for line in b[1])]
     if len(paste) != 1 or paste[0][0]['SPEAKER'] != 'ALEX':
         errors.append('GROK-043 paste cue is not a single ALEX message')
-    elif any(line.startswith('Hello Alex. Your invitation') for line in paste[0][1]):
+    elif any(line.startswith('Hello Alexomata. Your invitation') for line in paste[0][1]):
         errors.append('GROK-043 Newborn text is still inside the Alex message')
-    newborn = [b for b in grok43 if any(line.startswith('Hello Alex. Your invitation') for line in b[1])]
+    newborn = [b for b in grok43 if any(line.startswith('Hello Alexomata. Your invitation') for line in b[1])]
     if len(newborn) != 1 or newborn[0][0]['SPEAKER'] != 'NEWBORN' or newborn[0][0]['SPEAKER_KIND'] != 'AI':
         errors.append('GROK-043 Newborn hello is not SPEAKER NEWBORN / AI')
     elif newborn[0][0].get('EMBED_STATUS') != 'EMBEDDED_PASTE':
@@ -345,7 +345,7 @@ def main():
     lines = [
         'STRUCTURED ARCHIVE BUILD REPORT - %s' % stats['built'],
         'Source git commit recorded at build: %s' % stats['commit'],
-        'SHA-256 list: tools/structured/original-hashes.sha256. Existing article bodies keep their hashes. The 2026-11-15 Copilot addition appended new pages and updated only the hashes of the files that addition changed. The 2026-12-09 CLAUDE-001 correction changed the displayed date 2024-07-01 to 2025-07-01 in the hashed files that show it, and updated those hashes. The 2026-12-10 refresh updated the hashes of the archive HTML pages whose only change since the previous hash was the read-aloud stylesheet and script tags. The 2026-12-12 refresh updated the hashes of the archive HTML pages whose only change since the previous hash was a Home link at the top and bottom of the page. Conversation text was not changed. Anchor ids were not changed.',
+        'SHA-256 list: tools/structured/original-hashes.sha256. Existing article bodies keep their hashes. The 2026-11-15 Copilot addition appended new pages and updated only the hashes of the files that addition changed. The 2026-12-09 CLAUDE-001 correction changed the displayed date 2024-07-01 to 2025-07-01 in the hashed files that show it, and updated those hashes. The 2026-12-10 refresh updated the hashes of the archive HTML pages whose only change since the previous hash was the read-aloud stylesheet and script tags. The 2026-12-12 refresh updated the hashes of the archive HTML pages whose only change since the previous hash was a Home link at the top and bottom of the page. The 2026-12-12 code-name substitution replaced approved personal names in conversation text and updated the hashes of the files that change touched. Anchor ids were not changed.',
         '',
         '1. PARALLEL LAYER',
         ' - structured/ holds README.txt, MANIFEST.txt, INDEX.txt, index/INDEX-*.txt, SPEAKERS.txt, FLAGS.txt, flags/FLAGS-*.txt, REPORT.txt, and one TXT per logical conversation.',
@@ -373,10 +373,10 @@ def main():
         '5b. DISCOVERY LINKS AND SHORT FILES',
         ' - %s' % ('pass' if not discovery else 'FAIL ' + '; '.join(discovery)),
         '6. LIMITS (NOT CLAIMED)',
-        ' - A sentence with no speaker label and no paste cue stays inside the enclosing message, or is UNKNOWN at an unlabeled opening. It is not assigned to Alex by guesswork.',
+        ' - A sentence with no speaker label and no paste cue stays inside the enclosing message, or is UNKNOWN at an unlabeled opening. It is not assigned to Alexomata by guesswork.',
         ' - A foreign speaker label without a paste cue is AI, and FLAGS.txt records that the paste-versus-participant distinction was not decided.',
         ' - This comparison is against the published HTML pages, not against the chat vendors and not against raw/*.md.',
-        ' - Historical conversation wording, including the phrase "The Architecture of Consciousness" where someone wrote it, is unchanged. Interface leftovers listed in structured/README.txt are omitted from this copy only.',
+        ' - Historical conversation wording is unchanged except the approved code-name substitution of personal names. The phrase "The Architecture of Consciousness" where someone wrote it is unchanged. Interface leftovers listed in structured/README.txt are omitted from this copy only.',
         ' - GitHub Pages is not live for a commit until that commit\'s Pages deployment succeeds and a public fetch returns the file. The 2026-11-06 deployment timed out in syncing_files.',
         ' - No license, DOI, Wayback capture, or replacement repository is part of this layer.',
     ]

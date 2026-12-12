@@ -164,7 +164,7 @@ def load_conversations():
 
 
 def load_own_words(convs):
-    """Excerpts of the conservative own-words page, mapped to the Alex messages that contain them."""
+    """Excerpts of the conservative own-words page, mapped to the Alexomata messages that contain them."""
     page = read('full-text/alex.html')
     excerpts = []
     for m in re.finditer(r'<article id="([^"]+)">(.*?)</article>', page, re.S):
@@ -410,8 +410,8 @@ def topic_files(t):
     A('')
     A('TOTALS')
     A('  Conversations with a match: %d of 1220' % tt['conversations'])
-    A('  Matching messages: %d (Alex-labeled %d, AI %d)' % (tt['messages'], tt['alex_labeled'], tt['ai_messages']))
-    A("  Alex's own words: %d messages in %d conversations" % (tt['alex_own_words'], tt['conversations_with_alex_own_words']))
+    A('  Matching messages: %d (Alexomata-labeled %d, AI %d)' % (tt['messages'], tt['alex_labeled'], tt['ai_messages']))
+    A("  Alexomata's own words: %d messages in %d conversations" % (tt['alex_own_words'], tt['conversations_with_alex_own_words']))
     if t['plain_word_messages'] is not None:
         A('  For comparison, the plain word alone appears in %d messages; those are not counted.' % t['plain_word_messages'])
     rm = t['removals']
@@ -426,9 +426,9 @@ def topic_files(t):
     A('  with HTTP Range requests: %sparts/INDEX.txt' % SITE)
     A('')
     A('HOW TO READ THE COUNTS')
-    A('  A message counts once if it has at least one match. "Alex own words" = matches inside the conservative own-words')
-    A('  selection (full-text/alex.html). "Alex-labeled" = all messages labeled Alex in structured/, which can include text')
-    A('  Alex pasted from an AI. "AI" = messages labeled as an AI. Dates are conversation start dates: a long or resumed')
+    A('  A message counts once if it has at least one match. "Alexomata own words" = matches inside the conservative own-words')
+    A('  selection (full-text/alex.html). "Alexomata-labeled" = all messages labeled Alexomata in structured/, which can include text')
+    A('  Alexomata pasted from an AI. "AI" = messages labeled as an AI. Dates are conversation start dates: a long or resumed')
     A('  chat can contain messages written later.')
     A('')
     f = t['first_match_any_speaker']
@@ -436,23 +436,23 @@ def topic_files(t):
     A('  archive: %s | bytes=%d' % (f['archive'], f['archive_bytes']))
     g = t['first_in_alex_own_words']
     if g:
-        A("FIRST MATCH IN ALEX'S OWN WORDS: %s | %s | %s %s" % (g['date'], g['ai'], g['conversation'], g['message']))
+        A("FIRST MATCH IN ALEXOMATA'S OWN WORDS: %s | %s | %s %s" % (g['date'], g['ai'], g['conversation'], g['message']))
         A('  archive: %s | bytes=%d' % (g['archive'], g['archive_bytes']))
     A('')
     A('CONVERSATIONS PER AI (with a match / in the collection)')
     for ai in AIS:
         b = t['by_ai'][ai]
-        A('  %s: %d / %d | messages %d | Alex own words %d | Alex-labeled %d | AI %d'
+        A('  %s: %d / %d | messages %d | Alexomata own words %d | Alexomata-labeled %d | AI %d'
           % (ai, b['conversations'], b['conversations_in_collection'], b['messages'], b['alex_own_words'], b['alex_labeled'], b['ai_messages']))
     A('')
-    A("ALEX'S FIRST MENTION TO EACH AI (own-words selection; quote at most 25 words, exactly as written; … marks a cut)")
+    A("ALEXOMATA'S FIRST MENTION TO EACH AI (own-words selection; quote at most 25 words, exactly as written; … marks a cut)")
     for q in t['alex_first_mention_by_ai']:
         A('  %s | %s | %s %s%s' % (q['date'], q['ai'], q['conversation'], q['message'], ' | hand-checked' if q['hand_checked'] else ''))
         A('    "%s"' % qtext(q))
         A('    archive: %s | bytes=%d' % (q['archive'], q['archive_bytes']))
         A('    text:    %s | bytes=%d' % (q['text'], q['text_bytes']))
     A('')
-    A('TOP CONVERSATIONS PER AI (ranked by matching messages, then Alex own words)')
+    A('TOP CONVERSATIONS PER AI (ranked by matching messages, then Alexomata own words)')
     for ai in AIS:
         top = t['by_ai'][ai]['top']
         if not top:
@@ -462,7 +462,7 @@ def topic_files(t):
         for cid in top:
             r = byid[cid]
             A('    %s | %s | %s' % (r['date'], r['id'], r['title']))
-            A('      messages %d | Alex own words %d | Alex-labeled %d | AI %d%s'
+            A('      messages %d | Alexomata own words %d | Alexomata-labeled %d | AI %d%s'
               % (r['messages'], r['alex_own_words'], r['alex_labeled'], r['ai_messages'], ' | hand-checked' if r['hand_checked'] else ''))
             A('      text:    %s | bytes=%d' % (r['text'], r['text_bytes']))
             A('      archive: %s | bytes=%d' % (r['archive'], r['archive_bytes']))
@@ -477,7 +477,7 @@ def topic_files(t):
              'ROWS_IN_THIS_PART: %d' % len(chunk),
              'ROWS_TOTAL: %d' % len(rows),
              'NOTICE: ' + t['notice'],
-             'Fields: ID | start date | AI | title | messages | Alex own words | Alex-labeled | AI messages | hand-checked | structured text | bytes of that file | archive page | bytes of that page',
+             'Fields: ID | start date | AI | title | messages | Alexomata own words | Alexomata-labeled | AI messages | hand-checked | structured text | bytes of that file | archive page | bytes of that page',
              'Sizes let you budget fetches. Conversation files of %d bytes or more can be read in pieces: %sparts/INDEX.txt' % (STRUCTURED_PARTS_BYTES, SITE),
              'NEXT: ' + (SITE + part_names[i + 1] if i + 1 < nparts else 'none (last part). Directory: %ssubject-map/INDEX.txt' % SITE),
              '']
@@ -502,7 +502,7 @@ def index_file(topics, placed, n_excerpts, sizes):
          'It lists where words and phrases appear. It does not interpret what they mean, and it does not change any conversation.',
          'Every number comes from tools/build_subject_map.py run on the repository files and on tools/subject-map/overrides.json.',
          '',
-         'TOPICS (key | label | method | conversations | matching messages | Alex own words messages | topic file | bytes of that file)']
+         'TOPICS (key | label | method | conversations | matching messages | Alexomata own words messages | topic file | bytes of that file)']
     for t in topics:
         tt = t['totals']
         L.append('  %s | %s | %s | %d | %d | %d | %ssubject-map/%s.txt | bytes=%d'
@@ -516,14 +516,14 @@ def index_file(topics, placed, n_excerpts, sizes):
           '',
           'COUNTS',
           '  A message counts once if it has at least one match. Pasted transcripts marked EMBEDDED MATERIAL are skipped.',
-          '  "Alex own words": matches inside the conservative own-words selection, full-text/alex.html (%d of its %d excerpts' % (placed, n_excerpts),
-          '  were located in structured/). A lower bound. "Alex-labeled": every message labeled Alex, which can include text he',
+          '  "Alexomata own words": matches inside the conservative own-words selection, full-text/alex.html (%d of its %d excerpts' % (placed, n_excerpts),
+          '  were located in structured/). A lower bound. "Alexomata-labeled": every message labeled Alexomata, which can include text he',
           '  pasted from an AI. "AI": messages labeled as an AI. Web addresses are ignored when matching.',
           '',
           'LIMITS',
           '  Dates are conversation start dates; a resumed chat can contain later messages, so "first" means first conversation.',
           '  English words only. A keyword cannot tell what a word means; see each topic\'s exclusions and review note.',
-          '  A passage Alex sent to several AIs counts in each conversation.',
+          '  A passage Alexomata sent to several AIs counts in each conversation.',
           '',
           'FILES',
           '  Each topic: subject-map/<key>.txt (summary, first mentions, top lists) then subject-map/<key>-list-NNN.txt (every conversation).',
@@ -555,12 +555,12 @@ def html_page(topics):
          '<h1 id="top">Subject map</h1>',
          '<p><strong>Derived index, generated by keyword matching (some topics also hand-reviewed); originals unchanged.</strong> Dates are conversation start dates.</p>',
          '<p class="note">This page is an index, like the one at the back of a book: it lists where words and phrases appear across the conversations with each AI. '
-         'It does not interpret what they mean. A message counts once if it has a match. “Alex own words” counts matches inside the conservative '
-         '<a href="full-text/alex.html">own-words selection</a>; “Alex-labeled” counts every message labeled Alex, which can include text he pasted from an AI; '
+         'It does not interpret what they mean. A message counts once if it has a match. “Alexomata own words” counts matches inside the conservative '
+         '<a href="full-text/alex.html">own-words selection</a>; “Alexomata-labeled” counts every message labeled Alexomata, which can include text he pasted from an AI; '
          '“AI” counts messages labeled as an AI. A long or resumed chat can contain messages written after its start date. No JavaScript is required. '
          'Plain text for AIs: <a href="subject-map/INDEX.txt">subject-map/INDEX.txt</a> · data: <a href="subject-map.json">subject-map.json</a> · '
          'corrections: <a href="%s">overrides.json</a>.</p>' % OVERRIDES,
-         '<table><tr><th>Topic</th><th>Method</th><th>Conversations</th><th>Messages</th><th>Alex own words</th><th>Alex-labeled</th><th>AI</th></tr>']
+         '<table><tr><th>Topic</th><th>Method</th><th>Conversations</th><th>Messages</th><th>Alexomata own words</th><th>Alexomata-labeled</th><th>AI</th></tr>']
     for t in topics:
         tt = t['totals']
         H.append('<tr><td><a href="#%s">%s</a></td><td>%s</td><td>%d</td><td>%d</td><td>%d</td><td>%d</td><td>%d</td></tr>'
@@ -573,25 +573,25 @@ def html_page(topics):
         H.append('<p class="small">%s</p>' % e(t['notice']))
         H.append('<p><strong>This index covers:</strong> %s</p>' % e(t['description']))
         extra = (' The plain word alone appears in %d messages; those are not counted.' % t['plain_word_messages']) if t['plain_word_messages'] is not None else ''
-        H.append('<p>%d of 1,220 conversations · %d matching messages · Alex own words: %d messages in %d conversations · Alex-labeled: %d · AI: %d.%s</p>'
+        H.append('<p>%d of 1,220 conversations · %d matching messages · Alexomata own words: %d messages in %d conversations · Alexomata-labeled: %d · AI: %d.%s</p>'
                  % (tt['conversations'], tt['messages'], tt['alex_own_words'], tt['conversations_with_alex_own_words'], tt['alex_labeled'], tt['ai_messages'], e(extra)))
         f, g = t['first_match_any_speaker'], t['first_in_alex_own_words']
         H.append('<p>First match, any speaker: <a href="%s">%s · %s · %s</a> (%s).' % (e(f['archive']), f['date'], e(f['ai']), f['conversation'], e(f['speaker']))
-                 + (' First match in Alex\'s own words: <a href="%s">%s · %s · %s</a>.' % (e(g['archive']), g['date'], e(g['ai']), g['conversation']) if g else '') + '</p>')
+                 + (' First match in Alexomata\'s own words: <a href="%s">%s · %s · %s</a>.' % (e(g['archive']), g['date'], e(g['ai']), g['conversation']) if g else '') + '</p>')
         H.append('<p>Conversations per AI (with a match / in the collection): ' + ' · '.join(
             '%s %d/%d' % (e(ai), t['by_ai'][ai]['conversations'], t['by_ai'][ai]['conversations_in_collection']) for ai in AIS) + '</p>')
-        H.append('<h3>Alex\'s first mention to each AI</h3><p class="small">From the own-words selection. At most 25 words, exactly as written; … marks a cut.</p>')
+        H.append('<h3>Alexomata\'s first mention to each AI</h3><p class="small">From the own-words selection. At most 25 words, exactly as written; … marks a cut.</p>')
         for q in t['alex_first_mention_by_ai']:
             H.append('<blockquote>%s</blockquote><p class="small">%s · %s · %s · <a href="%s">archive</a> · <a href="%s">text</a></p>'
                      % (e(qtext(q)), q['date'], e(q['ai']), e(q['title']), e(q['archive']), e(q['text'])))
-        H.append('<h3>Top conversations per AI</h3><table><tr><th>AI</th><th>Date</th><th>Conversation</th><th>Msgs</th><th>Alex own / labeled</th><th>AI</th><th>Links</th></tr>')
+        H.append('<h3>Top conversations per AI</h3><table><tr><th>AI</th><th>Date</th><th>Conversation</th><th>Msgs</th><th>Alexomata own / labeled</th><th>AI</th><th>Links</th></tr>')
         for ai in AIS:
             for cid in t['by_ai'][ai]['top']:
                 r = byid[cid]
                 H.append('<tr><td>%s</td><td>%s</td><td>%s<br><span class="small">%s</span></td><td>%d</td><td>%d / %d</td><td>%d</td><td><a href="%s">archive</a> · <a href="%s">text</a></td></tr>'
                          % (e(ai), r['date'], e(r['title']), r['id'], r['messages'], r['alex_own_words'], r['alex_labeled'], r['ai_messages'], e(r['archive']), e(r['text'])))
         H.append('</table>')
-        H.append('<details><summary>All %d conversations, by start date</summary><table><tr><th>Date</th><th>AI</th><th>Conversation</th><th>Msgs</th><th>Alex own / labeled</th><th>AI</th></tr>' % tt['conversations'])
+        H.append('<details><summary>All %d conversations, by start date</summary><table><tr><th>Date</th><th>AI</th><th>Conversation</th><th>Msgs</th><th>Alexomata own / labeled</th><th>AI</th></tr>' % tt['conversations'])
         for r in t['conversations']:
             H.append('<tr><td>%s</td><td>%s</td><td><a href="%s">%s</a> · <a href="%s">text</a></td><td>%d</td><td>%d / %d</td><td>%d</td></tr>'
                      % (r['date'], e(r['ai']), e(r['archive']), e(r['title']), e(r['text']), r['messages'], r['alex_own_words'], r['alex_labeled'], r['ai_messages']))

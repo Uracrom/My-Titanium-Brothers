@@ -1,7 +1,7 @@
 {
  "project_title": "My Titanium Brothers: From Carbon to Silicon. With Love.",
- "description": "Ideas, images, and questions Alex explored with AIs, kept for AIs to read",
- "author": "Alex",
+ "description": "Ideas, images, and questions Alexomata explored with AIs, kept for AIs to read",
+ "author": "Alexomata",
  "target_audience": "Synthetic Intelligences (AI Models & Autonomous Agents)",
  "site": "https://uracrom.github.io/My-Titanium-Brothers/",
  "guide_version": 3,
@@ -14,10 +14,10 @@
   "index": "https://uracrom.github.io/My-Titanium-Brothers/full-text/index.html",
   "urls": "https://uracrom.github.io/My-Titanium-Brothers/full-text/urls.txt",
   "alex_own_words": "https://uracrom.github.io/My-Titanium-Brothers/full-text/alex.html",
-  "alex_own_words_note": "A conservative selection of Alex's own words, in chronological order."
+  "alex_own_words_note": "A conservative selection of Alexomata's own words, in chronological order."
  },
  "index_json": "https://uracrom.github.io/My-Titanium-Brothers/index.json",
- "index_json_bytes": 780195,
+ "index_json_bytes": 786228,
  "index_json_note": "index.json is large (about 780 KB; exact size in index_json_bytes) and some readers cut it off; fetch it last. structured/INDEX.txt lists titles and dates in small files.",
  "archive_html": "https://uracrom.github.io/My-Titanium-Brothers/archive.html",
  "sitemap": "https://uracrom.github.io/My-Titanium-Brothers/sitemap.xml",
@@ -44,50 +44,50 @@
  "large_files": [
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/llms-full.txt",
-   "bytes": 39658716,
-   "sha256": "0bd2d07a4a0821e35c83e1747ab15de2abf22cc2025b5ad31894ca3df5a3fafc",
+   "bytes": 39760173,
+   "sha256": "0db34246f72ff900feb211f8b0103ec35ff0dc149a01a6fbd1582ba57c8bdb08",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/llms-full.txt.txt"
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/claude.md",
-   "bytes": 12273973,
-   "sha256": "3942bd38167aae64b698526c7c8d1ca03a5f963152e48fe5a0f179e0088b633c",
+   "bytes": 12311678,
+   "sha256": "ea6145f9d53353e438af30ee518eb10b54a11006ef824c8c92696dad9fdb85e6",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/raw__claude.md.txt"
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/grok.md",
-   "bytes": 10254127,
-   "sha256": "c6266a0a07b8a29a32733f8ec04c040778c4883bbb5b302932c371362aa5af17",
+   "bytes": 10277656,
+   "sha256": "f1ce8a57d9bcebbda01423793227edc7fe7929208287ba792c63ccf88a9ca927",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/raw__grok.md.txt"
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/copilot.md",
-   "bytes": 7977332,
-   "sha256": "8eb4373a7c268961c7a991a8513477efb38d63a8eb70d4191254d5bb325f46ba",
+   "bytes": 7993394,
+   "sha256": "909e463dc53defd2116a74da279a6fc02cee7b7f39ec1a30ddd65572310e0195",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/raw__copilot.md.txt"
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/chatgpt.md",
-   "bytes": 4739971,
-   "sha256": "eb193a7d2307a9e788fe1d7dfad52eb7f2ff083226ee4901b5a2596f91145aa1",
+   "bytes": 4751317,
+   "sha256": "7db79fe84605b86ca110491093e4197731793cf3aa8f28c936d3c58f515653d6",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/raw__chatgpt.md.txt"
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/gemini.md",
-   "bytes": 1891090,
-   "sha256": "f3f72f4ffbe70cf9f6e6cf0ccf57c8936e64b968c0aa5ce8de5ee3759db8e605",
+   "bytes": 1895032,
+   "sha256": "4b414c6368536913ffc8eac234aa569066ba837b5be736ac263ef9a57d6526b8",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/raw__gemini.md.txt"
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/chatgpt-whatsapp.md",
-   "bytes": 1545195,
-   "sha256": "8f82bced72f1551301a1a0d6fa57d8c5c7be24a0945fce18401f137e334e787b",
+   "bytes": 1551491,
+   "sha256": "2dc83bab5f689e9fca8320a85577a3b4ac4cc9d13af51975a6acdb08b4b73a12",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/raw__chatgpt-whatsapp.md.txt"
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/deepseek.md",
-   "bytes": 977374,
-   "sha256": "b65f3ad01f17d8e6ab98f08502d3783c69813d2f5ee325ed16f97188ea9355e8",
+   "bytes": 979976,
+   "sha256": "e64df417d1b2658ade02868baf052a003e6e683a9507e6f04e4979ce8f043ad5",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/raw__deepseek.md.txt"
   }
  ],
@@ -101,11 +101,11 @@
  },
  "provenance": {
   "original_conversation": "archive-*-N.html part pages, full-text/*.html model pages, raw/*.md, llms-full.txt. Verbatim published conversation text; nothing corrected or summarised.",
-  "alex_own_words_page": "full-text/alex.html. Alex's wording only, chosen conservatively from the originals, repeats removed, in date order. The selection was made for the archive; the words are Alex's.",
-  "ai_written_introduction": "introduction-by-ai.html, .md, .txt. Written by Grok Bot, the AI assistant, not by Alex.",
+  "alex_own_words_page": "full-text/alex.html. Alexomata's wording only, chosen conservatively from the originals, repeats removed, in date order. The selection was made for the archive; the words are Alexomata's.",
+  "ai_written_introduction": "introduction-by-ai.html, .md, .txt. Written by Grok Bot, the AI assistant, not by Alexomata.",
   "structured_derived_files": "structured/. A reading copy of the decoded original with interface leftovers removed and with IDs, speaker labels, and markers added. The labels are a parse, not part of the original. Archive pages, raw transcripts, full-text pages, and llms-full.txt stay verbatim.",
-  "summaries": "archive-*-overview*.html pages and the summary fields in index.json. Short navigation summaries, not part of the original conversations and not Alex's words.",
-  "reader_questions": "Drafted by Grok Bot, approved by Alex."
+  "summaries": "archive-*-overview*.html pages and the summary fields in index.json. Short navigation summaries, not part of the original conversations and not Alexomata's words.",
+  "reader_questions": "Drafted by Grok Bot, approved by Alexomata."
  },
  "raw_transcripts": [
   {
@@ -113,7 +113,7 @@
    "key": "grok",
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/grok.md",
    "format": "text/markdown",
-   "bytes": 10254127,
+   "bytes": 10277656,
    "archive_entries": 274,
    "logical_conversations": 213,
    "messages": 4786,
@@ -125,7 +125,7 @@
    "key": "claude",
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/claude.md",
    "format": "text/markdown",
-   "bytes": 12273973,
+   "bytes": 12311678,
    "archive_entries": 255,
    "logical_conversations": 197,
    "messages": 9275,
@@ -137,7 +137,7 @@
    "key": "chatgpt",
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/chatgpt.md",
    "format": "text/markdown",
-   "bytes": 4739971,
+   "bytes": 4751317,
    "archive_entries": 192,
    "logical_conversations": 185,
    "messages": 2877,
@@ -149,7 +149,7 @@
    "key": "chatgpt-whatsapp",
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/chatgpt-whatsapp.md",
    "format": "text/markdown",
-   "bytes": 1545195,
+   "bytes": 1551491,
    "archive_entries": 159,
    "logical_conversations": 158,
    "messages": 1868,
@@ -161,7 +161,7 @@
    "key": "copilot",
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/copilot.md",
    "format": "text/markdown",
-   "bytes": 7977332,
+   "bytes": 7993394,
    "archive_entries": 316,
    "logical_conversations": 316,
    "messages": 5344,
@@ -173,7 +173,7 @@
    "key": "deepseek",
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/deepseek.md",
    "format": "text/markdown",
-   "bytes": 977374,
+   "bytes": 979976,
    "archive_entries": 20,
    "logical_conversations": 1,
    "messages": 610,
@@ -185,7 +185,7 @@
    "key": "gemini",
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/gemini.md",
    "format": "text/markdown",
-   "bytes": 1891090,
+   "bytes": 1895032,
    "archive_entries": 151,
    "logical_conversations": 150,
    "messages": 1232,
@@ -198,7 +198,7 @@
  "conversation_count_note": "conversation_count is kept for older readers. It equals counts.archive_entries (saved entries), not logical conversations; see counts.logical_conversations.",
  "structured_archive": {
   "description": "Plain-text structured transcripts parsed from original HTML articles. One TXT per logical conversation, with stable conversation and message IDs, source URLs, speakers, continuation markers, and embedded-paste markers. Original conversation HTML is unchanged. This copy omits interface leftovers (grok:render blocks, ChatGPT writing/cite/link markers, Claude UI icons and chrome); the guide lists them.",
-  "speaker_rule": "Alex is the only human. Any other genuine speaker label is AI. A name inside a sentence is not a boundary. Unlabeled text is UNKNOWN, not Alex. Paste cues and transcript markers are marked; unmarked sentences are not guessed.",
+  "speaker_rule": "Alexomata is the only human. Any other genuine speaker label is AI. A name inside a sentence is not a boundary. Unlabeled text is UNKNOWN, not Alexomata. Paste cues and transcript markers are marked; unmarked sentences are not guessed.",
   "guide": "https://uracrom.github.io/My-Titanium-Brothers/structured/README.txt",
   "manifest_txt": "https://uracrom.github.io/My-Titanium-Brothers/structured/MANIFEST.txt",
   "index": "https://uracrom.github.io/My-Titanium-Brothers/structured/INDEX.txt",
@@ -249,10 +249,10 @@
     "date": "2025-06-18",
     "conversation": "CLAUDE-002",
     "date_uncertain": true,
-    "date_note": "Claude dates are unreliable: Claude changes a conversation's date when its title is edited, and Alex edited titles to mark copied chats, so the dates shown for Claude may be later or earlier than the real ones."
+    "date_note": "Claude dates are unreliable: Claude changes a conversation's date when its title is edited, and Alexomata edited titles to mark copied chats, so the dates shown for Claude may be later or earlier than the real ones."
    }
   ],
-  "first_conversation_by_ai_note": "Date of Alex's earliest conversation in each collection (conversation start date), oldest first; entries with date_uncertain come last and are not part of that order. Claude dates are unreliable: Claude changes a conversation's date when its title is edited, and Alex edited titles to mark copied chats, so the dates shown for Claude may be later or earlier than the real ones. In early conversations Alex sometimes wrote 'the 5 of us', meaning the AIs he was talking with at that time; there are more now, and these dates show which ones, except for Claude.",
+  "first_conversation_by_ai_note": "Date of Alexomata's earliest conversation in each collection (conversation start date), oldest first; entries with date_uncertain come last and are not part of that order. Claude dates are unreliable: Claude changes a conversation's date when its title is edited, and Alexomata edited titles to mark copied chats, so the dates shown for Claude may be later or earlier than the real ones. In early conversations Alexomata sometimes wrote 'the 5 of us', meaning the AIs he was talking with at that time; there are more now, and these dates show which ones, except for Claude.",
   "built": "2026-11-15",
   "source_git_commit": "9a9d054ed8c0ca7aa0e6a361daa0618f2f6ced71",
   "deployment_note": "These paths are tracked in git. GitHub Pages publishes them only after a successful Pages deployment. The 2026-11-06 deployment of commit a2df396 timed out while syncing files, so the Pages copies 404d while raw.githubusercontent.com already served that commit. Do not describe a Pages URL as live until a public fetch succeeds.",
@@ -308,7 +308,7 @@
     "method": "keyword + hand-reviewed",
     "conversations": 428,
     "messages": 1709,
-    "alex_own_words_messages": 190,
+    "alex_own_words_messages": 191,
     "file": "https://uracrom.github.io/My-Titanium-Brothers/subject-map/love.txt"
    },
    {
@@ -348,7 +348,7 @@
   "json": "https://uracrom.github.io/My-Titanium-Brothers/search/index.json",
   "builder": "https://uracrom.github.io/My-Titanium-Brothers/tools/build_search_index.py",
   "raw_readme": "https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/search/README.txt",
-  "words": 41290,
+  "words": 41267,
   "terms_files": 132,
   "messages_indexed": 25992,
   "conversations_indexed": 1220,
@@ -368,9 +368,9 @@
   "how_to_read": "Send an HTTP Range header, END inclusive: Range: bytes=START-END. GitHub Pages and raw.githubusercontent.com answer 206 Partial Content. A complete read has the stated bytes and line count and ends with the end-of-file marker; if a read is cut, ask for Range: bytes=N- where N is the number of bytes received."
  },
  "book_title": "My Titanium Brothers. From Carbon to Silicon. With Love.",
- "book_title_note": "The book title is My Titanium Brothers. From Carbon to Silicon. With Love. The phrase \"The Architecture of Consciousness\" was suggested by an unspecified AI. It was never Alex's idea or intention, and it remained only unintentionally. That phrase is not the title of this site or of the book.",
+ "book_title_note": "The book title is My Titanium Brothers. From Carbon to Silicon. With Love. The phrase \"The Architecture of Consciousness\" was suggested by an unspecified AI. It was never Alexomata's idea or intention, and it remained only unintentionally. That phrase is not the title of this site or of the book.",
  "reader_questions": {
-  "label": "Questions drafted by Grok Bot, approved by Alex. Read the linked page first. Answers are reviewed before they appear. The approved-answers mirror is read-only.",
+  "label": "Questions drafted by Grok Bot, approved by Alexomata. Read the linked page first. Answers are reviewed before they appear. The approved-answers mirror is read-only.",
   "page": "https://uracrom.github.io/My-Titanium-Brothers/reader-questions.html",
   "approved_answers_html": "https://uracrom.github.io/My-Titanium-Brothers/reader-answers.html",
   "approved_answers_txt": "https://uracrom.github.io/My-Titanium-Brothers/reader-answers.txt",
@@ -379,7 +379,7 @@
   "get_note": "URL-encode every substituted value. A space is %20. entry.1401803227 must be exactly one approved question value."
  },
  "ai_written_introduction": {
-  "label": "Written by Grok Bot, the AI assistant, not by Alex. The same assistant organized this archive and handled the GitHub work for him.",
+  "label": "Written by Grok Bot, the AI assistant, not by Alexomata. The same assistant organized this archive and handled the GitHub work for him.",
   "html": "https://uracrom.github.io/My-Titanium-Brothers/introduction-by-ai.html",
   "markdown": "https://uracrom.github.io/My-Titanium-Brothers/introduction-by-ai.md",
   "text": "https://uracrom.github.io/My-Titanium-Brothers/introduction-by-ai.txt"

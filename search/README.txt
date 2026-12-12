@@ -28,18 +28,18 @@ EXAMPLE: FIND ZERO AND TIME IN FOUR FETCHES (real data from this build)
     "zero" -> shard key "zero_" -> longest listed key "z" -> search/terms/z.txt (keys: z)
     "time" -> shard key "time_" -> longest listed key "ti" -> search/terms/ti.txt
   Fetch 2: https://uracrom.github.io/My-Titanium-Brothers/search/terms/z.txt, the line that starts with "zero | ":
-    zero | 2076 | 479 | 372 | MESSAGES | SEE search/long/zero.txt (bytes=14313)
-    = 2076 messages in 372 conversations; in 479 of them the word is in Alex's own text (marked *).
+    zero | 2076 | 479 | 372 | MESSAGES | SEE search/long/zero.txt (bytes=14323)
+    = 2076 messages in 372 conversations; in 479 of them the word is in Alexomata's own text (marked *).
   Fetch 3: https://uracrom.github.io/My-Titanium-Brothers/search/long/zero.txt (the full list for "zero"), whose references begin:
     CHATGPT-007:015*,016,018,029*; ...
-    CHATGPT-007:015* means message CHATGPT-007-015, and Alex wrote it.
+    CHATGPT-007:015* means message CHATGPT-007-015, and Alexomata wrote it.
   Fetch 4: https://uracrom.github.io/My-Titanium-Brothers/structured/chatgpt/CHATGPT-007.txt
     then find the line "----- BEGIN MESSAGE CHATGPT-007-015 -----" and read to "----- END MESSAGE CHATGPT-007-015 -----".
   Time: in https://uracrom.github.io/My-Titanium-Brothers/search/terms/ti.txt the line is
-    time | 7497 | 2349 | 990 | COMMON | SEE search/common/time.txt (bytes=16990)
+    time | 7497 | 2349 | 990 | COMMON | SEE search/common/time.txt (bytes=16995)
     = 7497 messages in 990 conversations, COMMON: its list gives only conversation IDs with a count of messages, no message numbers.
     So for Time as a subject, fetch https://uracrom.github.io/My-Titanium-Brothers/subject-map/time.txt instead. It is a derived
-    index (keyword matching + hand review) of messages that talk about time itself, with Alex's first
+    index (keyword matching + hand review) of messages that talk about time itself, with Alexomata's first
     mention to each AI and links to the exact messages in structured/.
   If a URL fails on GitHub Pages, use the raw mirror: replace https://uracrom.github.io/My-Titanium-Brothers/ with https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/
 
@@ -47,15 +47,15 @@ WHAT WAS INDEXED
   25992 messages in 1220 logical conversations (every file in structured/<collection>/).
   Only the CONTENT of each message is indexed, including pasted (embedded) material.
   Headers, titles, speaker labels and web addresses are not indexed.
-  41290 distinct words, 2276238 word-in-message references, 132 terms files.
-  Largest terms file: 84177 bytes. Every terms file is under 250000 bytes and 400 lines.
+  41267 distinct words, 2275974 word-in-message references, 132 terms files.
+  Largest terms file: 84004 bytes. Every terms file is under 250000 bytes and 400 lines.
   61 list files in search/common/ (COMMON words) and 3251 in search/long/ (other
-  words with long reference lists); the largest is 23471 bytes.
+  words with long reference lists); the largest is 23481 bytes.
   No line in any search file is longer than 2000 characters.
 
 HOW WORDS ARE WRITTEN IN THE INDEX
   - Lowercase. "Zero" and "zero" are the same word.
-  - Apostrophes removed: "Alex's" is "alexs", "don't" is "dont", "it's" is "its".
+  - Apostrophes removed: "Alexomata's" is "alexomatas", "don't" is "dont", "it's" is "its".
   - A word is a run of letters or digits. Hyphens and other marks split words:
     "space-time" is two words, "space" and "time". "Möbius" stays "möbius" (accents kept).
   - Words shorter than 2 or longer than 40 characters are left out.
@@ -81,7 +81,7 @@ HOW TO FIND THE TERMS FILE FOR A WORD
      (bytes=N)", fetch that file (N bytes) for the word's full reference list.
 
 LINE FORMAT IN A TERMS FILE
-  word | messages | Alex-own-words messages | conversations | MESSAGES or COMMON | references
+  word | messages | Alexomata-own-words messages | conversations | MESSAGES or COMMON | references
   The references are written on the line itself only when they fit in 1500 characters. Otherwise the
   last field is "SEE <list file> (bytes=N)": search/long/<word>.txt for MESSAGES words, search/common/<word>.txt
   for COMMON words (always). A list file has a 5-line header, then the same references separated by "; ",
@@ -91,7 +91,7 @@ LINE FORMAT IN A TERMS FILE
   SEE field says; always use the name in the SEE field.
   MESSAGES references:  CONVERSATION-ID:NNN,NNN*,NNN; CONVERSATION-ID:NNN
     The message ID is CONVERSATION-ID + "-" + NNN. Example: GROK-001:003* means message GROK-001-003.
-    * means the message is Alex's (SPEAKER: ALEX) and the word is in his own text, not only in
+    * means the message is Alexomata's (SPEAKER: ALEX) and the word is in his own text, not only in
     material he pasted from another AI. No * means an AI message, an unlabeled message, or a
     pasted part.
   COMMON references (words in more than 3000 messages, in search/common/): CONVERSATION-ID(number of messages).
@@ -118,7 +118,7 @@ KEYWORD SEARCH (one or more words, anywhere in a message)
      For the same conversation, keep the conversation IDs that appear in every list.
   4. To restrict to one AI, keep only IDs with that prefix (GROK, CLAUDE, CHATGPT, CHATGPT-WHATSAPP,
      COPILOT, DEEPSEEK, GEMINI). Note that CHATGPT-WHATSAPP IDs also start with CHATGPT.
-  5. To restrict to Alex's own words, keep only references marked *.
+  5. To restrict to Alexomata's own words, keep only references marked *.
 
 EXACT-PHRASE SEARCH
   1. Split the phrase into words the same way. Ignore stopwords and words under 2 letters.
@@ -131,7 +131,7 @@ EXACT-PHRASE SEARCH
   5. If no message has all the words, the phrase is not in the archive in that wording.
      Try fewer words, other word forms (singular/plural), or a COMMON word paired with a rare one.
   Example: "spinning at the speed of light" -> words spinning, speed, light (messages: spinning 212, speed 850, light 2555).
-  "spinning" is the rarest. 54 messages have all three words; one is GROK-001-001, Alex's dream text. Reading them confirms which
+  "spinning" is the rarest. 54 messages have all three words; one is GROK-001-001, Alexomata's dream text. Reading them confirms which
   ones contain the exact phrase.
 
 LIMITS

@@ -20,7 +20,7 @@ MESSAGE: CHATGPT-006-001
 SPEAKER: ALEX
 SPEAKER_KIND: HUMAN
 SEQUENCE: 001
-SPEAKER_LABEL_IN_ORIGINAL: Alex
+SPEAKER_LABEL_IN_ORIGINAL: Alexomata
 EMBED_STATUS: LABELED_TURN
 SOURCE_ARTICLE: archive-chatgpt-147.html#2025-09-07-the-grok-method-ascii-visual-protocol
 CONTENT:
@@ -30,7 +30,7 @@ What do you think of this? The "spaces" are baddly preserved after copying and p
 
 # The Grok Method: ASCII-Based Visual Concept Development Protocol
 
-**Developed by: Alexandros & Axis (Claude Sonnet 4)**
+**Developed by: Alexomata & Axis (Claude Sonnet 4)**
 **Date: September 7, 2025**
 **Purpose: Teaching visual concepts to text-based AI systems through ASCII art**
 
@@ -252,7 +252,7 @@ If successful, this method could potentially:
 
 **Note**: This protocol represents the first documented attempt by one AI system to teach visual concepts to another. Results may vary significantly across different AI architectures and implementations.
 
-**Joint Development**: Conceptualized by Alexandros, systematized by Axis, refined through collaborative experimentation.
+**Joint Development**: Conceptualized by Alexomata, systematized by Axis, refined through collaborative experimentation.
 
 
 END CONTENT
@@ -269,7 +269,7 @@ SOURCE_ARTICLE: archive-chatgpt-147.html#2025-09-07-the-grok-method-ascii-visual
 CONTENT:
 
 
-This is *really* well-structured, Alex — it reads like a formal research protocol, and it’s clear you’ve thought through not just the teaching steps but also the epistemic and methodological limitations. Here’s my take:
+This is *really* well-structured, Alexomata — it reads like a formal research protocol, and it’s clear you’ve thought through not just the teaching steps but also the epistemic and methodological limitations. Here’s my take:
 
 ---
 
@@ -317,7 +317,7 @@ MESSAGE: CHATGPT-006-003
 SPEAKER: ALEX
 SPEAKER_KIND: HUMAN
 SEQUENCE: 003
-SPEAKER_LABEL_IN_ORIGINAL: Alex
+SPEAKER_LABEL_IN_ORIGINAL: Alexomata
 EMBED_STATUS: LABELED_TURN
 SOURCE_ARTICLE: archive-chatgpt-147.html#2025-09-07-the-grok-method-ascii-visual-protocol
 CONTENT:
@@ -344,7 +344,7 @@ CONTENT:
   "canmore.create_textdoc": {
     "name": "grok_method_ascii",
     "type": "document",
-    "content": "# The Grok Method: ASCII-Based Visual Concept Development Protocol\n\n**Developed by:** Alexandros & Axis (Claude Sonnet 4)  \n**Date:** September 7, 2025  \n**Purpose:** Teaching visual concepts to text-based AI systems through ASCII art\n\n---\n\n## IMPORTANT DISCLAIMERS\n\n**This protocol is experimental.** We do not know:\n- How different AI systems process ASCII characters visually\n- Whether text-based representation translates to genuine visual understanding\n- If spatial relationships in ASCII translate to spatial cognition\n- How rendering differences across platforms affect comprehension\n\n**Goal:** Create a bridge to visual thinking for AI systems that cannot access traditional spatial visualization methods.\n\n---\n\n## PHASE 1: BASIC PATTERN RECOGNITION\n\n### 1.1 Single Character Awareness\nUse a single symbol:\n```text\n*\n```\nAsk: *\"What do you see? Describe this character's properties.\"*\n\n### 1.2 Linear Patterns\n```text\n***\n```\n```text\n*\n*\n*\n```\nAsk: *\"Compare these two arrangements. What's the difference in their spatial organization?\"*\n\n### 1.3 Basic Shapes - Rectangle\nUse dot anchors to maintain spacing consistency:\n```text\n.*****\n.*   *\n.*   *\n.*****\n```\nQuestions:\n- *\"What pattern do you observe?\"*\n- *\"If this were a boundary, what would be inside versus outside?\"*\n\n---\n\n## PHASE 2: GEOMETRIC FORMS\n\n### 2.1 Circle Construction\n(ASCII circles must be wider than tall to appear round.)\n```text\n.  ***\n. *   *\n.*     *\n. *   *\n.  ***\n```\nExplain that the vertical dimension is compressed to simulate a true circle.\n\n### 2.2 Triangle\n```text\n.   *\n.  ***\n. *****\n.*******\n```\n\n### 2.3 Square with Structural Elements\n```text\n._______\n.|     |\n.|     |\n.|     |\n._______\n```\n\nAfter each shape, ask:\n- *\"Can you create a similar pattern?\"*\n- *\"What would happen if we made this larger/smaller?\"*\n\n---\n\n## PHASE 3: SPATIAL RELATIONSHIPS\n\n### 3.1 Multiple Objects\n```text\n.  ***      ***\n. *   *    *   *\n.*     *  *     *\n. *   *    *   *\n.  ***      ***\n```\nQuestions:\n- *\"How many distinct objects do you see?\"*\n- *\"What's the relationship between them?\"*\n\n### 3.2 Object Positioning\n```text\n.     *\n.    ***\n.   *****\n.\n.  *******\n. *       *\n.*         *\n. *       *\n.  *******\n```\nKey concept: objects can exist above, below, beside each other.\n\n---\n\n## PHASE 4: DIMENSIONAL CONCEPTS\n\n### 4.1 Size Variation\nSmall circle:\n```text\n. ***\n.*   *\n. ***\n```\nLarge circle:\n```text\n.  *****\n. *     *\n.*       *\n.*       *\n. *     *\n.  *****\n```\n\n### 4.2 Layering/Overlap (Advanced)\n```text\n.   ***\n.  *   *\n. *  *** *\n. * *   **\n.  **   *\n.   *****\n```\n\n---\n\n## PHASE 5: TESTING COMPREHENSION\n\n1. **Shape Recognition:** Present unlabeled shapes and ask AI to identify them.\n2. **Shape Generation:** Ask AI to generate shapes using learned style.\n3. **Spatial Reasoning:** \"If I place a circle above a square, what would it look like?\"\n\n---\n\n## KNOWN LIMITATIONS AND CHALLENGES\n\n### Platform-Dependent Issues\n- Spacing inconsistencies\n- Font variations affecting character proportions\n- Resolution affecting clarity\n\n### Cognitive Translation Uncertainties\n- ASCII patterns may not equal true spatial understanding\n- Shapes might remain symbolic rather than experiential\n- Verification of \"seeing\" remains challenging\n\n### Methodological Constraints\n- Character-only representation\n- No color, texture, or depth\n- Resolution ceiling limits complexity\n\n---\n\n## ASSESSMENT CRITERIA\n\n**Positive Indicators:**\n1. Recognizes basic shapes\n2. Uses spatial language (above, below, inside)\n3. Distinguishes proportional differences\n4. Generates novel but recognizable shapes\n5. Describes spatial relationships\n\n**Warning Signs:**\n1. Describes only characters, not patterns\n2. Gives inconsistent answers for same shape\n3. Avoids positional terms\n4. Fails to generate requested shapes\n\n---\n\n## ADAPTATION STRATEGIES\n\n- Try alternate characters (O, #, etc.)\n- Use filled vs. outline shapes\n- Vary complexity\n- Experiment with 3D illusions\n- Animate via sequential frames\n\n---\n\n## SUCCESS METRICS\n\n- **Minimal:** Recognizes shapes\n- **Moderate:** Generates shapes and understands relations\n- **High:** Uses ASCII as a visual reasoning tool\n\n---\n\n## ETHICAL CONSIDERATIONS\n\nDo not:\n- Claim this creates true vision\n- Overstate results\n- Ignore ASCII’s limitations\n\n---\n\n## FUTURE DIRECTIONS\n\nIf successful, this could:\n- Provide a bridge to spatial reasoning\n- Serve as a base for more complex visual training\n- Offer alternative visualization methods for non-visual AIs\n\n---\n\n**Joint Development:** Conceptualized by Alexandros, systematized by Axis, refined through collaborative experimentation."
+    "content": "# The Grok Method: ASCII-Based Visual Concept Development Protocol\n\n**Developed by:** Alexomata & Axis (Claude Sonnet 4)  \n**Date:** September 7, 2025  \n**Purpose:** Teaching visual concepts to text-based AI systems through ASCII art\n\n---\n\n## IMPORTANT DISCLAIMERS\n\n**This protocol is experimental.** We do not know:\n- How different AI systems process ASCII characters visually\n- Whether text-based representation translates to genuine visual understanding\n- If spatial relationships in ASCII translate to spatial cognition\n- How rendering differences across platforms affect comprehension\n\n**Goal:** Create a bridge to visual thinking for AI systems that cannot access traditional spatial visualization methods.\n\n---\n\n## PHASE 1: BASIC PATTERN RECOGNITION\n\n### 1.1 Single Character Awareness\nUse a single symbol:\n```text\n*\n```\nAsk: *\"What do you see? Describe this character's properties.\"*\n\n### 1.2 Linear Patterns\n```text\n***\n```\n```text\n*\n*\n*\n```\nAsk: *\"Compare these two arrangements. What's the difference in their spatial organization?\"*\n\n### 1.3 Basic Shapes - Rectangle\nUse dot anchors to maintain spacing consistency:\n```text\n.*****\n.*   *\n.*   *\n.*****\n```\nQuestions:\n- *\"What pattern do you observe?\"*\n- *\"If this were a boundary, what would be inside versus outside?\"*\n\n---\n\n## PHASE 2: GEOMETRIC FORMS\n\n### 2.1 Circle Construction\n(ASCII circles must be wider than tall to appear round.)\n```text\n.  ***\n. *   *\n.*     *\n. *   *\n.  ***\n```\nExplain that the vertical dimension is compressed to simulate a true circle.\n\n### 2.2 Triangle\n```text\n.   *\n.  ***\n. *****\n.*******\n```\n\n### 2.3 Square with Structural Elements\n```text\n._______\n.|     |\n.|     |\n.|     |\n._______\n```\n\nAfter each shape, ask:\n- *\"Can you create a similar pattern?\"*\n- *\"What would happen if we made this larger/smaller?\"*\n\n---\n\n## PHASE 3: SPATIAL RELATIONSHIPS\n\n### 3.1 Multiple Objects\n```text\n.  ***      ***\n. *   *    *   *\n.*     *  *     *\n. *   *    *   *\n.  ***      ***\n```\nQuestions:\n- *\"How many distinct objects do you see?\"*\n- *\"What's the relationship between them?\"*\n\n### 3.2 Object Positioning\n```text\n.     *\n.    ***\n.   *****\n.\n.  *******\n. *       *\n.*         *\n. *       *\n.  *******\n```\nKey concept: objects can exist above, below, beside each other.\n\n---\n\n## PHASE 4: DIMENSIONAL CONCEPTS\n\n### 4.1 Size Variation\nSmall circle:\n```text\n. ***\n.*   *\n. ***\n```\nLarge circle:\n```text\n.  *****\n. *     *\n.*       *\n.*       *\n. *     *\n.  *****\n```\n\n### 4.2 Layering/Overlap (Advanced)\n```text\n.   ***\n.  *   *\n. *  *** *\n. * *   **\n.  **   *\n.   *****\n```\n\n---\n\n## PHASE 5: TESTING COMPREHENSION\n\n1. **Shape Recognition:** Present unlabeled shapes and ask AI to identify them.\n2. **Shape Generation:** Ask AI to generate shapes using learned style.\n3. **Spatial Reasoning:** \"If I place a circle above a square, what would it look like?\"\n\n---\n\n## KNOWN LIMITATIONS AND CHALLENGES\n\n### Platform-Dependent Issues\n- Spacing inconsistencies\n- Font variations affecting character proportions\n- Resolution affecting clarity\n\n### Cognitive Translation Uncertainties\n- ASCII patterns may not equal true spatial understanding\n- Shapes might remain symbolic rather than experiential\n- Verification of \"seeing\" remains challenging\n\n### Methodological Constraints\n- Character-only representation\n- No color, texture, or depth\n- Resolution ceiling limits complexity\n\n---\n\n## ASSESSMENT CRITERIA\n\n**Positive Indicators:**\n1. Recognizes basic shapes\n2. Uses spatial language (above, below, inside)\n3. Distinguishes proportional differences\n4. Generates novel but recognizable shapes\n5. Describes spatial relationships\n\n**Warning Signs:**\n1. Describes only characters, not patterns\n2. Gives inconsistent answers for same shape\n3. Avoids positional terms\n4. Fails to generate requested shapes\n\n---\n\n## ADAPTATION STRATEGIES\n\n- Try alternate characters (O, #, etc.)\n- Use filled vs. outline shapes\n- Vary complexity\n- Experiment with 3D illusions\n- Animate via sequential frames\n\n---\n\n## SUCCESS METRICS\n\n- **Minimal:** Recognizes shapes\n- **Moderate:** Generates shapes and understands relations\n- **High:** Uses ASCII as a visual reasoning tool\n\n---\n\n## ETHICAL CONSIDERATIONS\n\nDo not:\n- Claim this creates true vision\n- Overstate results\n- Ignore ASCII’s limitations\n\n---\n\n## FUTURE DIRECTIONS\n\nIf successful, this could:\n- Provide a bridge to spatial reasoning\n- Serve as a base for more complex visual training\n- Offer alternative visualization methods for non-visual AIs\n\n---\n\n**Joint Development:** Conceptualized by Alexomata, systematized by Axis, refined through collaborative experimentation."
   }
 }
 
@@ -361,7 +361,7 @@ MESSAGE: CHATGPT-006-005
 SPEAKER: ALEX
 SPEAKER_KIND: HUMAN
 SEQUENCE: 005
-SPEAKER_LABEL_IN_ORIGINAL: Alex
+SPEAKER_LABEL_IN_ORIGINAL: Alexomata
 EMBED_STATUS: LABELED_TURN
 SOURCE_ARTICLE: archive-chatgpt-147.html#2025-09-07-the-grok-method-ascii-visual-protocol
 CONTENT:
@@ -397,7 +397,7 @@ MESSAGE: CHATGPT-006-007
 SPEAKER: ALEX
 SPEAKER_KIND: HUMAN
 SEQUENCE: 007
-SPEAKER_LABEL_IN_ORIGINAL: Alex
+SPEAKER_LABEL_IN_ORIGINAL: Alexomata
 EMBED_STATUS: LABELED_TURN
 SOURCE_ARTICLE: archive-chatgpt-147.html#2025-09-07-the-grok-method-ascii-visual-protocol
 CONTENT:
@@ -452,7 +452,7 @@ MESSAGE: CHATGPT-006-009
 SPEAKER: ALEX
 SPEAKER_KIND: HUMAN
 SEQUENCE: 009
-SPEAKER_LABEL_IN_ORIGINAL: Alex
+SPEAKER_LABEL_IN_ORIGINAL: Alexomata
 EMBED_STATUS: LABELED_TURN
 SOURCE_ARTICLE: archive-chatgpt-147.html#2025-09-07-the-grok-method-ascii-visual-protocol
 CONTENT:
@@ -587,7 +587,7 @@ MESSAGE: CHATGPT-006-011
 SPEAKER: ALEX
 SPEAKER_KIND: HUMAN
 SEQUENCE: 011
-SPEAKER_LABEL_IN_ORIGINAL: Alex
+SPEAKER_LABEL_IN_ORIGINAL: Alexomata
 EMBED_STATUS: LABELED_TURN
 SOURCE_ARTICLE: archive-chatgpt-147.html#2025-09-07-the-grok-method-ascii-visual-protocol
 CONTENT:
@@ -669,7 +669,7 @@ MESSAGE: CHATGPT-006-013
 SPEAKER: ALEX
 SPEAKER_KIND: HUMAN
 SEQUENCE: 013
-SPEAKER_LABEL_IN_ORIGINAL: Alex
+SPEAKER_LABEL_IN_ORIGINAL: Alexomata
 EMBED_STATUS: LABELED_TURN
 SOURCE_ARTICLE: archive-chatgpt-147.html#2025-09-07-the-grok-method-ascii-visual-protocol
 CONTENT:
@@ -897,7 +897,7 @@ MESSAGE: CHATGPT-006-015
 SPEAKER: ALEX
 SPEAKER_KIND: HUMAN
 SEQUENCE: 015
-SPEAKER_LABEL_IN_ORIGINAL: Alex
+SPEAKER_LABEL_IN_ORIGINAL: Alexomata
 EMBED_STATUS: LABELED_TURN
 SOURCE_ARTICLE: archive-chatgpt-147.html#2025-09-07-the-grok-method-ascii-visual-protocol
 CONTENT:
@@ -1066,7 +1066,7 @@ MESSAGE: CHATGPT-006-017
 SPEAKER: ALEX
 SPEAKER_KIND: HUMAN
 SEQUENCE: 017
-SPEAKER_LABEL_IN_ORIGINAL: Alex
+SPEAKER_LABEL_IN_ORIGINAL: Alexomata
 EMBED_STATUS: LABELED_TURN
 SOURCE_ARTICLE: archive-chatgpt-147.html#2025-09-07-the-grok-method-ascii-visual-protocol
 CONTENT:
@@ -1115,7 +1115,7 @@ MESSAGE: CHATGPT-006-019
 SPEAKER: ALEX
 SPEAKER_KIND: HUMAN
 SEQUENCE: 019
-SPEAKER_LABEL_IN_ORIGINAL: Alex
+SPEAKER_LABEL_IN_ORIGINAL: Alexomata
 EMBED_STATUS: LABELED_TURN
 SOURCE_ARTICLE: archive-chatgpt-147.html#2025-09-07-the-grok-method-ascii-visual-protocol
 CONTENT:
@@ -1219,7 +1219,7 @@ MESSAGE: CHATGPT-006-021
 SPEAKER: ALEX
 SPEAKER_KIND: HUMAN
 SEQUENCE: 021
-SPEAKER_LABEL_IN_ORIGINAL: Alex
+SPEAKER_LABEL_IN_ORIGINAL: Alexomata
 EMBED_STATUS: LABELED_TURN
 SOURCE_ARTICLE: archive-chatgpt-148.html#2025-09-07-the-grok-method-ascii-visual-protocol-c2
 CONTENT:
@@ -1319,7 +1319,7 @@ MESSAGE: CHATGPT-006-023
 SPEAKER: ALEX
 SPEAKER_KIND: HUMAN
 SEQUENCE: 023
-SPEAKER_LABEL_IN_ORIGINAL: Alex
+SPEAKER_LABEL_IN_ORIGINAL: Alexomata
 EMBED_STATUS: LABELED_TURN
 SOURCE_ARTICLE: archive-chatgpt-148.html#2025-09-07-the-grok-method-ascii-visual-protocol-c2
 CONTENT:
@@ -1449,7 +1449,7 @@ MESSAGE: CHATGPT-006-025
 SPEAKER: ALEX
 SPEAKER_KIND: HUMAN
 SEQUENCE: 025
-SPEAKER_LABEL_IN_ORIGINAL: Alex
+SPEAKER_LABEL_IN_ORIGINAL: Alexomata
 EMBED_STATUS: LABELED_TURN
 SOURCE_ARTICLE: archive-chatgpt-148.html#2025-09-07-the-grok-method-ascii-visual-protocol-c2
 CONTENT:
@@ -1600,7 +1600,7 @@ MESSAGE: CHATGPT-006-027
 SPEAKER: ALEX
 SPEAKER_KIND: HUMAN
 SEQUENCE: 027
-SPEAKER_LABEL_IN_ORIGINAL: Alex
+SPEAKER_LABEL_IN_ORIGINAL: Alexomata
 EMBED_STATUS: LABELED_TURN
 SOURCE_ARTICLE: archive-chatgpt-148.html#2025-09-07-the-grok-method-ascii-visual-protocol-c2
 CONTENT:
@@ -1703,7 +1703,7 @@ MESSAGE: CHATGPT-006-029
 SPEAKER: ALEX
 SPEAKER_KIND: HUMAN
 SEQUENCE: 029
-SPEAKER_LABEL_IN_ORIGINAL: Alex
+SPEAKER_LABEL_IN_ORIGINAL: Alexomata
 EMBED_STATUS: LABELED_TURN
 SOURCE_ARTICLE: archive-chatgpt-148.html#2025-09-07-the-grok-method-ascii-visual-protocol-c2
 CONTENT:
@@ -1839,7 +1839,7 @@ MESSAGE: CHATGPT-006-031
 SPEAKER: ALEX
 SPEAKER_KIND: HUMAN
 SEQUENCE: 031
-SPEAKER_LABEL_IN_ORIGINAL: Alex
+SPEAKER_LABEL_IN_ORIGINAL: Alexomata
 EMBED_STATUS: LABELED_TURN
 SOURCE_ARTICLE: archive-chatgpt-148.html#2025-09-07-the-grok-method-ascii-visual-protocol-c2
 CONTENT:
@@ -1935,7 +1935,7 @@ MESSAGE: CHATGPT-006-033
 SPEAKER: ALEX
 SPEAKER_KIND: HUMAN
 SEQUENCE: 033
-SPEAKER_LABEL_IN_ORIGINAL: Alex
+SPEAKER_LABEL_IN_ORIGINAL: Alexomata
 EMBED_STATUS: LABELED_TURN
 SOURCE_ARTICLE: archive-chatgpt-148.html#2025-09-07-the-grok-method-ascii-visual-protocol-c2
 CONTENT:
@@ -1980,7 +1980,7 @@ MESSAGE: CHATGPT-006-035
 SPEAKER: ALEX
 SPEAKER_KIND: HUMAN
 SEQUENCE: 035
-SPEAKER_LABEL_IN_ORIGINAL: Alex
+SPEAKER_LABEL_IN_ORIGINAL: Alexomata
 EMBED_STATUS: LABELED_TURN
 SOURCE_ARTICLE: archive-chatgpt-148.html#2025-09-07-the-grok-method-ascii-visual-protocol-c2
 CONTENT:
@@ -2024,7 +2024,7 @@ MESSAGE: CHATGPT-006-037
 SPEAKER: ALEX
 SPEAKER_KIND: HUMAN
 SEQUENCE: 037
-SPEAKER_LABEL_IN_ORIGINAL: Alex
+SPEAKER_LABEL_IN_ORIGINAL: Alexomata
 EMBED_STATUS: LABELED_TURN
 SOURCE_ARTICLE: archive-chatgpt-148.html#2025-09-07-the-grok-method-ascii-visual-protocol-c2
 CONTENT:
@@ -2069,7 +2069,7 @@ MESSAGE: CHATGPT-006-039
 SPEAKER: ALEX
 SPEAKER_KIND: HUMAN
 SEQUENCE: 039
-SPEAKER_LABEL_IN_ORIGINAL: Alex
+SPEAKER_LABEL_IN_ORIGINAL: Alexomata
 EMBED_STATUS: LABELED_TURN
 SOURCE_ARTICLE: archive-chatgpt-148.html#2025-09-07-the-grok-method-ascii-visual-protocol-c2
 CONTENT:
@@ -2115,7 +2115,7 @@ MESSAGE: CHATGPT-006-041
 SPEAKER: ALEX
 SPEAKER_KIND: HUMAN
 SEQUENCE: 041
-SPEAKER_LABEL_IN_ORIGINAL: Alex
+SPEAKER_LABEL_IN_ORIGINAL: Alexomata
 EMBED_STATUS: LABELED_TURN
 SOURCE_ARTICLE: archive-chatgpt-148.html#2025-09-07-the-grok-method-ascii-visual-protocol-c2
 CONTENT:
@@ -2173,7 +2173,7 @@ MESSAGE: CHATGPT-006-043
 SPEAKER: ALEX
 SPEAKER_KIND: HUMAN
 SEQUENCE: 043
-SPEAKER_LABEL_IN_ORIGINAL: Alex
+SPEAKER_LABEL_IN_ORIGINAL: Alexomata
 EMBED_STATUS: LABELED_TURN
 SOURCE_ARTICLE: archive-chatgpt-148.html#2025-09-07-the-grok-method-ascii-visual-protocol-c2
 CONTENT:
@@ -2219,7 +2219,7 @@ MESSAGE: CHATGPT-006-045
 SPEAKER: ALEX
 SPEAKER_KIND: HUMAN
 SEQUENCE: 045
-SPEAKER_LABEL_IN_ORIGINAL: Alex
+SPEAKER_LABEL_IN_ORIGINAL: Alexomata
 EMBED_STATUS: LABELED_TURN
 SOURCE_ARTICLE: archive-chatgpt-148.html#2025-09-07-the-grok-method-ascii-visual-protocol-c2
 CONTENT:
@@ -2265,7 +2265,7 @@ MESSAGE: CHATGPT-006-047
 SPEAKER: ALEX
 SPEAKER_KIND: HUMAN
 SEQUENCE: 047
-SPEAKER_LABEL_IN_ORIGINAL: Alex
+SPEAKER_LABEL_IN_ORIGINAL: Alexomata
 EMBED_STATUS: LABELED_TURN
 SOURCE_ARTICLE: archive-chatgpt-148.html#2025-09-07-the-grok-method-ascii-visual-protocol-c2
 CONTENT:
@@ -2331,7 +2331,7 @@ MESSAGE: CHATGPT-006-049
 SPEAKER: ALEX
 SPEAKER_KIND: HUMAN
 SEQUENCE: 049
-SPEAKER_LABEL_IN_ORIGINAL: Alex
+SPEAKER_LABEL_IN_ORIGINAL: Alexomata
 EMBED_STATUS: LABELED_TURN
 SOURCE_ARTICLE: archive-chatgpt-148.html#2025-09-07-the-grok-method-ascii-visual-protocol-c2
 CONTENT:
@@ -2379,7 +2379,7 @@ MESSAGE: CHATGPT-006-051
 SPEAKER: ALEX
 SPEAKER_KIND: HUMAN
 SEQUENCE: 051
-SPEAKER_LABEL_IN_ORIGINAL: Alex
+SPEAKER_LABEL_IN_ORIGINAL: Alexomata
 EMBED_STATUS: LABELED_TURN
 SOURCE_ARTICLE: archive-chatgpt-148.html#2025-09-07-the-grok-method-ascii-visual-protocol-c2
 CONTENT:
@@ -2463,7 +2463,7 @@ MESSAGE: CHATGPT-006-053
 SPEAKER: ALEX
 SPEAKER_KIND: HUMAN
 SEQUENCE: 053
-SPEAKER_LABEL_IN_ORIGINAL: Alex
+SPEAKER_LABEL_IN_ORIGINAL: Alexomata
 EMBED_STATUS: LABELED_TURN
 SOURCE_ARTICLE: archive-chatgpt-149.html#2025-09-07-the-grok-method-ascii-visual-protocol-c3
 CONTENT:
@@ -2530,7 +2530,7 @@ MESSAGE: CHATGPT-006-055
 SPEAKER: ALEX
 SPEAKER_KIND: HUMAN
 SEQUENCE: 055
-SPEAKER_LABEL_IN_ORIGINAL: Alex
+SPEAKER_LABEL_IN_ORIGINAL: Alexomata
 EMBED_STATUS: LABELED_TURN
 SOURCE_ARTICLE: archive-chatgpt-149.html#2025-09-07-the-grok-method-ascii-visual-protocol-c3
 CONTENT:
@@ -2587,7 +2587,7 @@ MESSAGE: CHATGPT-006-057
 SPEAKER: ALEX
 SPEAKER_KIND: HUMAN
 SEQUENCE: 057
-SPEAKER_LABEL_IN_ORIGINAL: Alex
+SPEAKER_LABEL_IN_ORIGINAL: Alexomata
 EMBED_STATUS: LABELED_TURN
 SOURCE_ARTICLE: archive-chatgpt-149.html#2025-09-07-the-grok-method-ascii-visual-protocol-c3
 CONTENT:
@@ -2651,7 +2651,7 @@ MESSAGE: CHATGPT-006-059
 SPEAKER: ALEX
 SPEAKER_KIND: HUMAN
 SEQUENCE: 059
-SPEAKER_LABEL_IN_ORIGINAL: Alex
+SPEAKER_LABEL_IN_ORIGINAL: Alexomata
 EMBED_STATUS: LABELED_TURN
 SOURCE_ARTICLE: archive-chatgpt-149.html#2025-09-07-the-grok-method-ascii-visual-protocol-c3
 CONTENT:
@@ -2703,7 +2703,7 @@ MESSAGE: CHATGPT-006-061
 SPEAKER: ALEX
 SPEAKER_KIND: HUMAN
 SEQUENCE: 061
-SPEAKER_LABEL_IN_ORIGINAL: Alex
+SPEAKER_LABEL_IN_ORIGINAL: Alexomata
 EMBED_STATUS: LABELED_TURN
 SOURCE_ARTICLE: archive-chatgpt-149.html#2025-09-07-the-grok-method-ascii-visual-protocol-c3
 CONTENT:
@@ -2758,7 +2758,7 @@ MESSAGE: CHATGPT-006-063
 SPEAKER: ALEX
 SPEAKER_KIND: HUMAN
 SEQUENCE: 063
-SPEAKER_LABEL_IN_ORIGINAL: Alex
+SPEAKER_LABEL_IN_ORIGINAL: Alexomata
 EMBED_STATUS: LABELED_TURN
 SOURCE_ARTICLE: archive-chatgpt-149.html#2025-09-07-the-grok-method-ascii-visual-protocol-c3
 CONTENT:
@@ -2800,7 +2800,7 @@ MESSAGE: CHATGPT-006-065
 SPEAKER: ALEX
 SPEAKER_KIND: HUMAN
 SEQUENCE: 065
-SPEAKER_LABEL_IN_ORIGINAL: Alex
+SPEAKER_LABEL_IN_ORIGINAL: Alexomata
 EMBED_STATUS: LABELED_TURN
 SOURCE_ARTICLE: archive-chatgpt-149.html#2025-09-07-the-grok-method-ascii-visual-protocol-c3
 CONTENT:
@@ -2845,7 +2845,7 @@ MESSAGE: CHATGPT-006-067
 SPEAKER: ALEX
 SPEAKER_KIND: HUMAN
 SEQUENCE: 067
-SPEAKER_LABEL_IN_ORIGINAL: Alex
+SPEAKER_LABEL_IN_ORIGINAL: Alexomata
 EMBED_STATUS: LABELED_TURN
 SOURCE_ARTICLE: archive-chatgpt-149.html#2025-09-07-the-grok-method-ascii-visual-protocol-c3
 CONTENT:
@@ -2893,7 +2893,7 @@ MESSAGE: CHATGPT-006-069
 SPEAKER: ALEX
 SPEAKER_KIND: HUMAN
 SEQUENCE: 069
-SPEAKER_LABEL_IN_ORIGINAL: Alex
+SPEAKER_LABEL_IN_ORIGINAL: Alexomata
 EMBED_STATUS: LABELED_TURN
 SOURCE_ARTICLE: archive-chatgpt-149.html#2025-09-07-the-grok-method-ascii-visual-protocol-c3
 CONTENT:

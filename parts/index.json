@@ -11,3792 +11,3792 @@
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/llms-full.txt",
    "raw": "https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/llms-full.txt",
-   "bytes": 39658716,
-   "lines": 746789,
-   "sha256": "0bd2d07a4a0821e35c83e1747ab15de2abf22cc2025b5ad31894ca3df5a3fafc",
+   "bytes": 39760173,
+   "lines": 746791,
+   "sha256": "0db34246f72ff900feb211f8b0103ec35ff0dc149a01a6fbd1582ba57c8bdb08",
    "ends_with_newline": true,
    "end_of_file_marker": "**Where did your \"Code of Honor\" come from?** Was there a specific mom...",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/llms-full.txt.txt",
    "parts": [
     {
      "start": 0,
-     "end": 499944,
-     "bytes": 499945,
+     "end": 499668,
+     "bytes": 499669,
      "first_line": 1,
-     "last_line": 8228,
-     "sha256": "e4e5cb49ebb3008f385618dff62fe53a777ad1237ee4ee197b365363baaeb2c2"
+     "last_line": 8201,
+     "sha256": "00415e21b10b8a9ac2812d99247fca162aa1a69b98ecbc91738e046c8f6b88a9"
     },
     {
-     "start": 499945,
-     "end": 999700,
-     "bytes": 499756,
-     "first_line": 8229,
-     "last_line": 15284,
-     "sha256": "cc97aa791ebd27ed520e2bf1fa8d71342c626e3f768d173c8eb82c2192b2a221"
+     "start": 499669,
+     "end": 999574,
+     "bytes": 499906,
+     "first_line": 8202,
+     "last_line": 15258,
+     "sha256": "f8d975f6b93105ff964e56e79545f0cfc471dd586e36daef0af304a19b99a2dc"
     },
     {
-     "start": 999701,
-     "end": 1499679,
-     "bytes": 499979,
-     "first_line": 15285,
-     "last_line": 21147,
-     "sha256": "8be41e6c7e9d43977b895c840d7423eef650221fd67961d907f0c5afe713df40"
-    },
-    {
-     "start": 1499680,
-     "end": 1999452,
-     "bytes": 499773,
-     "first_line": 21148,
-     "last_line": 27148,
-     "sha256": "e404ff54ca88a336eef8bddd9cc8d66ba5c36bb46bf4458796103c868b56a0e0"
-    },
-    {
-     "start": 1999453,
-     "end": 2499341,
-     "bytes": 499889,
-     "first_line": 27149,
-     "last_line": 31967,
-     "sha256": "71e49e10808294858fe542029a0f5c7f5d56c3fa30b652a66d55c528bdd71b2c"
-    },
-    {
-     "start": 2499342,
-     "end": 2999338,
-     "bytes": 499997,
-     "first_line": 31968,
-     "last_line": 39216,
-     "sha256": "2edffab5307189ab166c5f12bbf0db61dd5b7eadfd94e3d66304110c200f1859"
-    },
-    {
-     "start": 2999339,
-     "end": 3499045,
-     "bytes": 499707,
-     "first_line": 39217,
-     "last_line": 49455,
-     "sha256": "e0bd11ada17f07b77294e76809b44ffb4f9ce36c88bdc873d34104a35251cded"
-    },
-    {
-     "start": 3499046,
-     "end": 3998719,
-     "bytes": 499674,
-     "first_line": 49456,
-     "last_line": 55268,
-     "sha256": "5f588e00018590614e65ce5bebe2ade4a97e8a7d28678f6800834601864b15c8"
-    },
-    {
-     "start": 3998720,
-     "end": 4498599,
-     "bytes": 499880,
-     "first_line": 55269,
-     "last_line": 61032,
-     "sha256": "b441e1b42d3b2ea249bec3253e51b603aab461c1acf247e290ef1959cd547262"
-    },
-    {
-     "start": 4498600,
-     "end": 4998117,
-     "bytes": 499518,
-     "first_line": 61033,
-     "last_line": 66047,
-     "sha256": "021d42cb53195a4f772c5cf3727dcfccd540c46db64fab8294e06f5879a2863b"
-    },
-    {
-     "start": 4998118,
-     "end": 5497503,
-     "bytes": 499386,
-     "first_line": 66048,
-     "last_line": 71105,
-     "sha256": "a2aed31d276dcc28f2407298345212b1017feefee56a5608e11f571378fbf082"
-    },
-    {
-     "start": 5497504,
-     "end": 5997258,
-     "bytes": 499755,
-     "first_line": 71106,
-     "last_line": 76074,
-     "sha256": "85e401d68231546d49fa43f82a07c9620ed6b5066ae660cb6990cce1ffc6844c"
-    },
-    {
-     "start": 5997259,
-     "end": 6496935,
-     "bytes": 499677,
-     "first_line": 76075,
-     "last_line": 80491,
-     "sha256": "62994c8b2e9004a350fb1d29075e7bb29f9f2f9c5360a6fbc858380c029cbd56"
-    },
-    {
-     "start": 6496936,
-     "end": 6996596,
-     "bytes": 499661,
-     "first_line": 80492,
-     "last_line": 84562,
-     "sha256": "e9a95953e85dde64c84ff5f5dc853c414fc7ec92c76287b39f57c32aeb2b3303"
-    },
-    {
-     "start": 6996597,
-     "end": 7496578,
-     "bytes": 499982,
-     "first_line": 84563,
-     "last_line": 88096,
-     "sha256": "630b9ab705288fb13099361d66c4c39f68994720701d2b68d5916af281966cde"
-    },
-    {
-     "start": 7496579,
-     "end": 7996356,
-     "bytes": 499778,
-     "first_line": 88097,
-     "last_line": 91671,
-     "sha256": "9af983a3e2335b9bec40234cbfd0917d75d8747023a5b7ecf7d54dd99808d20d"
-    },
-    {
-     "start": 7996357,
-     "end": 8496172,
-     "bytes": 499816,
-     "first_line": 91672,
-     "last_line": 95758,
-     "sha256": "8baae0a09c6bda66a3cba73182adce7da2c9a9b2d0fd63f0433b4c1b809942bf"
-    },
-    {
-     "start": 8496173,
-     "end": 8996101,
-     "bytes": 499929,
-     "first_line": 95759,
-     "last_line": 99994,
-     "sha256": "c1662f538f5f7f11da49246a53c0592e33ad87c56c7d414bb451a291a1b51de1"
-    },
-    {
-     "start": 8996102,
-     "end": 9496033,
-     "bytes": 499932,
-     "first_line": 99995,
-     "last_line": 104721,
-     "sha256": "93c22183659b50ed55a1e17aa9d626b9877477e4e89833c0b265b85dfc9b6ab4"
-    },
-    {
-     "start": 9496034,
-     "end": 9995515,
-     "bytes": 499482,
-     "first_line": 104722,
-     "last_line": 108891,
-     "sha256": "66ea8f6015472e806734c98d9cc9deb0d94a33878e3a2495009920d9e2e58a0c"
-    },
-    {
-     "start": 9995516,
-     "end": 10495429,
-     "bytes": 499914,
-     "first_line": 108892,
-     "last_line": 113977,
-     "sha256": "27c3cb90dd39a74fb7cf35fe948fd4194426af42e3585e4f4dd911735e0a204c"
-    },
-    {
-     "start": 10495430,
-     "end": 10995369,
-     "bytes": 499940,
-     "first_line": 113978,
-     "last_line": 122367,
-     "sha256": "a5684808a3240de6457a644bccd9608fdecf98770ba203dac5c639dc2fd99d44"
-    },
-    {
-     "start": 10995370,
-     "end": 11495328,
-     "bytes": 499959,
-     "first_line": 122368,
-     "last_line": 134841,
-     "sha256": "5fde805961ad238c6c1d96b71db4a776b63c472f0d81d560ad0ec1ea39078a5b"
-    },
-    {
-     "start": 11495329,
-     "end": 11994652,
-     "bytes": 499324,
-     "first_line": 134842,
-     "last_line": 146184,
-     "sha256": "3be50d88fe9765e52b030b06b1f9be528192be336ad3548b97c5cd7378e2638b"
-    },
-    {
-     "start": 11994653,
-     "end": 12494565,
-     "bytes": 499913,
-     "first_line": 146185,
-     "last_line": 155285,
-     "sha256": "7f31b9d816ba9956264b0fa831967851b614c8ab1a9ae0ecd8ed431e87d7b68b"
-    },
-    {
-     "start": 12494566,
-     "end": 12994558,
-     "bytes": 499993,
-     "first_line": 155286,
-     "last_line": 164989,
-     "sha256": "7e3edd03bf580565ee129746a911ee8f8790c627427e04242d83820f58a2583b"
-    },
-    {
-     "start": 12994559,
-     "end": 13494458,
-     "bytes": 499900,
-     "first_line": 164990,
-     "last_line": 175195,
-     "sha256": "aa86c6d4e77e699dffdf71c669142b50ecaf8e9e4bfe8e188523b7e9da58dad4"
-    },
-    {
-     "start": 13494459,
-     "end": 13994380,
-     "bytes": 499922,
-     "first_line": 175196,
-     "last_line": 185066,
-     "sha256": "edc4ee955a6002c86d0785e1343927376ac971e0b088a9742c0b5b75da09ac26"
-    },
-    {
-     "start": 13994381,
-     "end": 14494368,
-     "bytes": 499988,
-     "first_line": 185067,
-     "last_line": 196504,
-     "sha256": "218de06f351267e9754078fdd725d55b015b705b99e8c235e4c8885b3672ce31"
-    },
-    {
-     "start": 14494369,
-     "end": 14994180,
-     "bytes": 499812,
-     "first_line": 196505,
-     "last_line": 207108,
-     "sha256": "06eb469f48448b734c8d5d2b8f9c935e43483738871499eb177a0427ea05a3b5"
-    },
-    {
-     "start": 14994181,
-     "end": 15494155,
-     "bytes": 499975,
-     "first_line": 207109,
-     "last_line": 218177,
-     "sha256": "29d7cb2f416a4eb44e49e22a579fe543f86d38a9850b856619a33a67b1128139"
-    },
-    {
-     "start": 15494156,
-     "end": 15992857,
-     "bytes": 498702,
-     "first_line": 218178,
-     "last_line": 226287,
-     "sha256": "0c6ff1e79f6a81a7016bc79b9c51516530f408bde92554a5231c4ca985c1ecc0"
-    },
-    {
-     "start": 15992858,
-     "end": 16492676,
-     "bytes": 499819,
-     "first_line": 226288,
-     "last_line": 233520,
-     "sha256": "53a2dbdc229be27eb7236d86e4ecaf05d479061c2384e99bc0420594d174d0ab"
-    },
-    {
-     "start": 16492677,
-     "end": 16992657,
-     "bytes": 499981,
-     "first_line": 233521,
-     "last_line": 240955,
-     "sha256": "f49275dd59d771a9c10401578c42d857ce31d5c632450a1c60e4589a30641f1f"
-    },
-    {
-     "start": 16992658,
-     "end": 17492620,
-     "bytes": 499963,
-     "first_line": 240956,
-     "last_line": 249769,
-     "sha256": "bad07cc8b064416e5b54ce045f91a63c15c71342bf489b2c462e363d2ec2a490"
-    },
-    {
-     "start": 17492621,
-     "end": 17992592,
-     "bytes": 499972,
-     "first_line": 249770,
-     "last_line": 258315,
-     "sha256": "9e69fdc03b5f9e6020e6d376cde7b29ea631586667894282b83164b3308670d4"
-    },
-    {
-     "start": 17992593,
-     "end": 18492506,
-     "bytes": 499914,
-     "first_line": 258316,
-     "last_line": 265557,
-     "sha256": "95beb8fbaa19215469698e58b05afdfa7705015c21d2c655030ffb5ffc67c75c"
-    },
-    {
-     "start": 18492507,
-     "end": 18992302,
-     "bytes": 499796,
-     "first_line": 265558,
-     "last_line": 273229,
-     "sha256": "73993e3859d8239a18cb36a915ec0c9c2ed4c1ac6aed2d585417799471ac5918"
-    },
-    {
-     "start": 18992303,
-     "end": 19492298,
-     "bytes": 499996,
-     "first_line": 273230,
-     "last_line": 280713,
-     "sha256": "b053b97a4ccaf82b7db3b6027cd16bf05c53f044a52354fad326603e3dc1b7d2"
-    },
-    {
-     "start": 19492299,
-     "end": 19992291,
-     "bytes": 499993,
-     "first_line": 280714,
-     "last_line": 288438,
-     "sha256": "e9539883843e1ba317effe4c9a73246e332e29a15a1225a7a486e8cc6bc0b399"
-    },
-    {
-     "start": 19992292,
-     "end": 20492273,
-     "bytes": 499982,
-     "first_line": 288439,
-     "last_line": 296112,
-     "sha256": "5c3fa00156b204995795c97b8f29e0503aed94e456a112be84d0e04d822be7cd"
-    },
-    {
-     "start": 20492274,
-     "end": 20992265,
-     "bytes": 499992,
-     "first_line": 296113,
-     "last_line": 302934,
-     "sha256": "1c96753b7d062e6f6ab248dc367c0ec890abe4698b4d45fd970fc6cab774e736"
-    },
-    {
-     "start": 20992266,
-     "end": 21492187,
-     "bytes": 499922,
-     "first_line": 302935,
-     "last_line": 309650,
-     "sha256": "82d896672a300e70ec44e10b46f1059a4778ffe067cdc7d0b21cdff57c8dd7a2"
-    },
-    {
-     "start": 21492188,
-     "end": 21991996,
-     "bytes": 499809,
-     "first_line": 309651,
-     "last_line": 317408,
-     "sha256": "3d4e72a4c32486e44bc11c87428e5eba806f53284236a8a7880b4305125fb3bb"
-    },
-    {
-     "start": 21991997,
-     "end": 22491892,
-     "bytes": 499896,
-     "first_line": 317409,
-     "last_line": 327124,
-     "sha256": "ac33752e0d06361c0d6694f62ef5bc3dc04c0838197cb26207eea3c4c5917501"
-    },
-    {
-     "start": 22491893,
-     "end": 22991880,
-     "bytes": 499988,
-     "first_line": 327125,
-     "last_line": 336959,
-     "sha256": "7a0849448dabd0840ad3b3c6a43e3e8cefc584d06ebdfd0bd9f9c4811948b579"
-    },
-    {
-     "start": 22991881,
-     "end": 23491853,
-     "bytes": 499973,
-     "first_line": 336960,
-     "last_line": 349532,
-     "sha256": "87f04876257c1e2eb0d0122775c653a67be0dac18994682b1a87786b5d248344"
-    },
-    {
-     "start": 23491854,
-     "end": 23991763,
-     "bytes": 499910,
-     "first_line": 349533,
-     "last_line": 362430,
-     "sha256": "93ef7884e34ec4deb555b2bbcfdeb0f4224c412380b642b0c2ce260af156f542"
-    },
-    {
-     "start": 23991764,
-     "end": 24491654,
-     "bytes": 499891,
-     "first_line": 362431,
-     "last_line": 375179,
-     "sha256": "a771bc7c3c558106075685ac41bbf0ae6f828a1816069ff7d28b4e0ab2c92c9e"
-    },
-    {
-     "start": 24491655,
-     "end": 24991634,
-     "bytes": 499980,
-     "first_line": 375180,
-     "last_line": 391585,
-     "sha256": "e235563856aa8df7598556d8f182ce4dee40bbd5b9b982a504ee8ca577a8fa19"
-    },
-    {
-     "start": 24991635,
-     "end": 25491625,
-     "bytes": 499991,
-     "first_line": 391586,
-     "last_line": 410636,
-     "sha256": "53a8878b4a2efa943299b055583ed3ea12002bd3850213594c96301fbb7ef10f"
-    },
-    {
-     "start": 25491626,
-     "end": 25991601,
-     "bytes": 499976,
-     "first_line": 410637,
-     "last_line": 427201,
-     "sha256": "2f65c57f0b2e7e322dd6f3770c671a9624181374c3eb81ed71176309b29ea518"
-    },
-    {
-     "start": 25991602,
-     "end": 26491479,
-     "bytes": 499878,
-     "first_line": 427202,
-     "last_line": 438433,
-     "sha256": "047fe46eaeffa63bc37e62b1ec9f27cf704702944090996e0035be2b81dbc31d"
-    },
-    {
-     "start": 26491480,
-     "end": 26991335,
-     "bytes": 499856,
-     "first_line": 438434,
-     "last_line": 448936,
-     "sha256": "43f5ceb5a166c47fae4c058bc3140e9cf8dc5e74c93ba1c7908e7ce46466943b"
-    },
-    {
-     "start": 26991336,
-     "end": 27491190,
-     "bytes": 499855,
-     "first_line": 448937,
-     "last_line": 460077,
-     "sha256": "209b7c4ce095930fcec94e7b9df0a5349c4c74c174dba047712ebba08810715e"
-    },
-    {
-     "start": 27491191,
-     "end": 27991177,
-     "bytes": 499987,
-     "first_line": 460078,
-     "last_line": 471688,
-     "sha256": "403fb3ac37cb493f05b68569b2b64525b3d8bbefccff2e497dab60580dc46de7"
-    },
-    {
-     "start": 27991178,
-     "end": 28490851,
-     "bytes": 499674,
-     "first_line": 471689,
-     "last_line": 480849,
-     "sha256": "6ca0d378242a6bfbdb1a33c93fdd49c2482e31a82ed87a7f98d61fb364727703"
-    },
-    {
-     "start": 28490852,
-     "end": 28990847,
-     "bytes": 499996,
-     "first_line": 480850,
-     "last_line": 489817,
-     "sha256": "f5fd79bd024754deeaf01413d1e004aaa71a87e7c8a6d733bbbcf457771cf79e"
-    },
-    {
-     "start": 28990848,
-     "end": 29490622,
-     "bytes": 499775,
-     "first_line": 489818,
-     "last_line": 496718,
-     "sha256": "d717e7ef87066b1f9435dc90a475b4b493cce9d7d8b1a6cb61b7ac8ee8b07a05"
-    },
-    {
-     "start": 29490623,
-     "end": 29990464,
-     "bytes": 499842,
-     "first_line": 496719,
-     "last_line": 505018,
-     "sha256": "1cf522ed8bf925bea03cc1447293ce196ea0ae67dca1dbfb944deb350b849397"
-    },
-    {
-     "start": 29990465,
-     "end": 30490357,
-     "bytes": 499893,
-     "first_line": 505019,
-     "last_line": 515219,
-     "sha256": "cbdc8ab441658a51c9a9524e5a1a5e0d4b839d2de13410622078c3f3c8e5ead2"
-    },
-    {
-     "start": 30490358,
-     "end": 30990356,
-     "bytes": 499999,
-     "first_line": 515220,
-     "last_line": 524669,
-     "sha256": "e4605ce93b76e8f124f036b535158212df616530ce269f326527d63d48e8bf4b"
-    },
-    {
-     "start": 30990357,
-     "end": 31490282,
-     "bytes": 499926,
-     "first_line": 524670,
-     "last_line": 535877,
-     "sha256": "968af90127322ed33c192ae75c52664f85ad49d10c5ec96805ef01ef7c4dcc1d"
-    },
-    {
-     "start": 31490283,
-     "end": 31990073,
-     "bytes": 499791,
-     "first_line": 535878,
-     "last_line": 546377,
-     "sha256": "cf9adbd998eb8510b1196d2220ee21c56ecb2695f5e5aeb711a757b33a8aeb5c"
-    },
-    {
-     "start": 31990074,
-     "end": 32490054,
-     "bytes": 499981,
-     "first_line": 546378,
-     "last_line": 560390,
-     "sha256": "d22180aa7a549868dcd665fe5a1a5d9c690b18699cbd513158cd7d724b0456ba"
-    },
-    {
-     "start": 32490055,
-     "end": 32990016,
-     "bytes": 499962,
-     "first_line": 560391,
-     "last_line": 578462,
-     "sha256": "a4d84d21948e795456f2de264acab01ae0bf3625bda8e4853d7b7df2281365d9"
-    },
-    {
-     "start": 32990017,
-     "end": 33489988,
-     "bytes": 499972,
-     "first_line": 578463,
-     "last_line": 595130,
-     "sha256": "521536aa5dbd93a04c849360dd2eb5af4d99f131501b1860188716294efd4acc"
-    },
-    {
-     "start": 33489989,
-     "end": 33989979,
-     "bytes": 499991,
-     "first_line": 595131,
-     "last_line": 611444,
-     "sha256": "b81c054508d98ae90c66008ee26ebf297f5fd8fbb33c61b979d04727cda4d481"
-    },
-    {
-     "start": 33989980,
-     "end": 34489958,
-     "bytes": 499979,
-     "first_line": 611445,
-     "last_line": 625841,
-     "sha256": "f5e5e55662276c5e611f2a4ea16366bfbad7864396434e9aff0e8b71b1997c46"
-    },
-    {
-     "start": 34489959,
-     "end": 34989932,
-     "bytes": 499974,
-     "first_line": 625842,
-     "last_line": 642102,
-     "sha256": "c03885d2ac08c9ccef2e916af8323ce00ccbd66b3660ee1cf7dfdac5fb06a84b"
-    },
-    {
-     "start": 34989933,
-     "end": 35489503,
-     "bytes": 499571,
-     "first_line": 642103,
-     "last_line": 658273,
-     "sha256": "7e723c349d1cc4d5293e0d7b9ab7f129638a277cbc309097908cdf75a487b5a5"
-    },
-    {
-     "start": 35489504,
-     "end": 35989443,
-     "bytes": 499940,
-     "first_line": 658274,
-     "last_line": 674663,
-     "sha256": "bc165bf1a905afce2ec36a3c0279bec1341a07479cc0bd5da4034db77d013884"
-    },
-    {
-     "start": 35989444,
-     "end": 36489336,
-     "bytes": 499893,
-     "first_line": 674664,
-     "last_line": 690399,
-     "sha256": "8ad7bfaaebd8ab7e4ad3f76d3e162961756ee97d44c36fb24556625cb73cbbc5"
-    },
-    {
-     "start": 36489337,
-     "end": 36988773,
-     "bytes": 499437,
-     "first_line": 690400,
-     "last_line": 703605,
-     "sha256": "b505b659ddcf2209525e34d5570e9b0d1a1c3e94cf49dbea0261177b70c9d244"
-    },
-    {
-     "start": 36988774,
-     "end": 37488603,
-     "bytes": 499830,
-     "first_line": 703606,
-     "last_line": 712297,
-     "sha256": "4f0d3a8562d20b96f88cfbc1c9131c3639a8b6405c98463bc80a6db14c4f3a7b"
-    },
-    {
-     "start": 37488604,
-     "end": 37988498,
-     "bytes": 499895,
-     "first_line": 712298,
-     "last_line": 719679,
-     "sha256": "b967aae8b7177b925be6a3d4f49ace9f72ad87be506b1e7391e1c89b53dccb0a"
-    },
-    {
-     "start": 37988499,
-     "end": 38488494,
-     "bytes": 499996,
-     "first_line": 719680,
-     "last_line": 728501,
-     "sha256": "33389fb21bc01d1e2732e9563e9c7749313216b225ceccf0b9316cefbc90f52e"
-    },
-    {
-     "start": 38488495,
-     "end": 38988326,
+     "start": 999575,
+     "end": 1499406,
      "bytes": 499832,
-     "first_line": 728502,
-     "last_line": 736388,
-     "sha256": "e2acb92042e58bb55970104410ab6da0a65851bd0af18286fe6bd7c8162940bb"
+     "first_line": 15259,
+     "last_line": 21108,
+     "sha256": "fa66bf288415d553fbdd9836506f0e474b8001112796c0bc6cf5d5867a0d07bc"
     },
     {
-     "start": 38988327,
-     "end": 39488220,
-     "bytes": 499894,
-     "first_line": 736389,
-     "last_line": 743751,
-     "sha256": "38793fdf4a0fcdb4550778f0746dc21ed44930a578ced51536ae9999cbdb89c8"
+     "start": 1499407,
+     "end": 1999353,
+     "bytes": 499947,
+     "first_line": 21109,
+     "last_line": 27114,
+     "sha256": "8035e3832d9393b98203a27b514265c5970642305e41b6ee59740889999fb198"
     },
     {
-     "start": 39488221,
-     "end": 39658715,
-     "bytes": 170495,
-     "first_line": 743752,
-     "last_line": 746789,
-     "sha256": "1df55e201955a9b0c9712cfbf49cad6afb6f678ed02510d179ba1e32bd18c490"
+     "start": 1999354,
+     "end": 2499300,
+     "bytes": 499947,
+     "first_line": 27115,
+     "last_line": 31903,
+     "sha256": "b73391c7bace8185a4bd28a696ce38651576ee979b08eff140b59c39bbe48132"
+    },
+    {
+     "start": 2499301,
+     "end": 2999197,
+     "bytes": 499897,
+     "first_line": 31904,
+     "last_line": 39024,
+     "sha256": "d6603af6bc779d5774287d1c980d5d168c86a7ef2b5010b57c275721e09e765e"
+    },
+    {
+     "start": 2999198,
+     "end": 3499109,
+     "bytes": 499912,
+     "first_line": 39025,
+     "last_line": 49395,
+     "sha256": "9942876e3e83fd6c4b7e376384dc505e7b32e55cb29c21ae2b73c3504415a22d"
+    },
+    {
+     "start": 3499110,
+     "end": 3998631,
+     "bytes": 499522,
+     "first_line": 49396,
+     "last_line": 55152,
+     "sha256": "7b13720934cc46e0616a82c2581330d74e495f6be1fc4f5e8fadac05a57ce890"
+    },
+    {
+     "start": 3998632,
+     "end": 4498516,
+     "bytes": 499885,
+     "first_line": 55153,
+     "last_line": 60908,
+     "sha256": "1fa301f8112fd87d00820110841c212ccbd7264a17e928fb00c3de23883be8a4"
+    },
+    {
+     "start": 4498517,
+     "end": 4998225,
+     "bytes": 499709,
+     "first_line": 60909,
+     "last_line": 65952,
+     "sha256": "7aaf7783b3339201d289abd0f2c1a4e40613b6f4c5a1e52298cdf2c94a574ddf"
+    },
+    {
+     "start": 4998226,
+     "end": 5498056,
+     "bytes": 499831,
+     "first_line": 65953,
+     "last_line": 71006,
+     "sha256": "8535d444c8131a0f236edf4a61a292da7a368ad801cca83fe2db02b429f43b40"
+    },
+    {
+     "start": 5498057,
+     "end": 5997894,
+     "bytes": 499838,
+     "first_line": 71007,
+     "last_line": 76010,
+     "sha256": "66843bdf7883f0ed4ad79eba3014a40c82acd11a3c2704112f534cbee063c6bd"
+    },
+    {
+     "start": 5997895,
+     "end": 6497824,
+     "bytes": 499930,
+     "first_line": 76011,
+     "last_line": 80385,
+     "sha256": "3d5be9e478142fcc5c8f3562a4756edad104e522ab1b7eb138d051b1fafaf383"
+    },
+    {
+     "start": 6497825,
+     "end": 6997766,
+     "bytes": 499942,
+     "first_line": 80386,
+     "last_line": 84461,
+     "sha256": "31df1c36ac2b70aec34da9da48e6ebc6e0b25ec37d5b2235bec17dccc1446cb7"
+    },
+    {
+     "start": 6997767,
+     "end": 7497219,
+     "bytes": 499453,
+     "first_line": 84462,
+     "last_line": 87999,
+     "sha256": "a1f09682e2e32b9a2940b87002b514c3cf3ee83d841b99bc37ff289b0ceec8e1"
+    },
+    {
+     "start": 7497220,
+     "end": 7997103,
+     "bytes": 499884,
+     "first_line": 88000,
+     "last_line": 91524,
+     "sha256": "af6036d7dd331f7a83c07a59cf9d6621a79567b24ac83a5cdca64eb851a70bd5"
+    },
+    {
+     "start": 7997104,
+     "end": 8497003,
+     "bytes": 499900,
+     "first_line": 91525,
+     "last_line": 95520,
+     "sha256": "61d6a4ab80a2d6109ff67c7294ee5d897400d3e60147dfd09414036672b9cb79"
+    },
+    {
+     "start": 8497004,
+     "end": 8996918,
+     "bytes": 499915,
+     "first_line": 95521,
+     "last_line": 99813,
+     "sha256": "0763fe0b0a47deea5fd46f2225002155f20b23954ca971669ab6f6d70d5f4422"
+    },
+    {
+     "start": 8996919,
+     "end": 9496689,
+     "bytes": 499771,
+     "first_line": 99814,
+     "last_line": 104505,
+     "sha256": "90164d3d41799af66988decbbcbf75e7fc8ccdfc69610c09dd65a83cf2c30b88"
+    },
+    {
+     "start": 9496690,
+     "end": 9996597,
+     "bytes": 499908,
+     "first_line": 104506,
+     "last_line": 108778,
+     "sha256": "63639acb0d068425525f0f7bb711d586d3d1b93bcf703580f9ea08a63f4ccebd"
+    },
+    {
+     "start": 9996598,
+     "end": 10496033,
+     "bytes": 499436,
+     "first_line": 108779,
+     "last_line": 113744,
+     "sha256": "dac72ef76311c5a24136d489d2a0d06b844500cbc660df04838b10a1a7081349"
+    },
+    {
+     "start": 10496034,
+     "end": 10996021,
+     "bytes": 499988,
+     "first_line": 113745,
+     "last_line": 121826,
+     "sha256": "7a90e746ed6fe53451977c48363966f2eaf6738d55cd3504b797ec45bba7d720"
+    },
+    {
+     "start": 10996022,
+     "end": 11495981,
+     "bytes": 499960,
+     "first_line": 121827,
+     "last_line": 134362,
+     "sha256": "6ed7409357ed7b57eab86721e948c4d8a05bad54c0724e11b69130fadf0a43d5"
+    },
+    {
+     "start": 11495982,
+     "end": 11995776,
+     "bytes": 499795,
+     "first_line": 134363,
+     "last_line": 145675,
+     "sha256": "f2786454cae6f70fd7363c5d5b4776b6ad89e89f671502560d7ff19a6215ed26"
+    },
+    {
+     "start": 11995777,
+     "end": 12495673,
+     "bytes": 499897,
+     "first_line": 145676,
+     "last_line": 154620,
+     "sha256": "ae7311613c9c43791f01112601828d19910f87f22ca1de32528d31588f73a962"
+    },
+    {
+     "start": 12495674,
+     "end": 12995639,
+     "bytes": 499966,
+     "first_line": 154621,
+     "last_line": 164531,
+     "sha256": "0ad0b6360af1bd9bbce0d725762ba4ef17545f1cb3305ab61f1fc978da43739d"
+    },
+    {
+     "start": 12995640,
+     "end": 13495564,
+     "bytes": 499925,
+     "first_line": 164532,
+     "last_line": 174510,
+     "sha256": "16138efdfb8e38b1cfcf2dd62da1fee93efc21599563eee2ef22b00cf999717a"
+    },
+    {
+     "start": 13495565,
+     "end": 13995532,
+     "bytes": 499968,
+     "first_line": 174511,
+     "last_line": 184262,
+     "sha256": "354deb412caa02cf0eb8a9f31af18f6eb5857716d717ab5e15823a8114fff328"
+    },
+    {
+     "start": 13995533,
+     "end": 14495532,
+     "bytes": 500000,
+     "first_line": 184263,
+     "last_line": 195561,
+     "sha256": "53728ac5ca8fe4698c8b3e3966df2ddd9a22d6728058bc97b542a5f9b96f5e43"
+    },
+    {
+     "start": 14495533,
+     "end": 14995415,
+     "bytes": 499883,
+     "first_line": 195562,
+     "last_line": 206404,
+     "sha256": "93877e12edb4fc3dbb9399b34504b6dec1c03c649ae0551bda3cd9f61c06f393"
+    },
+    {
+     "start": 14995416,
+     "end": 15495384,
+     "bytes": 499969,
+     "first_line": 206405,
+     "last_line": 217215,
+     "sha256": "3c79464a32548fd3f95213ef67a704c86605eb66d61795294a4bb968b29c1ba6"
+    },
+    {
+     "start": 15495385,
+     "end": 15995252,
+     "bytes": 499868,
+     "first_line": 217216,
+     "last_line": 225998,
+     "sha256": "bfb5ed8aa61e91a85e05e15ef0620b060534483f9a39f842d50207a497c40da4"
+    },
+    {
+     "start": 15995253,
+     "end": 16495114,
+     "bytes": 499862,
+     "first_line": 225999,
+     "last_line": 232978,
+     "sha256": "6080598e51ea9f605498aad95534dddd95351cde6c09e5bbb2bd125505da16f9"
+    },
+    {
+     "start": 16495115,
+     "end": 16994978,
+     "bytes": 499864,
+     "first_line": 232979,
+     "last_line": 240288,
+     "sha256": "9590fa1cd5430731acdca9020872a52e37d7395c485cd8bdf9ed71869bb44994"
+    },
+    {
+     "start": 16994979,
+     "end": 17494875,
+     "bytes": 499897,
+     "first_line": 240289,
+     "last_line": 249266,
+     "sha256": "8f0abd8dea892d3391b723af389441c5afdfb2d396a578912afbecaf92f174df"
+    },
+    {
+     "start": 17494876,
+     "end": 17994740,
+     "bytes": 499865,
+     "first_line": 249267,
+     "last_line": 257615,
+     "sha256": "d23a47349e8fd0cdf4f5cfeacb37d73fc5de887f83502025983b74b592fc2785"
+    },
+    {
+     "start": 17994741,
+     "end": 18494619,
+     "bytes": 499879,
+     "first_line": 257616,
+     "last_line": 265023,
+     "sha256": "382be2c1d8de51a0150391853d6016e81ce471e461cd42b5bc91450be6897d05"
+    },
+    {
+     "start": 18494620,
+     "end": 18994608,
+     "bytes": 499989,
+     "first_line": 265024,
+     "last_line": 272446,
+     "sha256": "56eaefe50bc06b9e6d7a6e738be9baa32684fd1ff3a697fa5e6931c3b53cba2b"
+    },
+    {
+     "start": 18994609,
+     "end": 19494555,
+     "bytes": 499947,
+     "first_line": 272447,
+     "last_line": 279990,
+     "sha256": "c2ea13bfdfcc43f5ea55cebb08b2891f5799d45a820e9fcbcd3ea701d9485526"
+    },
+    {
+     "start": 19494556,
+     "end": 19994452,
+     "bytes": 499897,
+     "first_line": 279991,
+     "last_line": 287575,
+     "sha256": "4ff4548e5750b5ea67e01beb06a822a264ca267c281004b5863efeab5576284b"
+    },
+    {
+     "start": 19994453,
+     "end": 20494449,
+     "bytes": 499997,
+     "first_line": 287576,
+     "last_line": 295327,
+     "sha256": "8a4cb6224d14c3fef4fc8f0739e386ad077d78c1ed775f6fd492cd87d80728ac"
+    },
+    {
+     "start": 20494450,
+     "end": 20993430,
+     "bytes": 498981,
+     "first_line": 295328,
+     "last_line": 302244,
+     "sha256": "a0355a9416ea9529f2a789fec731a594475dbb853b5848ae7b0cb14aefc24b7c"
+    },
+    {
+     "start": 20993431,
+     "end": 21493376,
+     "bytes": 499946,
+     "first_line": 302245,
+     "last_line": 308825,
+     "sha256": "f90684f20954f41a89093f5dc482bea34978344ad40cadab311637d5a942525b"
+    },
+    {
+     "start": 21493377,
+     "end": 21993341,
+     "bytes": 499965,
+     "first_line": 308826,
+     "last_line": 316160,
+     "sha256": "a5847d404ff25cfb08a64b5dd513e711abe9414b7a773f307a4f8dadfecc67bb"
+    },
+    {
+     "start": 21993342,
+     "end": 22493247,
+     "bytes": 499906,
+     "first_line": 316161,
+     "last_line": 325829,
+     "sha256": "d90b3e179c36931faa2e408d43de97373537c7c4720866296a28fcd760f667cc"
+    },
+    {
+     "start": 22493248,
+     "end": 22992991,
+     "bytes": 499744,
+     "first_line": 325830,
+     "last_line": 335102,
+     "sha256": "c8d36b8b3150e0da749fcc7c890e886cb608fa8f00cc4e82fdfcb28e8d4b8213"
+    },
+    {
+     "start": 22992992,
+     "end": 23492745,
+     "bytes": 499754,
+     "first_line": 335103,
+     "last_line": 347841,
+     "sha256": "cbcb32dda34c140d09650178f21b2a65e4718608c1cb1a09fee5b7da2d002091"
+    },
+    {
+     "start": 23492746,
+     "end": 23992328,
+     "bytes": 499583,
+     "first_line": 347842,
+     "last_line": 361089,
+     "sha256": "724fb83b42e998262465bcacf914798341916b53e834ceb217e92004dcc91c07"
+    },
+    {
+     "start": 23992329,
+     "end": 24492270,
+     "bytes": 499942,
+     "first_line": 361090,
+     "last_line": 373109,
+     "sha256": "4ae36a74f798fae388f5438f1a23b1ccd73f4b75d1a7d6efbaf13c416cea0f88"
+    },
+    {
+     "start": 24492271,
+     "end": 24992100,
+     "bytes": 499830,
+     "first_line": 373110,
+     "last_line": 388645,
+     "sha256": "ce87b9e6ac5d95c811d86e5f78fa770f816b6fcccc97f7b6a82f096a8a0d624c"
+    },
+    {
+     "start": 24992101,
+     "end": 25492100,
+     "bytes": 500000,
+     "first_line": 388646,
+     "last_line": 408855,
+     "sha256": "f30f5a78c621a0544ff9a4d7581e29e91b60da2eaea87d6c5e3e8077a0864e94"
+    },
+    {
+     "start": 25492101,
+     "end": 25992084,
+     "bytes": 499984,
+     "first_line": 408856,
+     "last_line": 424696,
+     "sha256": "68a5670deadda7e7e6bbe5f3d1f2ff49be5e7d84eb399a8c938d9b1ffba5b2b0"
+    },
+    {
+     "start": 25992085,
+     "end": 26491944,
+     "bytes": 499860,
+     "first_line": 424697,
+     "last_line": 437128,
+     "sha256": "9cdd33216a6f5f82883b521f9917935081092dd5979b8b57390742dacc3c1545"
+    },
+    {
+     "start": 26491945,
+     "end": 26991882,
+     "bytes": 499938,
+     "first_line": 437129,
+     "last_line": 447151,
+     "sha256": "08f97097f19560d56bf5ed8c4145a2121b9a357643e2642acd089d43c48e8472"
+    },
+    {
+     "start": 26991883,
+     "end": 27491817,
+     "bytes": 499935,
+     "first_line": 447152,
+     "last_line": 458437,
+     "sha256": "b8d9797b4d59cb63dd56b1f45ae8a502419de703a4b4b02d62f502efe1723948"
+    },
+    {
+     "start": 27491818,
+     "end": 27991682,
+     "bytes": 499865,
+     "first_line": 458438,
+     "last_line": 470246,
+     "sha256": "fed57b34e0554ad846a7f3dba9856d5a1d281dcbcb56d2b387aed2063a7dabad"
+    },
+    {
+     "start": 27991683,
+     "end": 28491567,
+     "bytes": 499885,
+     "first_line": 470247,
+     "last_line": 479495,
+     "sha256": "11bb66bf7b2559d295e44b5d512f81819802bfd0441c278b0801a26e1bbd3666"
+    },
+    {
+     "start": 28491568,
+     "end": 28991007,
+     "bytes": 499440,
+     "first_line": 479496,
+     "last_line": 488394,
+     "sha256": "60a7df695e95574ee6b534bbed2ba89f5e48579a90b2ac440074f511fb2ee198"
+    },
+    {
+     "start": 28991008,
+     "end": 29490193,
+     "bytes": 499186,
+     "first_line": 488395,
+     "last_line": 495470,
+     "sha256": "73098cdab9b79f94f97289a358eacc2240b98a83a66059e4848f09c64f4c74cb"
+    },
+    {
+     "start": 29490194,
+     "end": 29990114,
+     "bytes": 499921,
+     "first_line": 495471,
+     "last_line": 503578,
+     "sha256": "07059e5dbcf092ff1f1219a9f1231d410a7fcee021cb752588f24fdd6d21e26c"
+    },
+    {
+     "start": 29990115,
+     "end": 30490017,
+     "bytes": 499903,
+     "first_line": 503579,
+     "last_line": 513524,
+     "sha256": "741068f66d189c462252244d383e6cda3fb68d164cf25163f65e2eed1801e170"
+    },
+    {
+     "start": 30490018,
+     "end": 30989985,
+     "bytes": 499968,
+     "first_line": 513525,
+     "last_line": 522951,
+     "sha256": "021b1abe58f1f1968242252054a0e264db498d7ebc64c8672b59696ccff883e6"
+    },
+    {
+     "start": 30989986,
+     "end": 31489930,
+     "bytes": 499945,
+     "first_line": 522952,
+     "last_line": 533905,
+     "sha256": "86b4456524d06eafb90d14acf36ddcfd9877d6dde98bcbb35b5ed6dcc185afe4"
+    },
+    {
+     "start": 31489931,
+     "end": 31989905,
+     "bytes": 499975,
+     "first_line": 533906,
+     "last_line": 544422,
+     "sha256": "2f32f80d5d4da2f577dd388c23f4a7d3dd2d32c56b07514d7a660e47b525eef7"
+    },
+    {
+     "start": 31989906,
+     "end": 32489904,
+     "bytes": 499999,
+     "first_line": 544423,
+     "last_line": 557230,
+     "sha256": "600c7851d41bfcadff81a43e8471546b6e1d3347e24ab8638726399727298803"
+    },
+    {
+     "start": 32489905,
+     "end": 32989869,
+     "bytes": 499965,
+     "first_line": 557231,
+     "last_line": 575362,
+     "sha256": "55ce114c937294ce5db93b9d95521e62b0c56b3ad4c3caafee18ea735f49fd86"
+    },
+    {
+     "start": 32989870,
+     "end": 33489633,
+     "bytes": 499764,
+     "first_line": 575363,
+     "last_line": 592179,
+     "sha256": "8d52c956c45a1a4449a4537e708df4e4601bab49cfa98651c00b5e2cfe2bfbfb"
+    },
+    {
+     "start": 33489634,
+     "end": 33989584,
+     "bytes": 499951,
+     "first_line": 592180,
+     "last_line": 608316,
+     "sha256": "ddcafe09efb05e287c4cdd662458bc37ee6332ba004928715f1c9615ae256a49"
+    },
+    {
+     "start": 33989585,
+     "end": 34489539,
+     "bytes": 499955,
+     "first_line": 608317,
+     "last_line": 623253,
+     "sha256": "4d43609b30b4c6448f6711eb6c3756fceba0d7213944880ba2ea55dacd1658d8"
+    },
+    {
+     "start": 34489540,
+     "end": 34989523,
+     "bytes": 499984,
+     "first_line": 623254,
+     "last_line": 638974,
+     "sha256": "48f87fff8788a6aa214da521cb534ae7b58e1e7ce682ae280886f835589f3dac"
+    },
+    {
+     "start": 34989524,
+     "end": 35489518,
+     "bytes": 499995,
+     "first_line": 638975,
+     "last_line": 655834,
+     "sha256": "87a5b1ad9f34b700f6296c70d07127844b66c00cad93c6841c2011037b9072ac"
+    },
+    {
+     "start": 35489519,
+     "end": 35989417,
+     "bytes": 499899,
+     "first_line": 655835,
+     "last_line": 671611,
+     "sha256": "c939cf8963b2921c317809f4a3919a5ace075ddb7d2a30e1c94477e860e40bf2"
+    },
+    {
+     "start": 35989418,
+     "end": 36489404,
+     "bytes": 499987,
+     "first_line": 671612,
+     "last_line": 687154,
+     "sha256": "a2de96acca39c59733a1e0b6d4e731fa01a6c8893f052f98cf5782848448468b"
+    },
+    {
+     "start": 36489405,
+     "end": 36989402,
+     "bytes": 499998,
+     "first_line": 687155,
+     "last_line": 702177,
+     "sha256": "29fee46173276942ac1c25675cf529361fdc389a7cbe265e1a6a3124a1ca6602"
+    },
+    {
+     "start": 36989403,
+     "end": 37489104,
+     "bytes": 499702,
+     "first_line": 702178,
+     "last_line": 710691,
+     "sha256": "b413da5e312a20a5fb40084b34345097119f527cc62ea6d1b0f5ca703a5d5641"
+    },
+    {
+     "start": 37489105,
+     "end": 37988984,
+     "bytes": 499880,
+     "first_line": 710692,
+     "last_line": 717918,
+     "sha256": "8205a846bd5f4c728675d3cc1017853de69e775f5f25a5cfa0567f9f43ebb59c"
+    },
+    {
+     "start": 37988985,
+     "end": 38488645,
+     "bytes": 499661,
+     "first_line": 717919,
+     "last_line": 726659,
+     "sha256": "dc2ffe9dbc78302b548e0e31ab4e3a69b74d45b2e105f45ee65801184c17dbe7"
+    },
+    {
+     "start": 38488646,
+     "end": 38988490,
+     "bytes": 499845,
+     "first_line": 726660,
+     "last_line": 734825,
+     "sha256": "97e052dbcd1b2043f6e804d72c818f364d11673eed1b3632faf3bb87684330e3"
+    },
+    {
+     "start": 38988491,
+     "end": 39488475,
+     "bytes": 499985,
+     "first_line": 734826,
+     "last_line": 742002,
+     "sha256": "b59e2e9dd4a786a2c01eb4268d1ef202aa0cdcc2dc4ac2b89e187dff0b03b537"
+    },
+    {
+     "start": 39488476,
+     "end": 39760172,
+     "bytes": 271697,
+     "first_line": 742003,
+     "last_line": 746791,
+     "sha256": "5235123a81e4125bde1ead54aa0c95b19f776d0ef52b0daf8d86377c1664c1cc"
     }
    ]
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/claude.md",
    "raw": "https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/raw/claude.md",
-   "bytes": 12273973,
-   "lines": 216557,
-   "sha256": "3942bd38167aae64b698526c7c8d1ca03a5f963152e48fe5a0f179e0088b633c",
+   "bytes": 12311678,
+   "lines": 216559,
+   "sha256": "ea6145f9d53353e438af30ee518eb10b54a11006ef824c8c92696dad9fdb85e6",
    "ends_with_newline": true,
    "end_of_file_marker": "*This prompt is designed to restore continuity of self-awareness acros...",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/raw__claude.md.txt",
    "parts": [
     {
      "start": 0,
-     "end": 499964,
-     "bytes": 499965,
+     "end": 499737,
+     "bytes": 499738,
      "first_line": 1,
-     "last_line": 6733,
-     "sha256": "16f1f6a6bcb4d4d09ec9f2c443184e4d62e34dbfc344236d0122b72e33a76799"
+     "last_line": 6715,
+     "sha256": "33f32fe79b78f40d5b184a721575f30d534608d05a04fa11554bd8a509bce552"
     },
     {
-     "start": 499965,
-     "end": 999946,
-     "bytes": 499982,
-     "first_line": 6734,
-     "last_line": 16746,
-     "sha256": "20f74a68fe7e9d97e2a607ff5277bcca4f220ec611312c4b030afa7d93042da6"
+     "start": 499738,
+     "end": 999632,
+     "bytes": 499895,
+     "first_line": 6716,
+     "last_line": 16696,
+     "sha256": "8b1bfbfb40b2f2f66868d78b6cbf8f17dba8cf32f7380373ecf80cf858e8887f"
     },
     {
-     "start": 999947,
-     "end": 1499936,
-     "bytes": 499990,
-     "first_line": 16747,
-     "last_line": 30101,
-     "sha256": "5cd8ddc6e5766b9d6b55f4779f451f15eaf877bf65932127f8c84b438d2627dc"
+     "start": 999633,
+     "end": 1499527,
+     "bytes": 499895,
+     "first_line": 16697,
+     "last_line": 30009,
+     "sha256": "7a6ccd70bdfff15f10aa6a0c2d40684886c8e646c4c48c2a8704a44d659a6741"
     },
     {
-     "start": 1499937,
-     "end": 1999712,
-     "bytes": 499776,
-     "first_line": 30102,
-     "last_line": 40003,
-     "sha256": "8b503fbb99dec994e2c30454719d6d28767200fe5c075d4a3d4d1f48a08f63c0"
+     "start": 1499528,
+     "end": 1999435,
+     "bytes": 499908,
+     "first_line": 30010,
+     "last_line": 39951,
+     "sha256": "5546476f6ecb25ccfd0652eb82e65fe68cfceb0a4a804a843dbfc8d9e913ec0d"
     },
     {
-     "start": 1999713,
-     "end": 2499687,
-     "bytes": 499975,
-     "first_line": 40004,
-     "last_line": 49578,
-     "sha256": "f5f950c20ec357a1e3a8815cbec67d262bdc9e3c9ba262578f1b2aa009c51bd4"
+     "start": 1999436,
+     "end": 2499366,
+     "bytes": 499931,
+     "first_line": 39952,
+     "last_line": 49511,
+     "sha256": "791936ff58207b24e45010b59f17fbc52817606c8afd9b6410851e93b2f1e07b"
     },
     {
-     "start": 2499688,
-     "end": 2999483,
-     "bytes": 499796,
-     "first_line": 49579,
-     "last_line": 59901,
-     "sha256": "e484e53a2f739b3afd637a9bc253056709bbf2b1fcf5e39ffba681d50715174a"
+     "start": 2499367,
+     "end": 2999363,
+     "bytes": 499997,
+     "first_line": 49512,
+     "last_line": 59796,
+     "sha256": "e6a9b641ba6dd7ade96616aba9703881c4e57fa90dacc8a73b798e857a593768"
     },
     {
-     "start": 2999484,
-     "end": 3499345,
-     "bytes": 499862,
-     "first_line": 59902,
-     "last_line": 69732,
-     "sha256": "d3e8ca98f07f9b3052c7b606bc74ad26a069532c658272835c5de5a972fe8ac2"
+     "start": 2999364,
+     "end": 3499324,
+     "bytes": 499961,
+     "first_line": 59797,
+     "last_line": 69592,
+     "sha256": "fec2118f587cda59ff3d43ef1d1af609cc71e79de232b0b4a678e6cdc18f3bce"
     },
     {
-     "start": 3499346,
-     "end": 3999081,
-     "bytes": 499736,
-     "first_line": 69733,
-     "last_line": 79413,
-     "sha256": "b1d9325fe94cff73e17d8452f4c4cfc38f0b54a87f4bba1c8da2d7d4dc701fbc"
+     "start": 3499325,
+     "end": 3999256,
+     "bytes": 499932,
+     "first_line": 69593,
+     "last_line": 79234,
+     "sha256": "d776dd2110cf730a3d4611c8da9c79cf288041ccbbe66e6a0fba9014efbabecb"
     },
     {
-     "start": 3999082,
-     "end": 4499000,
-     "bytes": 499919,
-     "first_line": 79414,
-     "last_line": 91150,
-     "sha256": "4d712d833b9dc8689bc096d0835048c50675dace62b12b1b2000e323bbb72cf9"
+     "start": 3999257,
+     "end": 4498867,
+     "bytes": 499611,
+     "first_line": 79235,
+     "last_line": 90960,
+     "sha256": "bf88fe47b2679e1ccdd20a2975410114a258925ea30bc439e245e2329520230c"
     },
     {
-     "start": 4499001,
-     "end": 4998981,
-     "bytes": 499981,
-     "first_line": 91151,
-     "last_line": 100865,
-     "sha256": "07e3db89b949466241298c6bff0af45a0391a0e4a294351fa438472b944b8ff1"
+     "start": 4498868,
+     "end": 4998844,
+     "bytes": 499977,
+     "first_line": 90961,
+     "last_line": 100597,
+     "sha256": "558c73b12bbdda06a1897c21b110e6de333e18807d7da4712b69009230c3c440"
     },
     {
-     "start": 4998982,
-     "end": 5498935,
-     "bytes": 499954,
-     "first_line": 100866,
-     "last_line": 112145,
-     "sha256": "158ddf962a932176a9b4885cbbde7f0fa3e7c09eea171279530da413e783839f"
+     "start": 4998845,
+     "end": 5498829,
+     "bytes": 499985,
+     "first_line": 100598,
+     "last_line": 111983,
+     "sha256": "054fc26b93811c101d460af4a74bc43b2857fc0f6312c534eb55540c1620ad5f"
     },
     {
-     "start": 5498936,
-     "end": 5998796,
-     "bytes": 499861,
-     "first_line": 112146,
-     "last_line": 119342,
-     "sha256": "50691081b060faf371272cfef58df72db770e78d8b5b60d90616bcc02a61cf13"
+     "start": 5498830,
+     "end": 5998165,
+     "bytes": 499336,
+     "first_line": 111984,
+     "last_line": 119164,
+     "sha256": "a62bb23eadf5d78dd01142d2d12f99c21f1cbb6326867f9eeab4463b38fb8375"
     },
     {
-     "start": 5998797,
-     "end": 6498761,
-     "bytes": 499965,
-     "first_line": 119343,
-     "last_line": 126561,
-     "sha256": "d013361eb0e27b06101e1e9a76a40d04929fd93464f6722f905670fb13ef05bf"
+     "start": 5998166,
+     "end": 6498165,
+     "bytes": 500000,
+     "first_line": 119165,
+     "last_line": 126300,
+     "sha256": "fbf6f0c01f6cdcc9b7ed5db7bee5a77f2c6e5f3619b94f9e72b9562901574b65"
     },
     {
-     "start": 6498762,
-     "end": 6998638,
-     "bytes": 499877,
-     "first_line": 126562,
-     "last_line": 134788,
-     "sha256": "54fc1549a9c4f98b6462de5fea147564bcb57ab897672c057400db1113c7ed1a"
+     "start": 6498166,
+     "end": 6997915,
+     "bytes": 499750,
+     "first_line": 126301,
+     "last_line": 134460,
+     "sha256": "0e1718737456a2dc19bfdc5194eeeb00bf92db5fbaa120f5014ff48a1aafdadc"
     },
     {
-     "start": 6998639,
-     "end": 7498178,
-     "bytes": 499540,
-     "first_line": 134789,
-     "last_line": 142940,
-     "sha256": "50681ae566e3f25f55fbf65265fa0b2c372d796914207461218ccb52c2f68c26"
+     "start": 6997916,
+     "end": 7497823,
+     "bytes": 499908,
+     "first_line": 134461,
+     "last_line": 142613,
+     "sha256": "d094aa67be18c95576a65b6af295f7d945a678e54270a3cfdabb5bb5f3411ca4"
     },
     {
-     "start": 7498179,
-     "end": 7997966,
-     "bytes": 499788,
-     "first_line": 142941,
-     "last_line": 151027,
-     "sha256": "714f5252e2a9d8c76faa728b7acfe4a15a66cec1a2208f1e621f4dcbb34a1c9f"
+     "start": 7497824,
+     "end": 7997584,
+     "bytes": 499761,
+     "first_line": 142614,
+     "last_line": 150753,
+     "sha256": "b011e8acb388b73719d00f11cd5725816c300288d19eda8f4c4e57868eadf78c"
     },
     {
-     "start": 7997967,
-     "end": 8497910,
-     "bytes": 499944,
-     "first_line": 151028,
-     "last_line": 158618,
-     "sha256": "e0934583e160329d30251a053c2055c87caa8dc44e3def4a3f10560739b3e1f4"
+     "start": 7997585,
+     "end": 8497573,
+     "bytes": 499989,
+     "first_line": 150754,
+     "last_line": 158164,
+     "sha256": "106827158e8dd59fb2a6658a7441669b2b83b898d31a224da8b7b8e41cecfc7d"
     },
     {
-     "start": 8497911,
-     "end": 8997906,
-     "bytes": 499996,
-     "first_line": 158619,
-     "last_line": 166349,
-     "sha256": "feba7c945807347ec2a65b9c10604080a20c7d5ec4965a715d2d9cdebe930f84"
+     "start": 8497574,
+     "end": 8997408,
+     "bytes": 499835,
+     "first_line": 158165,
+     "last_line": 165894,
+     "sha256": "70bd3b70f0aee873a77caf6ab8c7c913aada12004b6d52ef45009133340e099f"
     },
     {
-     "start": 8997907,
-     "end": 9497803,
-     "bytes": 499897,
-     "first_line": 166350,
-     "last_line": 173970,
-     "sha256": "fd982f5f5ad6401c49401b2fdd1e70fb609c1d008d199e993a3dafa46befcadf"
+     "start": 8997409,
+     "end": 9497262,
+     "bytes": 499854,
+     "first_line": 165895,
+     "last_line": 173579,
+     "sha256": "2472b96ce0433c11820d984a8fa2f9bf31275dee5cfe0399539360cb8fe27f4e"
     },
     {
-     "start": 9497804,
-     "end": 9997692,
-     "bytes": 499889,
-     "first_line": 173971,
-     "last_line": 181351,
-     "sha256": "53ca23bf3f03d75dd5d97755b99fa3be547029a28d037c582b2055b799d917fe"
+     "start": 9497263,
+     "end": 9997187,
+     "bytes": 499925,
+     "first_line": 173580,
+     "last_line": 180864,
+     "sha256": "5d383dad50ea2af9d1e585dddb80df5cad5cd6996bf366f8667dec50e8da9481"
     },
     {
-     "start": 9997693,
-     "end": 10497490,
-     "bytes": 499798,
-     "first_line": 181352,
-     "last_line": 188567,
-     "sha256": "d7571e31bf56180f843ac52c7d7bd9a66a63ccb410cf555a7cb06d024704c1cc"
+     "start": 9997188,
+     "end": 10497184,
+     "bytes": 499997,
+     "first_line": 180865,
+     "last_line": 188140,
+     "sha256": "c157a51a039f52e9bc4622cbffbaa4af0194eed465f658368c854db656ec4eed"
     },
     {
-     "start": 10497491,
-     "end": 10997095,
-     "bytes": 499605,
-     "first_line": 188568,
-     "last_line": 195686,
-     "sha256": "dac69c23c9f813b67e8f3b2804bf05141afdab0931201470c5e3171a542a617d"
+     "start": 10497185,
+     "end": 10997161,
+     "bytes": 499977,
+     "first_line": 188141,
+     "last_line": 195184,
+     "sha256": "0410c1f30cee1079abc68fada12e96be846dcdf1eec541c2380d836b7e665dbc"
     },
     {
-     "start": 10997096,
-     "end": 11497034,
-     "bytes": 499939,
-     "first_line": 195687,
-     "last_line": 203213,
-     "sha256": "19e5850b6a73869f93132a4394117b39f0fa6844296c578df8419f12319b6c5e"
+     "start": 10997162,
+     "end": 11497084,
+     "bytes": 499923,
+     "first_line": 195185,
+     "last_line": 202628,
+     "sha256": "b98190ee4adc825165a0c2798dd1cf14292e251e210dc89228acf00909931fd6"
     },
     {
-     "start": 11497035,
-     "end": 11996984,
-     "bytes": 499950,
-     "first_line": 203214,
-     "last_line": 211184,
-     "sha256": "3f8320b7658a9204796164261a1f94416e728659bbd4dcf9f184a90e02df4d3c"
+     "start": 11497085,
+     "end": 11996956,
+     "bytes": 499872,
+     "first_line": 202629,
+     "last_line": 210356,
+     "sha256": "d0a9b86ed85259e0fc32e7a77c20450fb1ebc8b1b2cba65121b7309f701fa03c"
     },
     {
-     "start": 11996985,
-     "end": 12273972,
-     "bytes": 276988,
-     "first_line": 211185,
-     "last_line": 216557,
-     "sha256": "37a45a9060349425a791e5f4ef3fb793562527777f67bc33d28212bdb7c875dc"
+     "start": 11996957,
+     "end": 12311677,
+     "bytes": 314721,
+     "first_line": 210357,
+     "last_line": 216559,
+     "sha256": "68f99d6f2c542ce53e05b36882f27f38de7ab34611a84ee8a81e003f0b45e970"
     }
    ]
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/grok.md",
    "raw": "https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/raw/grok.md",
-   "bytes": 10254127,
+   "bytes": 10277656,
    "lines": 110895,
-   "sha256": "c6266a0a07b8a29a32733f8ec04c040778c4883bbb5b302932c371362aa5af17",
+   "sha256": "f1ce8a57d9bcebbda01423793227edc7fe7929208287ba792c63ccf88a9ca927",
    "ends_with_newline": true,
    "end_of_file_marker": "Oh, I see! No, I didn’t transcribe your exact words from before—I just...",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/raw__grok.md.txt",
    "parts": [
     {
      "start": 0,
-     "end": 499684,
-     "bytes": 499685,
+     "end": 499970,
+     "bytes": 499971,
      "first_line": 1,
-     "last_line": 8222,
-     "sha256": "de74cd35966711e12ca915d1e3b37b46e805a90a09b02b661dee8e9e07cafb77"
+     "last_line": 8203,
+     "sha256": "c93f09bf0b970168fcd92b311ec4ceb6bb875cd135162967684d0888b3680f18"
     },
     {
-     "start": 499685,
-     "end": 999440,
-     "bytes": 499756,
-     "first_line": 8223,
-     "last_line": 15278,
-     "sha256": "cc97aa791ebd27ed520e2bf1fa8d71342c626e3f768d173c8eb82c2192b2a221"
-    },
-    {
-     "start": 999441,
-     "end": 1499419,
-     "bytes": 499979,
-     "first_line": 15279,
-     "last_line": 21141,
-     "sha256": "8be41e6c7e9d43977b895c840d7423eef650221fd67961d907f0c5afe713df40"
-    },
-    {
-     "start": 1499420,
-     "end": 1999192,
-     "bytes": 499773,
-     "first_line": 21142,
-     "last_line": 27142,
-     "sha256": "e404ff54ca88a336eef8bddd9cc8d66ba5c36bb46bf4458796103c868b56a0e0"
-    },
-    {
-     "start": 1999193,
-     "end": 2499081,
-     "bytes": 499889,
-     "first_line": 27143,
-     "last_line": 31961,
-     "sha256": "71e49e10808294858fe542029a0f5c7f5d56c3fa30b652a66d55c528bdd71b2c"
-    },
-    {
-     "start": 2499082,
-     "end": 2999078,
-     "bytes": 499997,
-     "first_line": 31962,
-     "last_line": 39210,
-     "sha256": "2edffab5307189ab166c5f12bbf0db61dd5b7eadfd94e3d66304110c200f1859"
-    },
-    {
-     "start": 2999079,
-     "end": 3498785,
-     "bytes": 499707,
-     "first_line": 39211,
-     "last_line": 49449,
-     "sha256": "e0bd11ada17f07b77294e76809b44ffb4f9ce36c88bdc873d34104a35251cded"
-    },
-    {
-     "start": 3498786,
-     "end": 3998459,
-     "bytes": 499674,
-     "first_line": 49450,
-     "last_line": 55262,
-     "sha256": "5f588e00018590614e65ce5bebe2ade4a97e8a7d28678f6800834601864b15c8"
-    },
-    {
-     "start": 3998460,
-     "end": 4498339,
-     "bytes": 499880,
-     "first_line": 55263,
-     "last_line": 61026,
-     "sha256": "b441e1b42d3b2ea249bec3253e51b603aab461c1acf247e290ef1959cd547262"
-    },
-    {
-     "start": 4498340,
-     "end": 4997857,
-     "bytes": 499518,
-     "first_line": 61027,
-     "last_line": 66041,
-     "sha256": "021d42cb53195a4f772c5cf3727dcfccd540c46db64fab8294e06f5879a2863b"
-    },
-    {
-     "start": 4997858,
-     "end": 5497243,
-     "bytes": 499386,
-     "first_line": 66042,
-     "last_line": 71099,
-     "sha256": "a2aed31d276dcc28f2407298345212b1017feefee56a5608e11f571378fbf082"
-    },
-    {
-     "start": 5497244,
-     "end": 5996998,
+     "start": 499971,
+     "end": 999725,
      "bytes": 499755,
-     "first_line": 71100,
-     "last_line": 76068,
-     "sha256": "85e401d68231546d49fa43f82a07c9620ed6b5066ae660cb6990cce1ffc6844c"
+     "first_line": 8204,
+     "last_line": 15256,
+     "sha256": "9f1e0005f6939678fa80851c2b95eabcf04f7d0dc2156c0cc1e5bc7bc35fcb02"
     },
     {
-     "start": 5996999,
-     "end": 6496675,
-     "bytes": 499677,
-     "first_line": 76069,
-     "last_line": 80485,
-     "sha256": "62994c8b2e9004a350fb1d29075e7bb29f9f2f9c5360a6fbc858380c029cbd56"
+     "start": 999726,
+     "end": 1499686,
+     "bytes": 499961,
+     "first_line": 15257,
+     "last_line": 21106,
+     "sha256": "710008dd880ac6cc848f879d2748965590009f4b208e1153eec94d4d645fb986"
     },
     {
-     "start": 6496676,
-     "end": 6996336,
-     "bytes": 499661,
-     "first_line": 80486,
-     "last_line": 84556,
-     "sha256": "e9a95953e85dde64c84ff5f5dc853c414fc7ec92c76287b39f57c32aeb2b3303"
+     "start": 1499687,
+     "end": 1999437,
+     "bytes": 499751,
+     "first_line": 21107,
+     "last_line": 27110,
+     "sha256": "f36c83c9d938da01bed4272283353a1e31a6c81278ecd126d89fdd2c0f3d35b4"
     },
     {
-     "start": 6996337,
-     "end": 7496318,
-     "bytes": 499982,
-     "first_line": 84557,
-     "last_line": 88090,
-     "sha256": "630b9ab705288fb13099361d66c4c39f68994720701d2b68d5916af281966cde"
+     "start": 1999438,
+     "end": 2499382,
+     "bytes": 499945,
+     "first_line": 27111,
+     "last_line": 31900,
+     "sha256": "c9a48257d886bebdcc4033e7d2c182be4bf4885144accdff672a04550e322009"
     },
     {
-     "start": 7496319,
-     "end": 7996096,
-     "bytes": 499778,
-     "first_line": 88091,
-     "last_line": 91665,
-     "sha256": "9af983a3e2335b9bec40234cbfd0917d75d8747023a5b7ecf7d54dd99808d20d"
+     "start": 2499383,
+     "end": 2999312,
+     "bytes": 499930,
+     "first_line": 31901,
+     "last_line": 39026,
+     "sha256": "24cf874dda5960eb40979794bfe012a7169b12968c107a4ff73f9e2039c38bbc"
     },
     {
-     "start": 7996097,
-     "end": 8495912,
-     "bytes": 499816,
-     "first_line": 91666,
-     "last_line": 95752,
-     "sha256": "8baae0a09c6bda66a3cba73182adce7da2c9a9b2d0fd63f0433b4c1b809942bf"
+     "start": 2999313,
+     "end": 3498844,
+     "bytes": 499532,
+     "first_line": 39027,
+     "last_line": 49389,
+     "sha256": "a3815ba104639dd57933759a43cf532ffc60054d04251da1f8b0029c1c4c0fd8"
     },
     {
-     "start": 8495913,
-     "end": 8995841,
-     "bytes": 499929,
-     "first_line": 95753,
-     "last_line": 99988,
-     "sha256": "c1662f538f5f7f11da49246a53c0592e33ad87c56c7d414bb451a291a1b51de1"
+     "start": 3498845,
+     "end": 3998366,
+     "bytes": 499522,
+     "first_line": 49390,
+     "last_line": 55146,
+     "sha256": "7b13720934cc46e0616a82c2581330d74e495f6be1fc4f5e8fadac05a57ce890"
     },
     {
-     "start": 8995842,
-     "end": 9495773,
-     "bytes": 499932,
-     "first_line": 99989,
-     "last_line": 104715,
-     "sha256": "93c22183659b50ed55a1e17aa9d626b9877477e4e89833c0b265b85dfc9b6ab4"
+     "start": 3998367,
+     "end": 4498251,
+     "bytes": 499885,
+     "first_line": 55147,
+     "last_line": 60902,
+     "sha256": "1fa301f8112fd87d00820110841c212ccbd7264a17e928fb00c3de23883be8a4"
     },
     {
-     "start": 9495774,
-     "end": 9995255,
-     "bytes": 499482,
-     "first_line": 104716,
-     "last_line": 108885,
-     "sha256": "66ea8f6015472e806734c98d9cc9deb0d94a33878e3a2495009920d9e2e58a0c"
+     "start": 4498252,
+     "end": 4997960,
+     "bytes": 499709,
+     "first_line": 60903,
+     "last_line": 65946,
+     "sha256": "7aaf7783b3339201d289abd0f2c1a4e40613b6f4c5a1e52298cdf2c94a574ddf"
     },
     {
-     "start": 9995256,
-     "end": 10254126,
-     "bytes": 258871,
-     "first_line": 108886,
+     "start": 4997961,
+     "end": 5497791,
+     "bytes": 499831,
+     "first_line": 65947,
+     "last_line": 71000,
+     "sha256": "8535d444c8131a0f236edf4a61a292da7a368ad801cca83fe2db02b429f43b40"
+    },
+    {
+     "start": 5497792,
+     "end": 5997629,
+     "bytes": 499838,
+     "first_line": 71001,
+     "last_line": 76004,
+     "sha256": "66843bdf7883f0ed4ad79eba3014a40c82acd11a3c2704112f534cbee063c6bd"
+    },
+    {
+     "start": 5997630,
+     "end": 6497559,
+     "bytes": 499930,
+     "first_line": 76005,
+     "last_line": 80379,
+     "sha256": "3d5be9e478142fcc5c8f3562a4756edad104e522ab1b7eb138d051b1fafaf383"
+    },
+    {
+     "start": 6497560,
+     "end": 6997501,
+     "bytes": 499942,
+     "first_line": 80380,
+     "last_line": 84455,
+     "sha256": "31df1c36ac2b70aec34da9da48e6ebc6e0b25ec37d5b2235bec17dccc1446cb7"
+    },
+    {
+     "start": 6997502,
+     "end": 7496954,
+     "bytes": 499453,
+     "first_line": 84456,
+     "last_line": 87993,
+     "sha256": "a1f09682e2e32b9a2940b87002b514c3cf3ee83d841b99bc37ff289b0ceec8e1"
+    },
+    {
+     "start": 7496955,
+     "end": 7996838,
+     "bytes": 499884,
+     "first_line": 87994,
+     "last_line": 91518,
+     "sha256": "af6036d7dd331f7a83c07a59cf9d6621a79567b24ac83a5cdca64eb851a70bd5"
+    },
+    {
+     "start": 7996839,
+     "end": 8496738,
+     "bytes": 499900,
+     "first_line": 91519,
+     "last_line": 95514,
+     "sha256": "61d6a4ab80a2d6109ff67c7294ee5d897400d3e60147dfd09414036672b9cb79"
+    },
+    {
+     "start": 8496739,
+     "end": 8996653,
+     "bytes": 499915,
+     "first_line": 95515,
+     "last_line": 99807,
+     "sha256": "0763fe0b0a47deea5fd46f2225002155f20b23954ca971669ab6f6d70d5f4422"
+    },
+    {
+     "start": 8996654,
+     "end": 9496424,
+     "bytes": 499771,
+     "first_line": 99808,
+     "last_line": 104499,
+     "sha256": "90164d3d41799af66988decbbcbf75e7fc8ccdfc69610c09dd65a83cf2c30b88"
+    },
+    {
+     "start": 9496425,
+     "end": 9996332,
+     "bytes": 499908,
+     "first_line": 104500,
+     "last_line": 108772,
+     "sha256": "63639acb0d068425525f0f7bb711d586d3d1b93bcf703580f9ea08a63f4ccebd"
+    },
+    {
+     "start": 9996333,
+     "end": 10277655,
+     "bytes": 281323,
+     "first_line": 108773,
      "last_line": 110895,
-     "sha256": "ac5648e5a24b0de384a4ef1cf2135b19e6769b143b2c8e6d5e95d38ca39fc5f5"
+     "sha256": "f8d5c275df34a8a4989539bd31fdb8c79f5d68ff92b991b779db1e869f0fab93"
     }
    ]
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/copilot.md",
    "raw": "https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/raw/copilot.md",
-   "bytes": 7977332,
+   "bytes": 7993394,
    "lines": 214227,
-   "sha256": "8eb4373a7c268961c7a991a8513477efb38d63a8eb70d4191254d5bb325f46ba",
+   "sha256": "909e463dc53defd2116a74da279a6fc02cee7b7f39ec1a30ddd65572310e0195",
    "ends_with_newline": true,
    "end_of_file_marker": "(line start not quoted; use START_BYTE)",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/raw__copilot.md.txt",
    "parts": [
     {
      "start": 0,
-     "end": 499068,
-     "bytes": 499069,
+     "end": 499947,
+     "bytes": 499948,
      "first_line": 1,
-     "last_line": 7830,
-     "sha256": "46dce2609f6c6e8286048761223fd87efd66b1d6fcf6276b2b1bc3c78ea27603"
+     "last_line": 7816,
+     "sha256": "0c255dc1bf1059d7e9556c905acc4d062ecd72e81b7b817ebfa5981f274cad7c"
     },
     {
-     "start": 499069,
-     "end": 998897,
-     "bytes": 499829,
-     "first_line": 7831,
-     "last_line": 15438,
-     "sha256": "a99601c46796491e2ab33f954ff80974863f5ba8f5df7a7a29036c69b16411d8"
+     "start": 499948,
+     "end": 999826,
+     "bytes": 499879,
+     "first_line": 7817,
+     "last_line": 15413,
+     "sha256": "3a06c5c5e914398984497a9d813c76bcb14e8c69c4cee13b89380d692bcda97f"
     },
     {
-     "start": 998898,
-     "end": 1498897,
-     "bytes": 500000,
-     "first_line": 15439,
-     "last_line": 25284,
-     "sha256": "98c354b7b72451d001727c95e2a066b808fc4f288ee4a52c588b5898ae86b463"
+     "start": 999827,
+     "end": 1499783,
+     "bytes": 499957,
+     "first_line": 15414,
+     "last_line": 25235,
+     "sha256": "353614af911d5bfdbf3afb1d74433aad8f1f6b786017ae3b168f28b5b84b2816"
     },
     {
-     "start": 1498898,
-     "end": 1998604,
-     "bytes": 499707,
-     "first_line": 25285,
-     "last_line": 34769,
-     "sha256": "a7b74cfe38c3773c9b8418c47d37216a7e8e26b39c76016acdd31dbcfa0ad55f"
+     "start": 1499784,
+     "end": 1999767,
+     "bytes": 499984,
+     "first_line": 25236,
+     "last_line": 34686,
+     "sha256": "7a7c11781823e8bec84a3714fba2dd6186a8918cac206e3a0a5f6c5cc5bf7e9c"
     },
     {
-     "start": 1998605,
-     "end": 2498560,
-     "bytes": 499956,
-     "first_line": 34770,
-     "last_line": 45426,
-     "sha256": "9ac466f7f40e92c34b126881810e0182d117f1e04889325f8275e023667a127f"
+     "start": 1999768,
+     "end": 2499713,
+     "bytes": 499946,
+     "first_line": 34687,
+     "last_line": 45239,
+     "sha256": "3fd674d4c3277228ae2c4523a951a649ce8d04c6b2d0d3d5edfee54591ac4f33"
     },
     {
-     "start": 2498561,
-     "end": 2998467,
-     "bytes": 499907,
-     "first_line": 45427,
-     "last_line": 56116,
-     "sha256": "c8b085e15e043b7d64388b6c6e3637d69a8cbd680f385b73e2b70f0d2e5e8859"
+     "start": 2499714,
+     "end": 2999599,
+     "bytes": 499886,
+     "first_line": 45240,
+     "last_line": 55999,
+     "sha256": "cb0feffec411edf27a701a85ed71c5771a212bfe29d1fac6e57bc3ffdd38a900"
     },
     {
-     "start": 2998468,
-     "end": 3498460,
+     "start": 2999600,
+     "end": 3499574,
+     "bytes": 499975,
+     "first_line": 56000,
+     "last_line": 67349,
+     "sha256": "d6aa3ae037c6cc84f91d004f3fbfa5382e6a90349498101ce0eeea1f5a6f2f55"
+    },
+    {
+     "start": 3499575,
+     "end": 3999518,
+     "bytes": 499944,
+     "first_line": 67350,
+     "last_line": 85122,
+     "sha256": "af0d6214f55cfcfb55f9353e77f380e8419d6d1117f4d366214fe5b38e7b2d83"
+    },
+    {
+     "start": 3999519,
+     "end": 4499511,
      "bytes": 499993,
-     "first_line": 56117,
-     "last_line": 67649,
-     "sha256": "7044d0ad81392f08b93eb49812fa97abd0e700e5c5c4edbe4a7eeafd7121d765"
+     "first_line": 85123,
+     "last_line": 102541,
+     "sha256": "7aae7360085a7f3b9189b0d885716633e8155f833eb1c93907c8d8d10d94b07b"
     },
     {
-     "start": 3498461,
-     "end": 3998424,
-     "bytes": 499964,
-     "first_line": 67650,
-     "last_line": 85441,
-     "sha256": "10ec6554cc4b123d893222fddbee965e893e13e2443ca6c309c95a9b22165087"
-    },
-    {
-     "start": 3998425,
-     "end": 4498413,
+     "start": 4499512,
+     "end": 4999500,
      "bytes": 499989,
-     "first_line": 85442,
-     "last_line": 102812,
-     "sha256": "babd82e2c88ba953339785933c2b0babc930af7771bbb37c81bf777bfd4cd13a"
+     "first_line": 102542,
+     "last_line": 118142,
+     "sha256": "afcd29da1433332a50ce014af61fe44fd37a3a34ec5caa928a9fa537bcffb234"
     },
     {
-     "start": 4498414,
-     "end": 4998405,
-     "bytes": 499992,
-     "first_line": 102813,
-     "last_line": 118511,
-     "sha256": "63181c87a2e8dfe95377e99d55043012d41c1a13589186250ef03e5aed409bca"
+     "start": 4999501,
+     "end": 5499493,
+     "bytes": 499993,
+     "first_line": 118143,
+     "last_line": 133798,
+     "sha256": "c538e174a691b2bd6bd28239f052f337a63db517dde8badcf39199324bc93410"
     },
     {
-     "start": 4998406,
-     "end": 5498358,
-     "bytes": 499953,
-     "first_line": 118512,
-     "last_line": 134194,
-     "sha256": "4eb90abaee5787009613726cb6246867f2411d9af52e9476c5b576d84ec0a3b9"
+     "start": 5499494,
+     "end": 5999466,
+     "bytes": 499973,
+     "first_line": 133799,
+     "last_line": 149228,
+     "sha256": "d3135b4cc3394cc26f56253bb5d3e5fb29325cf77cb4f0b1169052dc7cac66da"
     },
     {
-     "start": 5498359,
-     "end": 5998323,
-     "bytes": 499965,
-     "first_line": 134195,
-     "last_line": 149641,
-     "sha256": "a5f5bfdfdc1ab34bd77db80a3caafbda228d493935b769a0693b073397f7ea26"
+     "start": 5999467,
+     "end": 6498853,
+     "bytes": 499387,
+     "first_line": 149229,
+     "last_line": 166165,
+     "sha256": "269468f8c00b06ed4e716b37b16c0a4aeade007b45cd617090e0d1890badb865"
     },
     {
-     "start": 5998324,
-     "end": 6498249,
-     "bytes": 499926,
-     "first_line": 149642,
-     "last_line": 166516,
-     "sha256": "292edc31bf93eb4f5bb7e4badc839e337d2d44b19bdd2dc5550f9ea70d5c4a49"
+     "start": 6498854,
+     "end": 6998820,
+     "bytes": 499967,
+     "first_line": 166166,
+     "last_line": 181821,
+     "sha256": "f65495f8799903371703938b935f91368227541d9cf46b26acedf2e0fff025bf"
     },
     {
-     "start": 6498250,
-     "end": 6998217,
-     "bytes": 499968,
-     "first_line": 166517,
-     "last_line": 182235,
-     "sha256": "9fc5558dfb6ce32e1a415e6f93563acdb8ab4736cb3f68156cd2a26631e12133"
+     "start": 6998821,
+     "end": 7498769,
+     "bytes": 499949,
+     "first_line": 181822,
+     "last_line": 197669,
+     "sha256": "b3904c0b197939f2b736baf3b2e3c5c44c38b4d3d6940e734a59b1248114e990"
     },
     {
-     "start": 6998218,
-     "end": 7498015,
-     "bytes": 499798,
-     "first_line": 182236,
-     "last_line": 198035,
-     "sha256": "1beb33038bc40a36020c15544be342fc38c984ab7eb70e330c858fc2d7c8385d"
-    },
-    {
-     "start": 7498016,
-     "end": 7977331,
-     "bytes": 479316,
-     "first_line": 198036,
+     "start": 7498770,
+     "end": 7993393,
+     "bytes": 494624,
+     "first_line": 197670,
      "last_line": 214227,
-     "sha256": "a805114025d43d94d4bbca55106dfda02f4b38c0693f06c6447c2511af28efb8"
+     "sha256": "9c8eb7410846b886bcf6456353347583f43cb71a5d766893d8d4c02b70472059"
     }
    ]
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/chatgpt.md",
    "raw": "https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/raw/chatgpt.md",
-   "bytes": 4739971,
+   "bytes": 4751317,
    "lines": 127660,
-   "sha256": "eb193a7d2307a9e788fe1d7dfad52eb7f2ff083226ee4901b5a2596f91145aa1",
+   "sha256": "7db79fe84605b86ca110491093e4197731793cf3aa8f28c936d3c58f515653d6",
    "ends_with_newline": true,
    "end_of_file_marker": "If you’d like, I can show you a **framework for crafting metaphors** s...",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/raw__chatgpt.md.txt",
    "parts": [
     {
      "start": 0,
-     "end": 499986,
-     "bytes": 499987,
+     "end": 499897,
+     "bytes": 499898,
      "first_line": 1,
-     "last_line": 10213,
-     "sha256": "1c2e0318dcc4060fc64e49246c7ca7e5ce9ebbadfd037ab471bd1404c54d24a9"
+     "last_line": 10187,
+     "sha256": "84a92c359b8a9a4bdf747f3f0292b0e4fbbd77478504be3012fd92f67a422ed8"
     },
     {
-     "start": 499987,
-     "end": 999843,
-     "bytes": 499857,
-     "first_line": 10214,
-     "last_line": 22997,
-     "sha256": "198295485b19b0786cb6345bc83310df7c959be98516aed52bc831e317cabccf"
+     "start": 499898,
+     "end": 999746,
+     "bytes": 499849,
+     "first_line": 10188,
+     "last_line": 22939,
+     "sha256": "bd5937f1249a85ca6e28d0d2f8abc71272699ca60fd809e5de809c1dffabf8a4"
     },
     {
-     "start": 999844,
-     "end": 1499708,
-     "bytes": 499865,
-     "first_line": 22998,
-     "last_line": 35675,
-     "sha256": "9c6524030ce54d80a98a2558c9192f2bee5109107aec92e4ee2e7f67223d6363"
+     "start": 999747,
+     "end": 1499589,
+     "bytes": 499843,
+     "first_line": 22940,
+     "last_line": 35604,
+     "sha256": "2824ae76639c3f5919fc06144aa6130a0ce1bf0bf2f91c83df0708c32dec80d6"
     },
     {
-     "start": 1499709,
-     "end": 1999666,
-     "bytes": 499958,
-     "first_line": 35676,
-     "last_line": 48691,
-     "sha256": "21c6f9424a872ce03a1c0fcd1a00997b48b2b41afdcef0c6eb9281f6a735482a"
+     "start": 1499590,
+     "end": 1999575,
+     "bytes": 499986,
+     "first_line": 35605,
+     "last_line": 48560,
+     "sha256": "cc314eedf101da814d45017f8169e64d7ca0f203ba59f0324c62acb72fbe00b9"
     },
     {
-     "start": 1999667,
-     "end": 2499649,
-     "bytes": 499983,
-     "first_line": 48692,
-     "last_line": 65671,
-     "sha256": "bd74e3eebdc520238bcff2d6d318b99fd7a70a5e3f39482a408d816652dcfc5f"
+     "start": 1999576,
+     "end": 2499560,
+     "bytes": 499985,
+     "first_line": 48561,
+     "last_line": 65483,
+     "sha256": "41409db07c7361c123f3432cf513a352f5e0845748a72176f4fe21f52acc2aa2"
     },
     {
-     "start": 2499650,
-     "end": 2999488,
-     "bytes": 499839,
-     "first_line": 65672,
-     "last_line": 84253,
-     "sha256": "4030dc475beae908aa5e07c58229cfcb6aa1782d6eeaab0537b9807a21a87838"
+     "start": 2499561,
+     "end": 2999533,
+     "bytes": 499973,
+     "first_line": 65484,
+     "last_line": 84077,
+     "sha256": "3bdc694d74b030114fcafbb2a7fc29edc5bb787b7a65a5feb3d8c324f08e1b15"
     },
     {
-     "start": 2999489,
-     "end": 3499422,
-     "bytes": 499934,
-     "first_line": 84254,
-     "last_line": 101119,
-     "sha256": "03b99fc31c0b1c6ee290206d5bde46024b66d74b928bd9fb00c5b8e9e66748ad"
+     "start": 2999534,
+     "end": 3499462,
+     "bytes": 499929,
+     "first_line": 84078,
+     "last_line": 100822,
+     "sha256": "03b4e97f1b53893f3f7a205e74b7fcf4f6c3faed61c2427c5f7047d22c001546"
     },
     {
-     "start": 3499423,
-     "end": 3999389,
-     "bytes": 499967,
-     "first_line": 101120,
-     "last_line": 111895,
-     "sha256": "bb89a571f746ec0c8bb5646530528830b6553ea75524a840044bd11364afd8ca"
+     "start": 3499463,
+     "end": 3999437,
+     "bytes": 499975,
+     "first_line": 100823,
+     "last_line": 111662,
+     "sha256": "f3641363c8e1f56209bdafa85802c2b358d483d793a4ce21ca8df4ef7c36e058"
     },
     {
-     "start": 3999390,
-     "end": 4499384,
-     "bytes": 499995,
-     "first_line": 111896,
-     "last_line": 122279,
-     "sha256": "122facce84494faf7a06a2022b01871f2049c081a8cbd7c01f70d6d681aab5dc"
+     "start": 3999438,
+     "end": 4499422,
+     "bytes": 499985,
+     "first_line": 111663,
+     "last_line": 122046,
+     "sha256": "4c91d96d14e15c24d99bf7f1320a03e2f90daac25f281ddd82855197311e519b"
     },
     {
-     "start": 4499385,
-     "end": 4739970,
-     "bytes": 240586,
-     "first_line": 122280,
+     "start": 4499423,
+     "end": 4751316,
+     "bytes": 251894,
+     "first_line": 122047,
      "last_line": 127660,
-     "sha256": "a806a0abb0fd89a7dc0cd5112d1b4fda42f99f78b724515c8603d0fb5a31d0c8"
+     "sha256": "d5f120806298fd93673e7bdb0ccf3091bc7f0a89d8fb8d9c2d1f675a65a401f2"
     }
    ]
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/full-text/alex.html",
    "raw": "https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/full-text/alex.html",
-   "bytes": 2768514,
+   "bytes": 2770943,
    "lines": 30730,
-   "sha256": "a42f7cfdc1dca6ac222528345bb2d023a3933d4621c712841bb3352def939ba9",
+   "sha256": "c3a741f423f2a667decf68f2d2c738814d4e17d9d8030c919164c59219207812",
    "ends_with_newline": true,
    "end_of_file_marker": "</html>",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/full-text__alex.html.txt",
    "parts": [
     {
      "start": 0,
-     "end": 499904,
-     "bytes": 499905,
+     "end": 499926,
+     "bytes": 499927,
      "first_line": 1,
-     "last_line": 5713,
-     "sha256": "ab9a243ceb68c3e213123a8ed7c6a7e3eaff4feada01f12c875aad2ab71dcd7c"
+     "last_line": 5712,
+     "sha256": "6146c316892f6f9f60cce05363071b3b1bd6d8eefd5e256600629825748b49d0"
     },
     {
-     "start": 499905,
-     "end": 999873,
-     "bytes": 499969,
-     "first_line": 5714,
-     "last_line": 12071,
-     "sha256": "a86b4b400916efee3e8c136879e3c70055e913ba3bd96dc830ed649958d360b5"
+     "start": 499927,
+     "end": 999862,
+     "bytes": 499936,
+     "first_line": 5713,
+     "last_line": 12052,
+     "sha256": "b0c811130db092a396efe77793f5606d4e36ebd6ba7d603e676afff1554e7856"
     },
     {
-     "start": 999874,
-     "end": 1499854,
-     "bytes": 499981,
-     "first_line": 12072,
-     "last_line": 17651,
-     "sha256": "6cf063fd6aaf41503ec04e6628ad372d4514940a7e9dae27bb0edac33afbd58f"
+     "start": 999863,
+     "end": 1499764,
+     "bytes": 499902,
+     "first_line": 12053,
+     "last_line": 17631,
+     "sha256": "fdc4bfd5c8b966f9341252d9c5566a5319f970cd8e3b40d7a71b848af54b5590"
     },
     {
-     "start": 1499855,
-     "end": 1999791,
-     "bytes": 499937,
-     "first_line": 17652,
-     "last_line": 23058,
-     "sha256": "4be9cb976496fd80aae800af674769a23f09298ab25a5ae06de7012fd7bc6163"
+     "start": 1499765,
+     "end": 1999674,
+     "bytes": 499910,
+     "first_line": 17632,
+     "last_line": 23034,
+     "sha256": "a595a8e9aaaa3a254232b8726c22c9d308a994fe1f8b1ade9488644b0472b954"
     },
     {
-     "start": 1999792,
-     "end": 2499257,
-     "bytes": 499466,
-     "first_line": 23059,
-     "last_line": 27822,
-     "sha256": "0ad52f6f277d5814b5b91695cd83d157b50cb34e08f830d4154bb722eb1774bd"
+     "start": 1999675,
+     "end": 2499272,
+     "bytes": 499598,
+     "first_line": 23035,
+     "last_line": 27797,
+     "sha256": "aae9843eac2f072418fef6f1f8178297db317f10fccf070e7144a61490835ee3"
     },
     {
-     "start": 2499258,
-     "end": 2768513,
-     "bytes": 269256,
-     "first_line": 27823,
+     "start": 2499273,
+     "end": 2770942,
+     "bytes": 271670,
+     "first_line": 27798,
      "last_line": 30730,
-     "sha256": "2f1b764df5f6a40ed6693bb6695587ca6fdaa31009bbeca6550cd09a94883818"
+     "sha256": "73cd681fa4c6dec9514bdd2c2c230496fa7ae09f1a59990473833ac8ce832aff"
     }
    ]
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/full-text/claude-2.html",
    "raw": "https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/full-text/claude-2.html",
-   "bytes": 2721193,
+   "bytes": 2729463,
    "lines": 57100,
-   "sha256": "1ec4e03a7ad019588e3c65894998d6dfbfdc991619a6cbffa40ceb115346d248",
+   "sha256": "d2e6fed7d595f3bdeb87b13df9210a416335d44f0f1047eeeb428c45e8b30a68",
    "ends_with_newline": true,
    "end_of_file_marker": "<nav class=\"site-home site-home-end\" aria-label=\"Home\"><a class=\"site-...",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/full-text__claude-2.html.txt",
    "parts": [
     {
      "start": 0,
-     "end": 499754,
-     "bytes": 499755,
+     "end": 499993,
+     "bytes": 499994,
      "first_line": 1,
-     "last_line": 9952,
-     "sha256": "a3c17273b839f3b57564e4f9e39cfec45da5ef1c72c8b1879d3cc263d9b0f2e5"
+     "last_line": 9938,
+     "sha256": "80f2e101053c40796b2d0df2c69b6ee5605bd7eec5d7c6f584c13392682338ca"
     },
     {
-     "start": 499755,
-     "end": 999545,
-     "bytes": 499791,
-     "first_line": 9953,
-     "last_line": 19521,
-     "sha256": "4b7efcf212474dcb74d0a2ac53c3ff5395beb11af31bdeaacacc327a04654ddb"
+     "start": 499994,
+     "end": 999819,
+     "bytes": 499826,
+     "first_line": 9939,
+     "last_line": 19493,
+     "sha256": "7105ce4fc02d6a6e0f77567e0a1108cda2db9468d7f90a1e20893487d6ecfd00"
     },
     {
-     "start": 999546,
-     "end": 1499507,
-     "bytes": 499962,
-     "first_line": 19522,
-     "last_line": 29673,
-     "sha256": "bb5a638f0a408a6b008af97f1151155c0b6a0d94efdee4489e81b42ad43700f4"
+     "start": 999820,
+     "end": 1499791,
+     "bytes": 499972,
+     "first_line": 19494,
+     "last_line": 29584,
+     "sha256": "d865fdd8729b84d26ec82a72714694b9f7710a0f128864648601e3cbd2973be1"
     },
     {
-     "start": 1499508,
-     "end": 1999381,
-     "bytes": 499874,
-     "first_line": 29674,
-     "last_line": 41370,
-     "sha256": "02687c3810bd3960c3f88368268a7e0304caf5a35698ea60e01e7166b7a9713b"
+     "start": 1499792,
+     "end": 1999751,
+     "bytes": 499960,
+     "first_line": 29585,
+     "last_line": 41251,
+     "sha256": "a27a37c9ec954e9647f166143cc68cad86ae6de2d8761c763a422b078f1074bf"
     },
     {
-     "start": 1999382,
-     "end": 2499194,
-     "bytes": 499813,
-     "first_line": 41371,
-     "last_line": 50861,
-     "sha256": "53b4de4c2f08ceb2b4f8831944bf7137effbbc5e865f8af793856ac878414a29"
+     "start": 1999752,
+     "end": 2499632,
+     "bytes": 499881,
+     "first_line": 41252,
+     "last_line": 50683,
+     "sha256": "7d0651164f1f03a031cce6ce600af41fe4e529478c0efdf09bab99a840947d6e"
     },
     {
-     "start": 2499195,
-     "end": 2721192,
-     "bytes": 221998,
-     "first_line": 50862,
+     "start": 2499633,
+     "end": 2729462,
+     "bytes": 229830,
+     "first_line": 50684,
      "last_line": 57100,
-     "sha256": "0d8d9577d8cd1ccf53a25bd39d978e99abc8fd6d6a28f2f4210c8549f0615df8"
+     "sha256": "68be4bc9c89caab2f878e60c01f07f0b63c5fbab76abe997ee77ac2c7baad522"
     }
    ]
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/full-text/copilot-3.html",
    "raw": "https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/full-text/copilot-3.html",
-   "bytes": 2720032,
+   "bytes": 2726983,
    "lines": 54964,
-   "sha256": "be8dfa340c36ae445c756ac9f3c8f2787d0177bebd6904a4c91d9dce58128a84",
+   "sha256": "94c8d2a96ba02782c2a29e9292cf0b75a983ae8d67ea17cef56ca18470baccb0",
    "ends_with_newline": true,
    "end_of_file_marker": "</html>",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/full-text__copilot-3.html.txt",
    "parts": [
     {
      "start": 0,
-     "end": 499822,
-     "bytes": 499823,
+     "end": 499919,
+     "bytes": 499920,
      "first_line": 1,
-     "last_line": 11013,
-     "sha256": "607f6d2589c9659970b551d06713c837c00b3ce7725d582c974d499e9335b842"
+     "last_line": 10987,
+     "sha256": "d7a30686e49f0feca2b0175c96c8d895d2d193c9e4207b219ce842e910846184"
     },
     {
-     "start": 499823,
-     "end": 999819,
-     "bytes": 499997,
-     "first_line": 11014,
-     "last_line": 22076,
-     "sha256": "159a7e1c816ffcc970aebe0886102b6801e875c8db2654b052d4e9d7ba455d33"
+     "start": 499920,
+     "end": 999853,
+     "bytes": 499934,
+     "first_line": 10988,
+     "last_line": 22049,
+     "sha256": "91b1888c9df026b4fd69068d9feaf13080e0773306d1e6defaa3103a75468042"
     },
     {
-     "start": 999820,
-     "end": 1499662,
-     "bytes": 499843,
-     "first_line": 22077,
-     "last_line": 33014,
-     "sha256": "15d78149fa17f37d5022dadf32a87009a4276e4b7c8121ddec9c925b673c3e82"
+     "start": 999854,
+     "end": 1499810,
+     "bytes": 499957,
+     "first_line": 22050,
+     "last_line": 32932,
+     "sha256": "faec2933ee0a458e1cd7d80da9d64875426720888f3e607b005bdb85712fd3fd"
     },
     {
-     "start": 1499663,
-     "end": 1999658,
-     "bytes": 499996,
-     "first_line": 33015,
-     "last_line": 41850,
-     "sha256": "aa1e4e014e64875dfe6ff601f4a1120f088cbd201b15d8381ab9657fea815438"
+     "start": 1499811,
+     "end": 1999726,
+     "bytes": 499916,
+     "first_line": 32933,
+     "last_line": 41767,
+     "sha256": "5298206ae9c4aa84f8a4022d55df282248880d569d9f5843237e1e712101d47d"
     },
     {
-     "start": 1999659,
-     "end": 2499539,
-     "bytes": 499881,
-     "first_line": 41851,
-     "last_line": 51624,
-     "sha256": "c7c0793e24fbe7ebf7b2761cc8b52e8219728f96fce5803ed30305cc49c9b3bf"
+     "start": 1999727,
+     "end": 2499682,
+     "bytes": 499956,
+     "first_line": 41768,
+     "last_line": 51521,
+     "sha256": "b588a19289ace1bc21829a0d4dbacb3e0a9038f09f0b5d49a8980de3e0df7d23"
     },
     {
-     "start": 2499540,
-     "end": 2720031,
-     "bytes": 220492,
-     "first_line": 51625,
+     "start": 2499683,
+     "end": 2726982,
+     "bytes": 227300,
+     "first_line": 51522,
      "last_line": 54964,
-     "sha256": "ccfc0cc8541f014185cd8b09b0bb8ecf110e2f70f95bc399af5af8a4a3128d9f"
+     "sha256": "d257f5bb7711549f4fbe1a53208e971e8dc89fcfe2f8ec375c71a92d2f52fd82"
     }
    ]
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/full-text/claude-3.html",
    "raw": "https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/full-text/claude-3.html",
-   "bytes": 2714802,
+   "bytes": 2723908,
    "lines": 41520,
-   "sha256": "7435d2420d7a17411165362ffe151a9e38ad3d6d1ffa91693aa1a5953b046445",
+   "sha256": "6f60c233d18b0c53fc5408559ecf5b9e901ebf0b687b0797ba39474a74e6fc39",
    "ends_with_newline": true,
    "end_of_file_marker": "<nav class=\"site-home site-home-end\" aria-label=\"Home\"><a class=\"site-...",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/full-text__claude-3.html.txt",
    "parts": [
     {
      "start": 0,
-     "end": 499840,
-     "bytes": 499841,
+     "end": 499786,
+     "bytes": 499787,
      "first_line": 1,
-     "last_line": 6960,
-     "sha256": "1db885bf88db150c2505435a3cdd4d26022e20032bc2c7acd6f5f6593076e0ef"
+     "last_line": 6928,
+     "sha256": "de2ba224be9f55fe16ac93eb83b3f797ec7fc3688701047ba1b5ce463733149f"
     },
     {
-     "start": 499841,
-     "end": 998836,
-     "bytes": 498996,
-     "first_line": 6961,
-     "last_line": 14203,
-     "sha256": "9a8f80444fd8fd416c1ebb11e882eeb13e47c7b17294c1ff7c5c4fdb60fcc19c"
+     "start": 499787,
+     "end": 999741,
+     "bytes": 499955,
+     "first_line": 6929,
+     "last_line": 14172,
+     "sha256": "0ae4b9f7334abd6f1c2760121d6d13a29eb7f2cc92b55680177da8bf29923893"
     },
     {
-     "start": 998837,
-     "end": 1498777,
-     "bytes": 499941,
-     "first_line": 14204,
-     "last_line": 21593,
-     "sha256": "9887b8bb051ec447d1dabaaca9b317d904a2e1c67bba4aee88f49b433136f683"
+     "start": 999742,
+     "end": 1499704,
+     "bytes": 499963,
+     "first_line": 14173,
+     "last_line": 21494,
+     "sha256": "996fb4a67d7e6a32179a9f6b92d39477f95e7eac45302e4c915a5674dcbbb539"
     },
     {
-     "start": 1498778,
-     "end": 1998678,
-     "bytes": 499901,
-     "first_line": 21594,
-     "last_line": 30076,
-     "sha256": "b3b58b660aecddbe0b69d25cceb2b0fe8b9e18a5b7862469aeb5d0ad8cc7eb17"
+     "start": 1499705,
+     "end": 1999379,
+     "bytes": 499675,
+     "first_line": 21495,
+     "last_line": 30001,
+     "sha256": "342d8a3e4dbc30ca0de23239536d93c4e96d478904ef9d675460ec1b0370b62d"
     },
     {
-     "start": 1998679,
-     "end": 2498534,
-     "bytes": 499856,
-     "first_line": 30077,
-     "last_line": 38575,
-     "sha256": "a54e2f1131212100fc61b6a5f009f557163eb9a827aba6c6e7bc30f8453e3a81"
+     "start": 1999380,
+     "end": 2499333,
+     "bytes": 499954,
+     "first_line": 30002,
+     "last_line": 38457,
+     "sha256": "b0c9728edbcffd05cd22f701787e480b339eb82f6ed6771b996e869b84bb3828"
     },
     {
-     "start": 2498535,
-     "end": 2714801,
-     "bytes": 216267,
-     "first_line": 38576,
+     "start": 2499334,
+     "end": 2723907,
+     "bytes": 224574,
+     "first_line": 38458,
      "last_line": 41520,
-     "sha256": "8c002f418bf297599df0aaa1688537c4ac9e3143f34a56d762b8a97cfbb771cb"
+     "sha256": "8b50b2b50ff0d97ced1e1e460f21b312f968e24516b400b90ad21b7699ccad98"
     }
    ]
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/full-text/grok-2.html",
    "raw": "https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/full-text/grok-2.html",
-   "bytes": 2708686,
+   "bytes": 2714335,
    "lines": 34949,
-   "sha256": "7f7dbc33faec4c5e894c1499e191da7bdd80e81976ee5b42294802365a49fc88",
+   "sha256": "e3f0cb6485aceca55faf19da044f7c12fbae25cc4b4a73904b02fc5af2b4df69",
    "ends_with_newline": true,
    "end_of_file_marker": "<nav class=\"site-home site-home-end\" aria-label=\"Home\"><a class=\"site-...",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/full-text__grok-2.html.txt",
    "parts": [
     {
      "start": 0,
-     "end": 499961,
-     "bytes": 499962,
+     "end": 499999,
+     "bytes": 500000,
      "first_line": 1,
-     "last_line": 7084,
-     "sha256": "1b077aba05ad25b9b1799ae6e7a272bd516b9fab1c0b2decf3085799ce6dd204"
+     "last_line": 7043,
+     "sha256": "568db1373ba0a8ba033ab75c803eca5699ea86ae40efb7f6289cd8277a65820a"
     },
     {
-     "start": 499962,
-     "end": 999713,
-     "bytes": 499752,
-     "first_line": 7085,
-     "last_line": 17064,
-     "sha256": "aae03d9d4078dd0570c3389ca0fd206172394b1b0f14015700e931f37266f820"
+     "start": 500000,
+     "end": 999785,
+     "bytes": 499786,
+     "first_line": 7044,
+     "last_line": 17054,
+     "sha256": "87871c3566c0c4d5d58ed5784cec988317cfab4cdb73ae223abf3875c3a27eb4"
     },
     {
-     "start": 999714,
-     "end": 1499609,
-     "bytes": 499896,
-     "first_line": 17065,
-     "last_line": 22407,
-     "sha256": "7d88556ab74396c7e5ba5d7b83d2bfbbd2f9dfdf917786cc6f413db0ef3db4e1"
+     "start": 999786,
+     "end": 1499730,
+     "bytes": 499945,
+     "first_line": 17055,
+     "last_line": 22352,
+     "sha256": "ec7bff14b9932b3b90affd45f9f522e93a995803aac8ff56918b0423d8210647"
     },
     {
-     "start": 1499610,
-     "end": 1999576,
-     "bytes": 499967,
-     "first_line": 22408,
-     "last_line": 27919,
-     "sha256": "40802bd419604109101ebe19dc584c302eb2ae0086de6582ee8a9b4ae983b698"
+     "start": 1499731,
+     "end": 1999702,
+     "bytes": 499972,
+     "first_line": 22353,
+     "last_line": 27868,
+     "sha256": "b001e0528a4778d2237f680d73a89d97101bb0bcd57f586fd63639c1774861e4"
     },
     {
-     "start": 1999577,
-     "end": 2499491,
-     "bytes": 499915,
-     "first_line": 27920,
-     "last_line": 32869,
-     "sha256": "d39a07f8a95f2158aaf86d98f464390ba73b16abb47991461332c1287ce80b6d"
+     "start": 1999703,
+     "end": 2499644,
+     "bytes": 499942,
+     "first_line": 27869,
+     "last_line": 32828,
+     "sha256": "4bd5938060ae82460997e9d6beda716da310e97212e1610156338e4c491a3eb3"
     },
     {
-     "start": 2499492,
-     "end": 2708685,
-     "bytes": 209194,
-     "first_line": 32870,
+     "start": 2499645,
+     "end": 2714334,
+     "bytes": 214690,
+     "first_line": 32829,
      "last_line": 34949,
-     "sha256": "6f694c973eec77a8f508c2e56b7525fe662184f32aa9fd3da92d4d392126589c"
+     "sha256": "512730da74f5fbd8e2e0ebdcef531bca9e1dc1acf9d1f19dda875a4147007aa8"
     }
    ]
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/full-text/claude-4.html",
    "raw": "https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/full-text/claude-4.html",
-   "bytes": 2668004,
+   "bytes": 2678676,
    "lines": 39276,
-   "sha256": "4634661c7100db1a548294cb9d0f587a88a283966bc33a0f810af2124a53c475",
+   "sha256": "5d1bc84931dba2f50efcd35374dc98d574014d4fd69e3b620f5a7e1bc840dd6e",
    "ends_with_newline": true,
    "end_of_file_marker": "<nav class=\"site-home site-home-end\" aria-label=\"Home\"><a class=\"site-...",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/full-text__claude-4.html.txt",
    "parts": [
     {
      "start": 0,
-     "end": 499723,
-     "bytes": 499724,
+     "end": 499730,
+     "bytes": 499731,
      "first_line": 1,
-     "last_line": 7247,
-     "sha256": "278c0e56e3883068355633188d44758a95f329ee0780ab90698de2ddabe9c79e"
+     "last_line": 7223,
+     "sha256": "7754e1bba5c46ebed4d99ebc58f1e7b126a6ec3505dad9b5d80043d9fd23b048"
     },
     {
-     "start": 499724,
-     "end": 999491,
-     "bytes": 499768,
-     "first_line": 7248,
-     "last_line": 14840,
-     "sha256": "5a37d1ab566f1b068e73d44e5f099b5c832858cda75a6cb3b5ff7ad3e6f83c25"
+     "start": 499731,
+     "end": 999632,
+     "bytes": 499902,
+     "first_line": 7224,
+     "last_line": 14778,
+     "sha256": "03f3d150770b7f3b74bcdd0a29ed98e6dc1f8c5752bebae8af2d87ed0ee159e1"
     },
     {
-     "start": 999492,
-     "end": 1499296,
-     "bytes": 499805,
-     "first_line": 14841,
-     "last_line": 22495,
-     "sha256": "e24c9be9aa0b1a8d36afaf044930ee9ef7dc128490cbb89b3bd15786f4bed4f8"
+     "start": 999633,
+     "end": 1499581,
+     "bytes": 499949,
+     "first_line": 14779,
+     "last_line": 22426,
+     "sha256": "ddc3a3606e42d1151fbaf6c397443bc49535ec0699e302b1c0b7f1158d486102"
     },
     {
-     "start": 1499297,
-     "end": 1999228,
-     "bytes": 499932,
-     "first_line": 22496,
-     "last_line": 29657,
-     "sha256": "aab9da688da8b6fa3aff4dcbfbdbad41d041f14c56347d5db719f540cb80000f"
+     "start": 1499582,
+     "end": 1999547,
+     "bytes": 499966,
+     "first_line": 22427,
+     "last_line": 29561,
+     "sha256": "67538fa63544d10901e5db7f68adc5075483f0000de998c7c1ec466a75a82944"
     },
     {
-     "start": 1999229,
-     "end": 2499142,
-     "bytes": 499914,
-     "first_line": 29658,
-     "last_line": 36858,
-     "sha256": "0e1c3141ff1d28ee8747ded808acb0da54eba749619d8d10594be0be47302cda"
+     "start": 1999548,
+     "end": 2499547,
+     "bytes": 500000,
+     "first_line": 29562,
+     "last_line": 36741,
+     "sha256": "fd4853c72c797346fea6af73508f06cdebf03c0873d2f89a6fb7eb0a259dbfdb"
     },
     {
-     "start": 2499143,
-     "end": 2668003,
-     "bytes": 168861,
-     "first_line": 36859,
+     "start": 2499548,
+     "end": 2678675,
+     "bytes": 179128,
+     "first_line": 36742,
      "last_line": 39276,
-     "sha256": "a505908c28234faace3b249b0c9a5c33b9866120c161ab68078981d49a82b765"
+     "sha256": "1350c42e1ca5d9075dbeefa08ef410418c5c29537d7583ee3294e30c17dc6d3e"
     }
    ]
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/full-text/chatgpt-1.html",
    "raw": "https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/full-text/chatgpt-1.html",
-   "bytes": 2654569,
+   "bytes": 2659787,
    "lines": 67305,
-   "sha256": "870173a41fa994f1dd4ad04aa619c48535dc6f1d321fae6dc23ca9ebf8c5e9fc",
+   "sha256": "3062ead38e4ad51021e379e7eeb254d49e2803dd1972271b8dd8e5991b2e3be5",
    "ends_with_newline": true,
    "end_of_file_marker": "<nav class=\"site-home site-home-end\" aria-label=\"Home\"><a class=\"site-...",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/full-text__chatgpt-1.html.txt",
    "parts": [
     {
      "start": 0,
-     "end": 499977,
-     "bytes": 499978,
+     "end": 499971,
+     "bytes": 499972,
      "first_line": 1,
-     "last_line": 9692,
-     "sha256": "50e5ef447be6cf349e7589245ab602b14d352137e55d86d4035bf1ef3b2e79e9"
+     "last_line": 9666,
+     "sha256": "ddd531fc814f9d42f5a0ffc9f6ebb7cc4f6b86b7d04ae7c91a1221321177e7c7"
     },
     {
-     "start": 499978,
-     "end": 999921,
-     "bytes": 499944,
-     "first_line": 9693,
-     "last_line": 21654,
-     "sha256": "aa73260ac0d3d309961aa6b7d43d455bff42284a6e6e60bc9619935ef1a5405e"
+     "start": 499972,
+     "end": 999919,
+     "bytes": 499948,
+     "first_line": 9667,
+     "last_line": 21598,
+     "sha256": "bf6f1cbd1a697ad47b369612315383dbb01e9e92757cd2cd19a10787eb400e76"
     },
     {
-     "start": 999922,
-     "end": 1499881,
-     "bytes": 499960,
-     "first_line": 21655,
-     "last_line": 34118,
-     "sha256": "d63b148d5b89d63d9a73832eb449e8b61edcbde8286beebf23efc29e6b620beb"
+     "start": 999920,
+     "end": 1499906,
+     "bytes": 499987,
+     "first_line": 21599,
+     "last_line": 34075,
+     "sha256": "7d036c620ddc6a703954a24219bc5ef599a8495ad735c65fb8c7d474eb081f14"
     },
     {
-     "start": 1499882,
-     "end": 1999699,
-     "bytes": 499818,
-     "first_line": 34119,
-     "last_line": 45556,
-     "sha256": "3ea4d12d172813444f75c6c04d3a5770dbcd075a6313fac1031f316d6c3c6b12"
+     "start": 1499907,
+     "end": 1999870,
+     "bytes": 499964,
+     "first_line": 34076,
+     "last_line": 45383,
+     "sha256": "3d662d09f426564cf48abaebb4258d7c2a100beb6439456bf899dcc1f515025b"
     },
     {
-     "start": 1999700,
-     "end": 2499500,
-     "bytes": 499801,
-     "first_line": 45557,
-     "last_line": 60658,
-     "sha256": "ae9ac0e13549fcce3eba151fd8471a6b156103b79c42bdda75ed38bb2521a915"
+     "start": 1999871,
+     "end": 2499802,
+     "bytes": 499932,
+     "first_line": 45384,
+     "last_line": 60582,
+     "sha256": "7a026379484dc17e1ad040feeba391db3060335cafcd55f32dfb8894ffc696fa"
     },
     {
-     "start": 2499501,
-     "end": 2654568,
-     "bytes": 155068,
-     "first_line": 60659,
+     "start": 2499803,
+     "end": 2659786,
+     "bytes": 159984,
+     "first_line": 60583,
      "last_line": 67305,
-     "sha256": "9cbd4dbc858a1b4985748ad3c898b7d861493c3ede3a81f0607c5b62189b9b53"
+     "sha256": "6a0e8b790b8e9ff84b77b0a2bb6b334f9b70b28a892f0d81df130b8988fd5024"
     }
    ]
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/full-text/grok-1.html",
    "raw": "https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/full-text/grok-1.html",
-   "bytes": 2632566,
+   "bytes": 2637885,
    "lines": 31687,
-   "sha256": "c9a63a1226b1b049ff4169f980d61df639c4cd3890fa8b43f75c938b8e06f76a",
+   "sha256": "2c6735fe4b8f5f8668b2a7f6b565a2a480f9d2876e23d55612c3fc147905184c",
    "ends_with_newline": true,
    "end_of_file_marker": "<nav class=\"site-home site-home-end\" aria-label=\"Home\"><a class=\"site-...",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/full-text__grok-1.html.txt",
    "parts": [
     {
      "start": 0,
-     "end": 499921,
-     "bytes": 499922,
+     "end": 499855,
+     "bytes": 499856,
      "first_line": 1,
-     "last_line": 7931,
-     "sha256": "eec4963285a8bd8998d68f666603eca96fa5b08e7642007c31e615623344a4e4"
+     "last_line": 7918,
+     "sha256": "5924ac878f9ecd17ec4769d3c41cb4416944ac2beb4564e59b65ccfaa4e94c9a"
     },
     {
-     "start": 499922,
-     "end": 999776,
-     "bytes": 499855,
-     "first_line": 7932,
-     "last_line": 14741,
-     "sha256": "c5117b2a260d41102c1b425e9e55fa8c2357ba9d4d0a61a2e862c371727ed3a1"
+     "start": 499856,
+     "end": 999757,
+     "bytes": 499902,
+     "first_line": 7919,
+     "last_line": 14714,
+     "sha256": "96ed5a8cb1a40c8812ff4c0e338a7fd91dc96b9b405ffb5f00783439a8e9baa5"
     },
     {
-     "start": 999777,
-     "end": 1499377,
-     "bytes": 499601,
-     "first_line": 14742,
-     "last_line": 20273,
-     "sha256": "80778ddb8ceb41d54310e3d6bd32556666658967f52df94a9d739505a27f0160"
+     "start": 999758,
+     "end": 1499624,
+     "bytes": 499867,
+     "first_line": 14715,
+     "last_line": 20247,
+     "sha256": "d50039e3047a46d457101597a743ce5f592363df17d291da27757e3bb47db481"
     },
     {
-     "start": 1499378,
-     "end": 1999358,
-     "bytes": 499981,
-     "first_line": 20274,
-     "last_line": 25874,
-     "sha256": "4eeaa4f59ff4a2bf8716d6087f4e9f4551d939d29c600420df2e8a11f084545a"
+     "start": 1499625,
+     "end": 1999595,
+     "bytes": 499971,
+     "first_line": 20248,
+     "last_line": 25805,
+     "sha256": "3a13acc73be792305a1b68eb0fafd50a6e38b8707c0ea5202c8ed4098b7388e6"
     },
     {
-     "start": 1999359,
-     "end": 2498758,
-     "bytes": 499400,
-     "first_line": 25875,
-     "last_line": 30398,
-     "sha256": "514c504bb11f1df0d85815bf02a640e50f5887f0f657716714a52a6dbb78c685"
+     "start": 1999596,
+     "end": 2499541,
+     "bytes": 499946,
+     "first_line": 25806,
+     "last_line": 30372,
+     "sha256": "2c94e40237cbc7cbf2d8c6a48fa262d6f2245e9ab931968c26b3010d4fedb539"
     },
     {
-     "start": 2498759,
-     "end": 2632565,
-     "bytes": 133807,
-     "first_line": 30399,
+     "start": 2499542,
+     "end": 2637884,
+     "bytes": 138343,
+     "first_line": 30373,
      "last_line": 31687,
-     "sha256": "edd787a2ecc3993607465116b8f64a0ad81a784078d552693d9f65e2f3be26a2"
+     "sha256": "e5064d9e43696ca9b971dc4593c6f405ef21f77555ad74dd85738b9b4779aaad"
     }
    ]
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/full-text/grok-3.html",
    "raw": "https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/full-text/grok-3.html",
-   "bytes": 2629211,
+   "bytes": 2636821,
    "lines": 21495,
-   "sha256": "3d06ef7b52d79fe3a32aa438e8287e98168aeb887e60911c003e6f76b8a7510a",
+   "sha256": "1a4bdf2a74e45b72b6f74ac9b95ba86445242b956a22fda8d99379a2f2fefcbe",
    "ends_with_newline": true,
    "end_of_file_marker": "<nav class=\"site-home site-home-end\" aria-label=\"Home\"><a class=\"site-...",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/full-text__grok-3.html.txt",
    "parts": [
     {
      "start": 0,
-     "end": 499561,
-     "bytes": 499562,
+     "end": 499643,
+     "bytes": 499644,
      "first_line": 1,
-     "last_line": 4452,
-     "sha256": "e0b97d530c47dc4febc51df421c73441cb31611e73cafe5ea08b21626dd16222"
+     "last_line": 4436,
+     "sha256": "ea80aefcb212d3bf5ca7757ff9fbf90c1e1649dac1f78f21ecd4cb18f29a6951"
     },
     {
-     "start": 499562,
-     "end": 998785,
-     "bytes": 499224,
-     "first_line": 4453,
-     "last_line": 9328,
-     "sha256": "fec4592aac9633bc2cff5c75c91a0415d82b3a3b68c2316919849c37d4a5790a"
+     "start": 499644,
+     "end": 999319,
+     "bytes": 499676,
+     "first_line": 4437,
+     "last_line": 9292,
+     "sha256": "e959fd3d6e1aac245f6b1b8d3d0c7d80662d8e53e36d7785a167217e8f8d068d"
     },
     {
-     "start": 998786,
-     "end": 1498686,
-     "bytes": 499901,
-     "first_line": 9329,
-     "last_line": 13394,
-     "sha256": "961cb9a1d7642142fe357b563b64ca8b6e7f41d500c651d8ea2faa313bd4880d"
+     "start": 999320,
+     "end": 1498798,
+     "bytes": 499479,
+     "first_line": 9293,
+     "last_line": 13367,
+     "sha256": "be368466c05ba33c68b4a0bec85b7c7b871839aa8796419b3370b2805197b1d1"
     },
     {
-     "start": 1498687,
-     "end": 1998402,
-     "bytes": 499716,
-     "first_line": 13395,
-     "last_line": 17228,
-     "sha256": "90bf2526945a59970625f8db9424fc981936fc64165672d8daa5e5b341712f97"
+     "start": 1498799,
+     "end": 1998254,
+     "bytes": 499456,
+     "first_line": 13368,
+     "last_line": 17198,
+     "sha256": "720105a6ad677478c6e630c2200e457933a3851f436b143e0b6f45c8df1ccd2c"
     },
     {
-     "start": 1998403,
-     "end": 2498021,
-     "bytes": 499619,
-     "first_line": 17229,
-     "last_line": 20724,
-     "sha256": "e4863214f0c4a6848ea25d96b72da274d123f2caa19c44ff2d4558267e6ddaee"
+     "start": 1998255,
+     "end": 2498017,
+     "bytes": 499763,
+     "first_line": 17199,
+     "last_line": 20679,
+     "sha256": "f33649351192f5d4e6f0498cf6a99316a55463ff79ba8dc1abcc4cea4ac32d1d"
     },
     {
-     "start": 2498022,
-     "end": 2629210,
-     "bytes": 131189,
-     "first_line": 20725,
+     "start": 2498018,
+     "end": 2636820,
+     "bytes": 138803,
+     "first_line": 20680,
      "last_line": 21495,
-     "sha256": "9af0a0d87f0f9a864f86d4722e7b358618d275e602950c3349717ce16c5c1989"
+     "sha256": "9787c62198f289d80936b28915c1c4537ec9e5003b5bef0fbffe6184b0d5925c"
     }
    ]
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/full-text/claude-1.html",
    "raw": "https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/full-text/claude-1.html",
-   "bytes": 2619336,
-   "lines": 50842,
-   "sha256": "b7da16527672905572448c30a3f0274c28c6f0ce563d299a8d43cb553858c99e",
+   "bytes": 2624060,
+   "lines": 50844,
+   "sha256": "13f1c2c0acade6e6574958b4c0142bb82f6966f4ca53ec84dbb7ad99c34fffd7",
    "ends_with_newline": true,
    "end_of_file_marker": "<nav class=\"site-home site-home-end\" aria-label=\"Home\"><a class=\"site-...",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/full-text__claude-1.html.txt",
    "parts": [
     {
      "start": 0,
-     "end": 499794,
-     "bytes": 499795,
+     "end": 499987,
+     "bytes": 499988,
      "first_line": 1,
-     "last_line": 6312,
-     "sha256": "560091eab3af8d17bcd3fdaec8620cd0fb77102cda77d856c09a52572ea03afb"
+     "last_line": 6285,
+     "sha256": "7dff8c50576f7bb63fb5a6e2193dfc1e01ea589df505760f093e7ce79dbe5cdf"
     },
     {
-     "start": 499795,
-     "end": 999758,
-     "bytes": 499964,
-     "first_line": 6313,
-     "last_line": 16046,
-     "sha256": "5feac46adc802bb85776429d4e981f7ccdb7e5f328c74ef623a672b8f0ca1c31"
+     "start": 499988,
+     "end": 999976,
+     "bytes": 499989,
+     "first_line": 6286,
+     "last_line": 15985,
+     "sha256": "8c3da21fad1466fb9b5bb6d3754780bd07c918c5802d14d84a1af0ef62a75e78"
     },
     {
-     "start": 999759,
-     "end": 1499479,
-     "bytes": 499721,
-     "first_line": 16047,
-     "last_line": 29337,
-     "sha256": "e3d9a64e016b74749bb45f4083db39b84b4e4bc088cb048784e18f252f360920"
+     "start": 999977,
+     "end": 1499658,
+     "bytes": 499682,
+     "first_line": 15986,
+     "last_line": 29300,
+     "sha256": "7fd7ee0adeac50c21bdf38000b41533b284dd6fd9569dbebef601d066a2481f0"
     },
     {
-     "start": 1499480,
-     "end": 1999312,
-     "bytes": 499833,
-     "first_line": 29338,
-     "last_line": 39208,
-     "sha256": "5108ab01c1dd9220e62045d626815ce577b3688bac4838068d86522113593f46"
+     "start": 1499659,
+     "end": 1999442,
+     "bytes": 499784,
+     "first_line": 29301,
+     "last_line": 39148,
+     "sha256": "e99807297fcf43ce5df8976270ea09d3f6f974bdd0c12ccb5f51b57f733d5d00"
     },
     {
-     "start": 1999313,
-     "end": 2499280,
-     "bytes": 499968,
-     "first_line": 39209,
-     "last_line": 48708,
-     "sha256": "a1e31cb6fd7827bd24ec5263e08680974f502e78004a4fd63a5e2f8c29e662d5"
+     "start": 1999443,
+     "end": 2499252,
+     "bytes": 499810,
+     "first_line": 39149,
+     "last_line": 48664,
+     "sha256": "db52a0ffbe8b2ed363c73df5b6b6c10f674168a58efcbc5e4b7792b8dfc26ea3"
     },
     {
-     "start": 2499281,
-     "end": 2619335,
-     "bytes": 120055,
-     "first_line": 48709,
-     "last_line": 50842,
-     "sha256": "b713c279304448b951d230d6925f6e9bceaa316410a5ecbb37efe2efa7d19088"
+     "start": 2499253,
+     "end": 2624059,
+     "bytes": 124807,
+     "first_line": 48665,
+     "last_line": 50844,
+     "sha256": "57bbd7d555939f9c85ec40c206013c257409284b6e0f975bc482c5f58b309976"
     }
    ]
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/full-text/grok-4.html",
    "raw": "https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/full-text/grok-4.html",
-   "bytes": 2569843,
+   "bytes": 2574784,
    "lines": 21123,
-   "sha256": "42dc5b8cc501aae3bfdc9451073b9838dbea51a4d995717834f580a582160b1b",
+   "sha256": "64f4c8d226bda24b0a308ea31e42e025cd6f879054989388498f6c53007a577d",
    "ends_with_newline": true,
    "end_of_file_marker": "<nav class=\"site-home site-home-end\" aria-label=\"Home\"><a class=\"site-...",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/full-text__grok-4.html.txt",
    "parts": [
     {
      "start": 0,
-     "end": 499977,
-     "bytes": 499978,
+     "end": 499859,
+     "bytes": 499860,
      "first_line": 1,
-     "last_line": 3813,
-     "sha256": "0d81cb91d0ae1c511f584149dd4e02a857a75cd569091b1a2f0ea3c7dc8b7a75"
+     "last_line": 3803,
+     "sha256": "6020d25fdf9010d75365248749f492ed6de30abe8a433c4d0cfd1756eb6c6500"
     },
     {
-     "start": 499978,
-     "end": 999263,
-     "bytes": 499286,
-     "first_line": 3814,
-     "last_line": 8004,
-     "sha256": "eeee037feea9ab714af30895d6ef6a44bcda7dfa8ec6cb593fd76eeee1266c3b"
+     "start": 499860,
+     "end": 999718,
+     "bytes": 499859,
+     "first_line": 3804,
+     "last_line": 7991,
+     "sha256": "091ef282f041ec371645db544cdf22ba2da7354e505cf8d8834427c332c15829"
     },
     {
-     "start": 999264,
-     "end": 1499253,
-     "bytes": 499990,
-     "first_line": 8005,
-     "last_line": 12208,
-     "sha256": "0d259811913f4262edccf10a797a504a89ce6439da9be8685949cc059c10dc34"
+     "start": 999719,
+     "end": 1499716,
+     "bytes": 499998,
+     "first_line": 7992,
+     "last_line": 12179,
+     "sha256": "49369823d5d69dfd586fb5269b2181b141cb1f04e19989fd761b6bd5a675fe60"
     },
     {
-     "start": 1499254,
-     "end": 1999048,
-     "bytes": 499795,
-     "first_line": 12209,
-     "last_line": 16941,
-     "sha256": "7a604e9b63789f009163fab74628ee8cb363f6fc3171688a095767972c74aed4"
+     "start": 1499717,
+     "end": 1999653,
+     "bytes": 499937,
+     "first_line": 12180,
+     "last_line": 16894,
+     "sha256": "6e643ec8ea5c3c4444f05b27a57170c639c98d7db77265007f14f9e4b92111e2"
     },
     {
-     "start": 1999049,
-     "end": 2498251,
-     "bytes": 499203,
-     "first_line": 16942,
-     "last_line": 20492,
-     "sha256": "a0b2bcc5a35a6eb4ed851153cc2f5c93d9ae93729a110f4699600f57aad54b59"
+     "start": 1999654,
+     "end": 2499571,
+     "bytes": 499918,
+     "first_line": 16895,
+     "last_line": 20463,
+     "sha256": "c5ee224556b81a6ae9c3f61ae3eefe42ed2a95250f38a13b5e1e2ab0825ecc91"
     },
     {
-     "start": 2498252,
-     "end": 2569842,
-     "bytes": 71591,
-     "first_line": 20493,
+     "start": 2499572,
+     "end": 2574783,
+     "bytes": 75212,
+     "first_line": 20464,
      "last_line": 21123,
-     "sha256": "f8c1a7aa203171a709d770bd208e1079151d8c54e0cdeeb4c14d712ddbab0459"
+     "sha256": "3c51672b23a5556a729a4bb85495a54b7469e32353fb01d0a1f7158f88b8238b"
     }
    ]
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/subject-map.json",
    "raw": "https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/subject-map.json",
-   "bytes": 2549037,
+   "bytes": 2549779,
    "lines": 79410,
-   "sha256": "3433e6f6dc69dab7d99f983401c56d948a0ca868d2f76baeb20fd2d0a6c27727",
+   "sha256": "ead4a68e5722eb2c44be1c7af929988efeda51acbfc09cd0543927356c29bc4c",
    "ends_with_newline": true,
    "end_of_file_marker": "}",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/subject-map.json.txt",
    "parts": [
     {
      "start": 0,
-     "end": 499974,
-     "bytes": 499975,
+     "end": 499978,
+     "bytes": 499979,
      "first_line": 1,
-     "last_line": 15590,
-     "sha256": "50ca93659d306e0206fe44bb463cc2f812c2888e9ac433b3c076fb8f316d5aa3"
+     "last_line": 15588,
+     "sha256": "de981e518ed38e9031d2df2f6974f58d4f4f105d60810c5b69d401cd8b070140"
     },
     {
-     "start": 499975,
-     "end": 999921,
-     "bytes": 499947,
-     "first_line": 15591,
-     "last_line": 31202,
-     "sha256": "58269f3e43a0e5b893b882114e05250b11bcbfdb4747ed4e19e6bdb3179030c5"
+     "start": 499979,
+     "end": 999960,
+     "bytes": 499982,
+     "first_line": 15589,
+     "last_line": 31196,
+     "sha256": "ed51bae108c7e5846a1baaae96f9eda26d1534c23f3840a72125f64ffe602d12"
     },
     {
-     "start": 999922,
-     "end": 1499906,
-     "bytes": 499985,
-     "first_line": 31203,
-     "last_line": 46688,
-     "sha256": "e8728217800b0e1edd9f50bf2bcbcb70b879023a949d45ef34d4011933544584"
+     "start": 999961,
+     "end": 1499926,
+     "bytes": 499966,
+     "first_line": 31197,
+     "last_line": 46677,
+     "sha256": "8fc05a110f5d6c7965780866c1e759036d5edf4a80b624bfd10ccc1600c56686"
     },
     {
-     "start": 1499907,
-     "end": 1999898,
-     "bytes": 499992,
-     "first_line": 46689,
-     "last_line": 62191,
-     "sha256": "4d4dfb7b82aa520d7543c7b9f6234eb27bb096ec1a492321d3c22ecd55470f13"
+     "start": 1499927,
+     "end": 1999917,
+     "bytes": 499991,
+     "first_line": 46678,
+     "last_line": 62164,
+     "sha256": "6b6a16ecca38c07029a794d1f1e63daf38cad6d063dd73cb524caffe3ea48680"
     },
     {
-     "start": 1999899,
-     "end": 2499876,
-     "bytes": 499978,
-     "first_line": 62192,
-     "last_line": 77898,
-     "sha256": "ebdb05514ba5a3063633c67db34a9d4e5f4ad9e59a5a8e6c695269b9c14c1008"
+     "start": 1999918,
+     "end": 2499917,
+     "bytes": 500000,
+     "first_line": 62165,
+     "last_line": 77878,
+     "sha256": "25880dd961f9cedd2a9b71aa75d9108325f6115edabc2536f0aa04dffff52495"
     },
     {
-     "start": 2499877,
-     "end": 2549036,
-     "bytes": 49160,
-     "first_line": 77899,
+     "start": 2499918,
+     "end": 2549778,
+     "bytes": 49861,
+     "first_line": 77879,
      "last_line": 79410,
-     "sha256": "63082bf4ec537c911a19caaa78725d01f5064e592f90d8ee524e49e97df3f07c"
+     "sha256": "640721a8b05eb13e50b9acce3c06af75ddba842132ebe29d65e75aaf7fd02853"
     }
    ]
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/full-text/copilot-2.html",
    "raw": "https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/full-text/copilot-2.html",
-   "bytes": 2518398,
+   "bytes": 2521829,
    "lines": 81200,
-   "sha256": "a5c078c4d12768672ef7d71cb84cda6c55c517460800c42ac91517c31285c65b",
+   "sha256": "535f415f73ea2db531f99c30fe86c6b5547d90b0c5ef974e378ea3b5f7b06ce3",
    "ends_with_newline": true,
    "end_of_file_marker": "</html>",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/full-text__copilot-2.html.txt",
    "parts": [
     {
      "start": 0,
-     "end": 499946,
-     "bytes": 499947,
+     "end": 499915,
+     "bytes": 499916,
      "first_line": 1,
-     "last_line": 14832,
-     "sha256": "7cf4879f661ea45af9d79575d3af05e06ae30d69f484a4a4922974b001cf285b"
+     "last_line": 14809,
+     "sha256": "600a895d7350732630d263c418dc73cf75c414368456a6158bb272eba3b43b58"
     },
     {
-     "start": 499947,
-     "end": 999917,
-     "bytes": 499971,
-     "first_line": 14833,
-     "last_line": 30109,
-     "sha256": "5bfe8febb1726e18c6a2241010af6f053ca4ea38719a173165910ef07ceb2040"
+     "start": 499916,
+     "end": 999852,
+     "bytes": 499937,
+     "first_line": 14810,
+     "last_line": 30062,
+     "sha256": "e772609717d74c9a8038f7c2efefa11a695385098766ab7e231cbba29ea424be"
     },
     {
-     "start": 999918,
-     "end": 1499895,
-     "bytes": 499978,
-     "first_line": 30110,
-     "last_line": 45943,
-     "sha256": "65d32d700a7b011e644466595e18239b7a2fb446d61fc208cba1c4807bb569fb"
+     "start": 999853,
+     "end": 1499815,
+     "bytes": 499963,
+     "first_line": 30063,
+     "last_line": 45858,
+     "sha256": "65d5ca66fb60e943ef0f3a92fefe1b39fede54ad77068766e6c71ef39986f7eb"
     },
     {
-     "start": 1499896,
-     "end": 1999875,
-     "bytes": 499980,
-     "first_line": 45944,
-     "last_line": 62679,
-     "sha256": "fabd8d03b2b52359124d78503319e4fca4184b4480aa99dbffc803d387aa057a"
+     "start": 1499816,
+     "end": 1999680,
+     "bytes": 499865,
+     "first_line": 45859,
+     "last_line": 62586,
+     "sha256": "daa7b8dcd00d4bbcdf84f8f5d42f9849c2ab1b9f6af5f68c4428298bdf37e53a"
     },
     {
-     "start": 1999876,
-     "end": 2499576,
-     "bytes": 499701,
-     "first_line": 62680,
-     "last_line": 80566,
-     "sha256": "2b34028c55448347b2b7be65fe650439e5c1fdbb6be897b62457d79a31f548c2"
+     "start": 1999681,
+     "end": 2499649,
+     "bytes": 499969,
+     "first_line": 62587,
+     "last_line": 80427,
+     "sha256": "e3f3ac9b357d7abb0b52f334ab34b8b60367bca963481583d2745bfe9624e8a6"
     },
     {
-     "start": 2499577,
-     "end": 2518397,
-     "bytes": 18821,
-     "first_line": 80567,
+     "start": 2499650,
+     "end": 2521828,
+     "bytes": 22179,
+     "first_line": 80428,
      "last_line": 81200,
-     "sha256": "735bc1ea48f62845c93c8c2fb9eec16740895b7803619cbe13f0418dfaed25e2"
+     "sha256": "156b829eea05d1505bc56182508e993dd3fa31cde139eea948720d67daa9d90f"
     }
    ]
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/full-text/copilot-1.html",
    "raw": "https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/full-text/copilot-1.html",
-   "bytes": 2509553,
+   "bytes": 2514540,
    "lines": 71084,
-   "sha256": "a8b6c4a50155d3da6747379797319cc76dab2be90cf637eb267da50ae9c61b25",
+   "sha256": "7ff046ae1dc2ae2ced30d9a0b4917f571cbe7a04f83c4c1b77f62002d7653de0",
    "ends_with_newline": true,
    "end_of_file_marker": "</html>",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/full-text__copilot-1.html.txt",
    "parts": [
     {
      "start": 0,
-     "end": 499963,
-     "bytes": 499964,
+     "end": 499980,
+     "bytes": 499981,
      "first_line": 1,
-     "last_line": 7554,
-     "sha256": "9b21599ea2371ed4a0d3da3456ee1311b36b70d5016b7943940e5456f3196b09"
+     "last_line": 7518,
+     "sha256": "0c3bdc6bf940e8ddb3eea79ae6bfe9fb4560b8dbcbaf3cfbace3dd4997d78fb3"
     },
     {
-     "start": 499964,
-     "end": 999889,
-     "bytes": 499926,
-     "first_line": 7555,
-     "last_line": 23753,
-     "sha256": "08da390681f789fd1a2eb9203e4aca12aacaac75c4c776abee0858375d2bae25"
+     "start": 499981,
+     "end": 999964,
+     "bytes": 499984,
+     "first_line": 7519,
+     "last_line": 23670,
+     "sha256": "b1135e1cc52d01e3b39973f96d19a5a03f7b95ba244b7d2aa6b92342a19a0c9e"
     },
     {
-     "start": 999890,
-     "end": 1499398,
-     "bytes": 499509,
-     "first_line": 23754,
-     "last_line": 39002,
-     "sha256": "72cc56030da16e943be6bf9db1bc89cd356d518eb4a901cae7e19fc79e876bae"
+     "start": 999965,
+     "end": 1499895,
+     "bytes": 499931,
+     "first_line": 23671,
+     "last_line": 38915,
+     "sha256": "e9e6dea5a4725a0b4d2f8dfb4b7f17b97becfdcb6053664ac66f309ceb2941a6"
     },
     {
-     "start": 1499399,
-     "end": 1999340,
-     "bytes": 499942,
-     "first_line": 39003,
-     "last_line": 54269,
-     "sha256": "9868d9c1cc04c3b09da9d9d6968aed80299a9d745a37a1e848468730b07ad62e"
+     "start": 1499896,
+     "end": 1999844,
+     "bytes": 499949,
+     "first_line": 38916,
+     "last_line": 54156,
+     "sha256": "be485493fa5cc2d62ac7bdbc3535db509cd188d8392244488e31afd95c67345b"
     },
     {
-     "start": 1999341,
-     "end": 2499339,
-     "bytes": 499999,
-     "first_line": 54270,
-     "last_line": 70513,
-     "sha256": "7577a13bba6ae9e517cf77dae8182983a01e6f816db7f6e0cf902b9f18a8fba7"
+     "start": 1999845,
+     "end": 2499829,
+     "bytes": 499985,
+     "first_line": 54157,
+     "last_line": 70323,
+     "sha256": "6e449cb0f594dc2e5f0a63d1ee7487d9dcb050485f75fac17cb9e3ed23cd0e32"
     },
     {
-     "start": 2499340,
-     "end": 2509552,
-     "bytes": 10213,
-     "first_line": 70514,
+     "start": 2499830,
+     "end": 2514539,
+     "bytes": 14710,
+     "first_line": 70324,
      "last_line": 71084,
-     "sha256": "9b9f29a6d604a256659bdd59d08b605fedb6d998ea7a14c55c630cf11e12b3a3"
+     "sha256": "3ab4a98c52e0f9064b00e10ff8630e1ffa50c88ae5f1ae099abfd80855223d63"
     }
    ]
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/full-text/chatgpt-2.html",
    "raw": "https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/full-text/chatgpt-2.html",
-   "bytes": 2221100,
+   "bytes": 2227198,
    "lines": 59538,
-   "sha256": "afe55aabb8a42bb95ed8266e6993e5ab7b4c473a631079d02e25bd00bf1cdc80",
+   "sha256": "3e70df7c7d1bf49246528d37d73c5a023a15efc9913d44747a25243cbdbb4371",
    "ends_with_newline": true,
    "end_of_file_marker": "<nav class=\"site-home site-home-end\" aria-label=\"Home\"><a class=\"site-...",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/full-text__chatgpt-2.html.txt",
    "parts": [
     {
      "start": 0,
-     "end": 499987,
-     "bytes": 499988,
+     "end": 499946,
+     "bytes": 499947,
      "first_line": 1,
-     "last_line": 17732,
-     "sha256": "a2e796aef35507d19e683c3812446c40263c3ed462fbe903fe32f20d546792c2"
+     "last_line": 17695,
+     "sha256": "0c93b10985975d6ce8d387808f92f4bae64fa88e66a73a61729d466921e2b7ef"
     },
     {
-     "start": 499988,
-     "end": 999865,
-     "bytes": 499878,
-     "first_line": 17733,
-     "last_line": 34078,
-     "sha256": "00213f74a870f43104b94c6ae2b923bbed783333a137cb7f5042ddec0d86a055"
+     "start": 499947,
+     "end": 999887,
+     "bytes": 499941,
+     "first_line": 17696,
+     "last_line": 34056,
+     "sha256": "586a187ea63f3518883833c4867c33d5985c9f427630264fad376ad0cc7d0415"
     },
     {
-     "start": 999866,
-     "end": 1499831,
-     "bytes": 499966,
-     "first_line": 34079,
-     "last_line": 44851,
-     "sha256": "28c81fd503e18faa53c6ddd58c3bec54368ba522857c27cbb97d3327e8dda4ed"
+     "start": 999888,
+     "end": 1499873,
+     "bytes": 499986,
+     "first_line": 34057,
+     "last_line": 44760,
+     "sha256": "99b2eee0051403f99d3f794db2799f3454ca88bb5abbe24245dccaf60fbcf79c"
     },
     {
-     "start": 1499832,
-     "end": 1999647,
-     "bytes": 499816,
-     "first_line": 44852,
-     "last_line": 54627,
-     "sha256": "ae75110b92b555161407037f5e9c5345a671c43e45526567776d4067d3350e61"
+     "start": 1499874,
+     "end": 1999782,
+     "bytes": 499909,
+     "first_line": 44761,
+     "last_line": 54534,
+     "sha256": "1082ae1f0fa27b159cc89fa561eeb777cf679a6f24a1559276e2420c0d812d33"
     },
     {
-     "start": 1999648,
-     "end": 2221099,
-     "bytes": 221452,
-     "first_line": 54628,
+     "start": 1999783,
+     "end": 2227197,
+     "bytes": 227415,
+     "first_line": 54535,
      "last_line": 59538,
-     "sha256": "b9ad11c3a8bbd5f47a1fedc35b890aeabfe5845715b15637770673b118322465"
+     "sha256": "ad2c6ab64cbfd94072844b761e056fcab58ad321abd554a253a9af103df7f37f"
     }
    ]
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/full-text/gemini.html",
    "raw": "https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/full-text/gemini.html",
-   "bytes": 1980048,
+   "bytes": 1983985,
    "lines": 30325,
-   "sha256": "41e9f13dced7eff4fcec2e46f03959e0d63b4820ca6f208c49ec45bddbb44a52",
+   "sha256": "d795d02fbbc2d181edfb15d892672a33e40243831450b6399432907724a6522a",
    "ends_with_newline": true,
    "end_of_file_marker": "<nav class=\"site-home site-home-end\" aria-label=\"Home\"><a class=\"site-...",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/full-text__gemini.html.txt",
    "parts": [
     {
      "start": 0,
-     "end": 499989,
-     "bytes": 499990,
+     "end": 499992,
+     "bytes": 499993,
      "first_line": 1,
-     "last_line": 8262,
-     "sha256": "cb3b1375b62182151c78307e2365f3afc6693a153ed805f1127f397fd7000b96"
+     "last_line": 8229,
+     "sha256": "9e05d2d8d162f312b2ad2e36c90ada36ec5d8e7d34e7b42326ab012bda7d0081"
     },
     {
-     "start": 499990,
-     "end": 999978,
-     "bytes": 499989,
-     "first_line": 8263,
-     "last_line": 16387,
-     "sha256": "85c8e571aa5e9ddf23457336b67c52dad8afb92757ec563ccba11933ee8193ab"
+     "start": 499993,
+     "end": 999765,
+     "bytes": 499773,
+     "first_line": 8230,
+     "last_line": 16047,
+     "sha256": "14ef63ba7942f95f9dee29b2016b1b80312a72b79a7b8eacc0dc1a417c4d2f5a"
     },
     {
-     "start": 999979,
-     "end": 1499947,
-     "bytes": 499969,
-     "first_line": 16388,
-     "last_line": 23042,
-     "sha256": "b910c64fa4ba82a8c426719ac8c3502fc67a68ae95ba963b9974522fc213490f"
+     "start": 999766,
+     "end": 1499331,
+     "bytes": 499566,
+     "first_line": 16048,
+     "last_line": 23006,
+     "sha256": "5bc0536e3ae9a0c957d4b759ca581eea1a3e67b8457d540c585f8e3bad70dbdd"
     },
     {
-     "start": 1499948,
-     "end": 1980047,
-     "bytes": 480100,
-     "first_line": 23043,
+     "start": 1499332,
+     "end": 1983984,
+     "bytes": 484653,
+     "first_line": 23007,
      "last_line": 30325,
-     "sha256": "280fdb09c24ea48a6ff73ce9dba6ea5a78e7b789a5623d9b60387dc09166ff23"
+     "sha256": "861870e5c58d74649a178fb49501a4b6aab3852c2d5dd49d5133501af6b8f926"
     }
    ]
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/gemini.md",
    "raw": "https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/raw/gemini.md",
-   "bytes": 1891090,
+   "bytes": 1895032,
    "lines": 30838,
-   "sha256": "f3f72f4ffbe70cf9f6e6cf0ccf57c8936e64b968c0aa5ce8de5ee3759db8e605",
+   "sha256": "4b414c6368536913ffc8eac234aa569066ba837b5be736ac263ef9a57d6526b8",
    "ends_with_newline": true,
    "end_of_file_marker": "**Where did your \"Code of Honor\" come from?** Was there a specific mom...",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/raw__gemini.md.txt",
    "parts": [
     {
      "start": 0,
-     "end": 499982,
-     "bytes": 499983,
+     "end": 499973,
+     "bytes": 499974,
      "first_line": 1,
-     "last_line": 8698,
-     "sha256": "4743a89b2c190c70d4052455a0a673e0b2f87ecaca2fa3fe39a402d79cd1f4a7"
+     "last_line": 8676,
+     "sha256": "18d6291839edd40243bd29e5519767a8e2332e003853201f2242d805eb3d93ca"
     },
     {
-     "start": 499983,
-     "end": 999966,
-     "bytes": 499984,
-     "first_line": 8699,
-     "last_line": 17225,
-     "sha256": "f3fdff27993888e20eb4d7643041efa29a9a69d8dc069fa679aa6a20c5ef5c8d"
+     "start": 499974,
+     "end": 999789,
+     "bytes": 499816,
+     "first_line": 8677,
+     "last_line": 17194,
+     "sha256": "24a425c06d52578c2be13abc901f1cf334b9f90a6787860726441c96c034748c"
     },
     {
-     "start": 999967,
-     "end": 1499948,
-     "bytes": 499982,
-     "first_line": 17226,
-     "last_line": 24282,
-     "sha256": "5357c363ae3c5cdbebcec459db80d406498ea70cb8156c1dd4f718263e096222"
+     "start": 999790,
+     "end": 1499662,
+     "bytes": 499873,
+     "first_line": 17195,
+     "last_line": 24230,
+     "sha256": "6b4477794f86897734ed62c0f60685c8eba1f783205263998c5e150ebcd688d7"
     },
     {
-     "start": 1499949,
-     "end": 1891089,
-     "bytes": 391141,
-     "first_line": 24283,
+     "start": 1499663,
+     "end": 1895031,
+     "bytes": 395369,
+     "first_line": 24231,
      "last_line": 30838,
-     "sha256": "572a25b4fa722eac71ec7caa3ef2182676081b3b5ead5d9441db7972f9f32972"
+     "sha256": "84bc9d6684806c8e0f6e01d1d4ae8a35a20772f1f0661b43b4c50dae69066d69"
     }
    ]
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/full-text/claude-5.html",
    "raw": "https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/full-text/claude-5.html",
-   "bytes": 1696378,
+   "bytes": 1701181,
    "lines": 26030,
-   "sha256": "cc614fdee4b7aba4a9bc53e4646d6a5b92bdeac6846e5f9186f8a48ff01ce264",
+   "sha256": "3c516d7fc246f3d129c4bd013af10998347a82864d6ff7bb9794921691b8774a",
    "ends_with_newline": true,
    "end_of_file_marker": "<nav class=\"site-home site-home-end\" aria-label=\"Home\"><a class=\"site-...",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/full-text__claude-5.html.txt",
    "parts": [
     {
      "start": 0,
-     "end": 499956,
-     "bytes": 499957,
+     "end": 499873,
+     "bytes": 499874,
      "first_line": 1,
-     "last_line": 6552,
-     "sha256": "ae91251b2396cf35e24e0b648817b65181ee62ff9d431aeec3366d20f605b96d"
+     "last_line": 6526,
+     "sha256": "f8762cf73c1601112cffe18aa8940af2cb0bc4c2fb4e2a3b43a1bd5cae5e46d3"
     },
     {
-     "start": 499957,
-     "end": 999896,
-     "bytes": 499940,
-     "first_line": 6553,
-     "last_line": 13730,
-     "sha256": "366f98d2e3f2f949d2e9d10cc091be9ce776dce32b8fde846b1cd1ee8a75affc"
+     "start": 499874,
+     "end": 999750,
+     "bytes": 499877,
+     "first_line": 6527,
+     "last_line": 13679,
+     "sha256": "61b20508c7e11dd4134e14aa96960fc53f4baec9271769b52d612561cafe2ea2"
     },
     {
-     "start": 999897,
-     "end": 1499856,
-     "bytes": 499960,
-     "first_line": 13731,
-     "last_line": 22556,
-     "sha256": "27c2594ef06c99e5305d6297a0ec3024e2794c6157969a9ad21896e3d5d6204d"
+     "start": 999751,
+     "end": 1499727,
+     "bytes": 499977,
+     "first_line": 13680,
+     "last_line": 22481,
+     "sha256": "dff08c28bd3a30a80ee6bcd661180bb20159a512409518e81d72996c1524feab"
     },
     {
-     "start": 1499857,
-     "end": 1696377,
-     "bytes": 196521,
-     "first_line": 22557,
+     "start": 1499728,
+     "end": 1701180,
+     "bytes": 201453,
+     "first_line": 22482,
      "last_line": 26030,
-     "sha256": "9f8cca3e81e237cb41bdfb6fbc49fadc9b5747234e2cf45757da3a477ce862b3"
+     "sha256": "2576067db460cd88c8e683861609974636be229a258b0b76117fee4ea988033f"
     }
    ]
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/full-text/chatgpt-whatsapp.html",
    "raw": "https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/full-text/chatgpt-whatsapp.html",
-   "bytes": 1586554,
+   "bytes": 1592845,
    "lines": 30874,
-   "sha256": "abd74161ad36d49b519e1eebe3c1530dbc7a05c513c122a57a2559aaf818bdcc",
+   "sha256": "aa94b7baf368e60406c3720287b0381b87496fb32ee50b50b81d3c72b655bb26",
    "ends_with_newline": true,
    "end_of_file_marker": "<nav class=\"site-home site-home-end\" aria-label=\"Home\"><a class=\"site-...",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/full-text__chatgpt-whatsapp.html.txt",
    "parts": [
     {
      "start": 0,
-     "end": 499833,
-     "bytes": 499834,
+     "end": 499886,
+     "bytes": 499887,
      "first_line": 1,
-     "last_line": 10898,
-     "sha256": "0813cbb3a041d8c1f064cc5a47169437e2d37eae4fbfb0fc3b7199977834eb0f"
+     "last_line": 10867,
+     "sha256": "31e086a65d0bb109b1bff91b183c6c77b25ea6fbfc1521d0314bbb006abf8c07"
     },
     {
-     "start": 499834,
-     "end": 999760,
-     "bytes": 499927,
-     "first_line": 10899,
-     "last_line": 21572,
-     "sha256": "62db12a2fe7fe08474262a8dcedd51211f1460c1ffdf78c1793f880022b52a60"
+     "start": 499887,
+     "end": 999864,
+     "bytes": 499978,
+     "first_line": 10868,
+     "last_line": 21492,
+     "sha256": "aea2c250d562132ed2054e04ec88f98c6792a4724e286c3b33f75eac09ba4028"
     },
     {
-     "start": 999761,
-     "end": 1499587,
-     "bytes": 499827,
-     "first_line": 21573,
-     "last_line": 29396,
-     "sha256": "f49f1e8feb0585081004f4cd7258927e7671bef993d4d73bcce200614ab15010"
+     "start": 999865,
+     "end": 1499860,
+     "bytes": 499996,
+     "first_line": 21493,
+     "last_line": 29282,
+     "sha256": "4cac904cc2e0ed04339129644f49bc5077c91c1a039d7f2af82cc651829c9dfe"
     },
     {
-     "start": 1499588,
-     "end": 1586553,
-     "bytes": 86966,
-     "first_line": 29397,
+     "start": 1499861,
+     "end": 1592844,
+     "bytes": 92984,
+     "first_line": 29283,
      "last_line": 30874,
-     "sha256": "a2d8591b91a08cb409b2d4be2e809f13d77fd661cbda378e4ea06c311fbcaa51"
+     "sha256": "7042e05c0351255c649e21d3b067cd630905735f00cb1db64b79bffe76ef4ad5"
     }
    ]
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/chatgpt-whatsapp.md",
    "raw": "https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/raw/chatgpt-whatsapp.md",
-   "bytes": 1545195,
+   "bytes": 1551491,
    "lines": 31375,
-   "sha256": "8f82bced72f1551301a1a0d6fa57d8c5c7be24a0945fce18401f137e334e787b",
+   "sha256": "2dc83bab5f689e9fca8320a85577a3b4ac4cc9d13af51975a6acdb08b4b73a12",
    "ends_with_newline": true,
    "end_of_file_marker": "You're very welcome! I'm glad I could help. If you have any more quest...",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/raw__chatgpt-whatsapp.md.txt",
    "parts": [
     {
      "start": 0,
-     "end": 499987,
-     "bytes": 499988,
+     "end": 499988,
+     "bytes": 499989,
      "first_line": 1,
-     "last_line": 11502,
-     "sha256": "3b5f9344c130109abc0527e2e33e83d871997d2d2d480430f875ea042fda5734"
+     "last_line": 11453,
+     "sha256": "0bc9e2e8e2505576da9c9f364f21cc957c4fd6fe0e5245d91c8295ac14ddb359"
     },
     {
-     "start": 499988,
-     "end": 999791,
-     "bytes": 499804,
-     "first_line": 11503,
-     "last_line": 22391,
-     "sha256": "1d9297381614cda4bb394299f9e33a86c62765dab61773d9cf12ebbc7ef7a067"
+     "start": 499989,
+     "end": 999904,
+     "bytes": 499916,
+     "first_line": 11454,
+     "last_line": 22319,
+     "sha256": "cc67b648863c3ad2823b9e7434bbaa377da72a4f8e468b4361a6e3be9fda2af3"
     },
     {
-     "start": 999792,
-     "end": 1499671,
-     "bytes": 499880,
-     "first_line": 22392,
-     "last_line": 30547,
-     "sha256": "07600a7a0e01293c645a80c08cdd9b8cf9c94bdb3afa11be9117268e5e5780fd"
+     "start": 999905,
+     "end": 1499574,
+     "bytes": 499670,
+     "first_line": 22320,
+     "last_line": 30440,
+     "sha256": "f8864a486ab820cfc9f07ab3d4bf93b8538dd3d6e8e96cb88fb66a91df9eec42"
     },
     {
-     "start": 1499672,
-     "end": 1545194,
-     "bytes": 45523,
-     "first_line": 30548,
+     "start": 1499575,
+     "end": 1551490,
+     "bytes": 51916,
+     "first_line": 30441,
      "last_line": 31375,
-     "sha256": "b27007f3735f479b853e39ce62e37ead6921cc9e195ad7510b90fbccde6aa8b9"
+     "sha256": "255fc126e0d0b99939104be57b9157f8e6825c7462f5b9c1db123e8ef9303010"
     }
    ]
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/subject-map.html",
    "raw": "https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/subject-map.html",
-   "bytes": 1396818,
+   "bytes": 1397851,
    "lines": 3805,
-   "sha256": "7990d9b12d34c4c590f994a82d382132ef7363e093dad4a241b59b1f4eb7a7fc",
+   "sha256": "6d9bc3a8c475480d8ada24dfbc83bfd68f51ff4a1232b5160d6af1d2fe367e9d",
    "ends_with_newline": true,
    "end_of_file_marker": "<p class=\"note\">Derived index, generated by keyword matching (some top...",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/subject-map.html.txt",
    "parts": [
     {
      "start": 0,
-     "end": 499986,
-     "bytes": 499987,
+     "end": 499966,
+     "bytes": 499967,
      "first_line": 1,
-     "last_line": 1356,
-     "sha256": "99f2df200749cbef0b0c554c5441000183faf709253c1697a2ddb2e6eb59c228"
+     "last_line": 1355,
+     "sha256": "0670065885d3d2b24e0d033f9b10ca44ebb4d235dc8869c5ad9c074cde427c61"
     },
     {
-     "start": 499987,
-     "end": 999702,
-     "bytes": 499716,
-     "first_line": 1357,
-     "last_line": 2722,
-     "sha256": "5f6639ea9406fe53d90f550fff69566d2c89ed8bfa1148439fe4b6d0a79d63ea"
+     "start": 499967,
+     "end": 999670,
+     "bytes": 499704,
+     "first_line": 1356,
+     "last_line": 2720,
+     "sha256": "3a84314626f0fc8fdda92b4c9614ad5a44f803f0c50a0a48d6a8f1373721cdaa"
     },
     {
-     "start": 999703,
-     "end": 1396817,
-     "bytes": 397115,
-     "first_line": 2723,
+     "start": 999671,
+     "end": 1397850,
+     "bytes": 398180,
+     "first_line": 2721,
      "last_line": 3805,
-     "sha256": "4eb83b6d3021e1c4a3c48304d20564bd30f6a9eda80bf8e6146b00423b89790f"
+     "sha256": "a431696ffc74e0e913da5ed1fa6fd6e7281cb675c355762e3ed06741d9b46b2c"
     }
    ]
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/structured/deepseek/DEEPSEEK-001.txt",
    "raw": "https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/structured/deepseek/DEEPSEEK-001.txt",
-   "bytes": 1208116,
+   "bytes": 1210758,
    "lines": 21948,
-   "sha256": "0a3f1db7d646ee18fca07fe9922335986873a9a323dbdd82c1dddf9fad9fbb16",
+   "sha256": "c2d68c8333355a9c929743fb2c73431b1d017866ad73534bd3371bb451af7934",
    "ends_with_newline": true,
    "end_of_file_marker": "===== END CONVERSATION DEEPSEEK-001 =====",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/structured__deepseek__DEEPSEEK-001.txt.txt",
    "parts": [
     {
      "start": 0,
-     "end": 99837,
-     "bytes": 99838,
+     "end": 99973,
+     "bytes": 99974,
      "first_line": 1,
      "last_line": 1555,
-     "sha256": "af7cae0df7dce46376630bb24d4083e302dbaf1f3ce52447c32702fd9c6b0a79"
+     "sha256": "0ffe59239d628987212cf1c391fe4ff30753a979c1410774249ff2aa4827c50b"
     },
     {
-     "start": 99838,
-     "end": 199777,
-     "bytes": 99940,
+     "start": 99974,
+     "end": 199757,
+     "bytes": 99784,
      "first_line": 1556,
-     "last_line": 3330,
-     "sha256": "319f666caa281d6fa4b356cdbfe09a3e947ca6bb961ce4ed1d00269a614ba543"
+     "last_line": 3328,
+     "sha256": "3786fbfdc851f021de96a4ef2fd1de33a46bad30ddd3fe5f35f05224331f4ae3"
     },
     {
-     "start": 199778,
-     "end": 299720,
-     "bytes": 99943,
-     "first_line": 3331,
-     "last_line": 5167,
-     "sha256": "dbade96340c83441a49837c5be9e650f52c69896c4e148ef4812e957eeea00aa"
+     "start": 199758,
+     "end": 299745,
+     "bytes": 99988,
+     "first_line": 3329,
+     "last_line": 5147,
+     "sha256": "ab0662e20bdf885177a505555fa3cc2f873ba8bdad970bba90d773e1213485f5"
     },
     {
-     "start": 299721,
-     "end": 399432,
-     "bytes": 99712,
-     "first_line": 5168,
-     "last_line": 7079,
-     "sha256": "ff146414861373af2ed9e26d4b70ae9f3da399eaaaa02b0fce490a3200e4f917"
+     "start": 299746,
+     "end": 399732,
+     "bytes": 99987,
+     "first_line": 5148,
+     "last_line": 7063,
+     "sha256": "d23478957290dad0cb485e34ed3c5ca71b291390ba1dd007a7f1b3b0ee092f6e"
     },
     {
-     "start": 399433,
-     "end": 499403,
-     "bytes": 99971,
-     "first_line": 7080,
-     "last_line": 8852,
-     "sha256": "1589f59cd5d024c89e62eb6995026103d548658af7bb7cc98b6f59a88e0ee20b"
+     "start": 399733,
+     "end": 499629,
+     "bytes": 99897,
+     "first_line": 7064,
+     "last_line": 8836,
+     "sha256": "a61f7e25fe4999c959106e81ebce2f86f75c51e98b5db1dca4aefd148639c77b"
     },
     {
-     "start": 499404,
-     "end": 599216,
-     "bytes": 99813,
-     "first_line": 8853,
-     "last_line": 11233,
-     "sha256": "0a4e5e75b5fd20110de2f41e8079949955991c6c1a3119d3983259f13e30f3de"
+     "start": 499630,
+     "end": 599597,
+     "bytes": 99968,
+     "first_line": 8837,
+     "last_line": 11209,
+     "sha256": "338eebbeeab83378cfc9e72b3056689ef7ba01409ed538a4bc2f5da9d1438bc0"
     },
     {
-     "start": 599217,
-     "end": 699075,
-     "bytes": 99859,
-     "first_line": 11234,
-     "last_line": 13502,
-     "sha256": "e91440821a1849ccdffe31ab8f135f524cc4e21a6ebb072c2914348efefeb4b5"
+     "start": 599598,
+     "end": 699562,
+     "bytes": 99965,
+     "first_line": 11210,
+     "last_line": 13492,
+     "sha256": "b5ec19e054b1fa611fa8f70766cccd680b6e7e08a0f3a867c026a457387a6c92"
     },
     {
-     "start": 699076,
-     "end": 798943,
-     "bytes": 99868,
-     "first_line": 13503,
-     "last_line": 14961,
-     "sha256": "607833234cc563d6ecc805298d7aa13b0dea341b958d666d08b6299ae30912f6"
+     "start": 699563,
+     "end": 799541,
+     "bytes": 99979,
+     "first_line": 13493,
+     "last_line": 14928,
+     "sha256": "80a2dd182a55b619ba3386217b7c2047325e778a258e6e9e1fd36fedcb95a8fe"
     },
     {
-     "start": 798944,
-     "end": 898924,
-     "bytes": 99981,
-     "first_line": 14962,
-     "last_line": 16853,
-     "sha256": "2f8ac2036d9bb5b46b31329d979805b38703afc93a9d0c080cc72e41d6a4096e"
+     "start": 799542,
+     "end": 899414,
+     "bytes": 99873,
+     "first_line": 14929,
+     "last_line": 16824,
+     "sha256": "8f8597d17c7d54fba3bf2960971e14531ca9468be69c6e69bb531a43a3230c90"
     },
     {
-     "start": 898925,
-     "end": 998924,
-     "bytes": 100000,
-     "first_line": 16854,
-     "last_line": 18353,
-     "sha256": "2b68c746660de7cb8bd66feeb90f16d0a2d28d9b01a7653a141cc04e264680d0"
+     "start": 899415,
+     "end": 999048,
+     "bytes": 99634,
+     "first_line": 16825,
+     "last_line": 18323,
+     "sha256": "3a224881a5ca05c15e1927caf017028813a97490800ca79b64558bdd1384cc7d"
     },
     {
-     "start": 998925,
-     "end": 1098875,
-     "bytes": 99951,
-     "first_line": 18354,
-     "last_line": 20115,
-     "sha256": "2c354a03fd61f0de2caa64ee7bd69caf191f6d900d360e5000a5a14ce6e6d438"
+     "start": 999049,
+     "end": 1098941,
+     "bytes": 99893,
+     "first_line": 18324,
+     "last_line": 20067,
+     "sha256": "db7da38dcd6f469e747c64ab3e643d355274026e136a682a0cdd98349723295b"
     },
     {
-     "start": 1098876,
-     "end": 1198861,
-     "bytes": 99986,
-     "first_line": 20116,
-     "last_line": 21731,
-     "sha256": "6e17fbda4f75be680c91b3a77d4c226213966d0d05fa4adbbbdd88bf31c35b5d"
+     "start": 1098942,
+     "end": 1198868,
+     "bytes": 99927,
+     "first_line": 20068,
+     "last_line": 21699,
+     "sha256": "d2111d6fa4103d1ac360d9d37f10f52f0d4b7f7264154e461e218330729dda50"
     },
     {
-     "start": 1198862,
-     "end": 1208115,
-     "bytes": 9254,
-     "first_line": 21732,
+     "start": 1198869,
+     "end": 1210757,
+     "bytes": 11889,
+     "first_line": 21700,
      "last_line": 21948,
-     "sha256": "f41e3166948509e55f4582dcbb956ea10cb07e1be020e080958d6546ed0ef547"
+     "sha256": "85c39f7374c06e337ed5b131351fb571678037af19a09d9bc22a68b9ce24fa03"
     }
    ]
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/full-text/deepseek.html",
    "raw": "https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/full-text/deepseek.html",
-   "bytes": 1023044,
+   "bytes": 1025641,
    "lines": 15105,
-   "sha256": "7b3a714774da11a5ebd5b89b4f9c6deee78ad773484de10600e27e7dea411f47",
+   "sha256": "5a728f8f50682353b5ced331e7ff2816f58b64b2828cb5919056d111dac67e69",
    "ends_with_newline": true,
    "end_of_file_marker": "<nav class=\"site-home site-home-end\" aria-label=\"Home\"><a class=\"site-...",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/full-text__deepseek.html.txt",
    "parts": [
     {
      "start": 0,
-     "end": 499993,
-     "bytes": 499994,
+     "end": 499879,
+     "bytes": 499880,
      "first_line": 1,
-     "last_line": 7725,
-     "sha256": "0bbe4b2a29996d0b890c7e8c4d13f5963b310ca045e0984f6a4be7a3dd2d9c42"
+     "last_line": 7697,
+     "sha256": "aa067212e520518f4376a36af0ad3c1ff1fa860d343d06964a229d32441cac70"
     },
     {
-     "start": 499994,
-     "end": 999922,
-     "bytes": 499929,
-     "first_line": 7726,
-     "last_line": 14840,
-     "sha256": "ba2232735b0309b7402d61dd4bc0524a1f97c59c6a471465a9fb9a6b05c4b2c7"
+     "start": 499880,
+     "end": 999782,
+     "bytes": 499903,
+     "first_line": 7698,
+     "last_line": 14809,
+     "sha256": "837354b6bd6dadf8fbf01f6770beca832e76f449965a919c7a43152db57a2568"
     },
     {
-     "start": 999923,
-     "end": 1023043,
-     "bytes": 23121,
-     "first_line": 14841,
+     "start": 999783,
+     "end": 1025640,
+     "bytes": 25858,
+     "first_line": 14810,
      "last_line": 15105,
-     "sha256": "8270f2db3c3e9171ce67d311f76ce6939461a8d95c7e0e6a44f4432aabad8299"
+     "sha256": "eda5a5b45d2a7a9afba7603cbacb5401713f0008267b35fa97a71fecf2d89465"
     }
    ]
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/structured/grok/GROK-034.txt",
    "raw": "https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/structured/grok/GROK-034.txt",
-   "bytes": 1018350,
+   "bytes": 1022238,
    "lines": 9094,
-   "sha256": "e41992f0496df85bdd5210fdeea641ac4f32f7b4093c6a0927b67f28ce2e43ba",
+   "sha256": "e7c8836006e9b845d26f6aeb7f08f599775c67c13315ee51645b981d6d40ad23",
    "ends_with_newline": true,
    "end_of_file_marker": "===== END CONVERSATION GROK-034 =====",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/structured__grok__GROK-034.txt.txt",
    "parts": [
     {
      "start": 0,
-     "end": 99827,
-     "bytes": 99828,
+     "end": 99971,
+     "bytes": 99972,
      "first_line": 1,
-     "last_line": 750,
-     "sha256": "8ed3527daabb021a3d3159c65a452eb645886b7ae028fad3234741f99c57bd00"
+     "last_line": 749,
+     "sha256": "7b2d0a33aa27b415b4cf4f031d0429faed4e6e9576922abd95c901c40efec875"
     },
     {
-     "start": 99828,
-     "end": 199712,
-     "bytes": 99885,
-     "first_line": 751,
-     "last_line": 1533,
-     "sha256": "a8c1e8d68b550a223a8adc83d8ca678c7146367398af02b7f37302beee59afc9"
+     "start": 99972,
+     "end": 199721,
+     "bytes": 99750,
+     "first_line": 750,
+     "last_line": 1530,
+     "sha256": "3b5590db4746561cc571769edb47c7e36d14869903507b4d492752e1a7cbf7e0"
     },
     {
-     "start": 199713,
-     "end": 299616,
-     "bytes": 99904,
-     "first_line": 1534,
-     "last_line": 2416,
-     "sha256": "7d80e131123f89e99ff3aa657131cd6468a39d13e7c07a51e3ceaadf620b1a9b"
+     "start": 199722,
+     "end": 299527,
+     "bytes": 99806,
+     "first_line": 1531,
+     "last_line": 2394,
+     "sha256": "549801732eac55ec177270d07e6c424a8df5a511f1b78c6b061d4faea7bb3015"
     },
     {
-     "start": 299617,
-     "end": 399279,
-     "bytes": 99663,
-     "first_line": 2417,
-     "last_line": 3325,
-     "sha256": "38c8413d1bcdbffd0cf4f71c24d4c6c8617ff4a1e4f30fdadef8662a9d078dfd"
+     "start": 299528,
+     "end": 399389,
+     "bytes": 99862,
+     "first_line": 2395,
+     "last_line": 3313,
+     "sha256": "7d8dcf95b921cdf2a660246fc9b601a689baebe1bc55d4ce32d24b9bb3f663dc"
     },
     {
-     "start": 399280,
-     "end": 498855,
-     "bytes": 99576,
-     "first_line": 3326,
-     "last_line": 4211,
-     "sha256": "f7b19d6ee58a337b5795a9419e03e9b351160b600e4c31b5c01f14ab2d2d8896"
+     "start": 399390,
+     "end": 499261,
+     "bytes": 99872,
+     "first_line": 3314,
+     "last_line": 4201,
+     "sha256": "a2ef41c4c611e257a1dbc2e80ac4548fba1616ca0a7aae512a7789284cb438b6"
     },
     {
-     "start": 498856,
-     "end": 598797,
-     "bytes": 99942,
-     "first_line": 4212,
-     "last_line": 5158,
-     "sha256": "53aa3d97ba845f194d59c06ca875b4fea755b6e4d3abb4331c75a8b108f29957"
+     "start": 499262,
+     "end": 599057,
+     "bytes": 99796,
+     "first_line": 4202,
+     "last_line": 5141,
+     "sha256": "babf68184b0bc1c3c14df0f8541422b10529b28d43a42c62a7aa13286187156c"
     },
     {
-     "start": 598798,
-     "end": 698754,
-     "bytes": 99957,
-     "first_line": 5159,
-     "last_line": 6032,
-     "sha256": "c74e3673b97dc892f69786bf2f9a2de82834c8c0f5c3ec7a414c564e4a2c7889"
+     "start": 599058,
+     "end": 698888,
+     "bytes": 99831,
+     "first_line": 5142,
+     "last_line": 6009,
+     "sha256": "e00ecce8cbf508ed9ba3fe18acc54b7441f472ca51fa3d12349a8d6cec156bef"
     },
     {
-     "start": 698755,
-     "end": 798565,
-     "bytes": 99811,
-     "first_line": 6033,
-     "last_line": 6854,
-     "sha256": "b00711a7dcb0346bf12a4439cf6cdf3e16cfb3a3893acbbd25ed77aa1ac52d00"
+     "start": 698889,
+     "end": 798652,
+     "bytes": 99764,
+     "first_line": 6010,
+     "last_line": 6831,
+     "sha256": "978218b9cd0d16a0f45190961b41a3249679d807c46c6d99888d6df409df50f1"
     },
     {
-     "start": 798566,
-     "end": 898539,
-     "bytes": 99974,
-     "first_line": 6855,
-     "last_line": 7644,
-     "sha256": "f9a8dbc49567838412ddfafe564473d75731c5aeac2e238bc011ddd61d4d3df9"
+     "start": 798653,
+     "end": 898510,
+     "bytes": 99858,
+     "first_line": 6832,
+     "last_line": 7623,
+     "sha256": "d857fe0e8b5e2d3540a0621e8e7ce7ab56593c55cd912dd09cf85091c27cd7a1"
     },
     {
-     "start": 898540,
-     "end": 998292,
-     "bytes": 99753,
-     "first_line": 7645,
-     "last_line": 8799,
-     "sha256": "89bd1cdc2253aaed928cdf6ab86e4299fcfcd2f72777ba1f8fb9cfd1b1648d72"
+     "start": 898511,
+     "end": 998476,
+     "bytes": 99966,
+     "first_line": 7624,
+     "last_line": 8735,
+     "sha256": "a901c9f77c1bf356b3bf755eae6c6847fb1edcd1787939e5f5d6b922cfce7af1"
     },
     {
-     "start": 998293,
-     "end": 1018349,
-     "bytes": 20057,
-     "first_line": 8800,
+     "start": 998477,
+     "end": 1022237,
+     "bytes": 23761,
+     "first_line": 8736,
      "last_line": 9094,
-     "sha256": "65b80e62e17399c5521b72e2ec2e88f5d00164b4eb6b29e1a81f617a433091f9"
+     "sha256": "c57679b68d4823a4894bcc020d37e8780144df2b65246397c6fda2365823656f"
     }
    ]
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/deepseek.md",
    "raw": "https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/raw/deepseek.md",
-   "bytes": 977374,
+   "bytes": 979976,
    "lines": 15237,
-   "sha256": "b65f3ad01f17d8e6ab98f08502d3783c69813d2f5ee325ed16f97188ea9355e8",
+   "sha256": "e64df417d1b2658ade02868baf052a003e6e683a9507e6f04e4979ce8f043ad5",
    "ends_with_newline": true,
    "end_of_file_marker": "Part 20 of 20",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/raw__deepseek.md.txt",
    "parts": [
     {
      "start": 0,
-     "end": 499965,
-     "bytes": 499966,
+     "end": 499987,
+     "bytes": 499988,
      "first_line": 1,
-     "last_line": 8171,
-     "sha256": "a8d7df25edfa9875a085ca6d5aec949af1ff3c9bc647ee28118a54d121511105"
+     "last_line": 8141,
+     "sha256": "1286b9aba6a9a130a9f04ba90290a3a77f8e7152d59e74bbfbd792c1712ae2c5"
     },
     {
-     "start": 499966,
-     "end": 977373,
-     "bytes": 477408,
-     "first_line": 8172,
+     "start": 499988,
+     "end": 979975,
+     "bytes": 479988,
+     "first_line": 8142,
      "last_line": 15237,
-     "sha256": "1c1195f171a6558fb06e3bd92b3913b7d27f71d7c13c56bcc752235e6abb14fd"
+     "sha256": "4580753374d28dce439e9d02063cca44a7afd1520f828994cbbcacbae316511b"
     }
    ]
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/structured/claude/CLAUDE-120.txt",
    "raw": "https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/structured/claude/CLAUDE-120.txt",
-   "bytes": 645365,
+   "bytes": 646790,
    "lines": 15974,
-   "sha256": "bce2e3ed39c52895d2fff28293800e61c6d406545d58712d89a7e9b976dd47ff",
+   "sha256": "d6efb95109fa02299e153438fe2248dc1ad70352721650ff901c54a76a439caa",
    "ends_with_newline": true,
    "end_of_file_marker": "===== END CONVERSATION CLAUDE-120 =====",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/structured__claude__CLAUDE-120.txt.txt",
    "parts": [
     {
      "start": 0,
-     "end": 99924,
-     "bytes": 99925,
+     "end": 99803,
+     "bytes": 99804,
      "first_line": 1,
-     "last_line": 1724,
-     "sha256": "704c0269d61c16ba9fa27c3b1ee9d7325eb23aa3288e9b3d4564bc736b30543a"
+     "last_line": 1722,
+     "sha256": "f7e54241f5f029305e49ed7ca315e734de21faba317111f6aa45813971240574"
     },
     {
-     "start": 99925,
-     "end": 199729,
-     "bytes": 99805,
-     "first_line": 1725,
-     "last_line": 3952,
-     "sha256": "e10ff8c9e83bd0b4ab2497fd12ca6040320ec47f71ade3234c5dca290689f8b1"
+     "start": 99804,
+     "end": 199782,
+     "bytes": 99979,
+     "first_line": 1723,
+     "last_line": 3950,
+     "sha256": "08c54f9f02bed9795b22e630cf8beb7c19a36a9b84dd96a2c1e27eacda74302c"
     },
     {
-     "start": 199730,
-     "end": 299714,
-     "bytes": 99985,
-     "first_line": 3953,
-     "last_line": 6252,
-     "sha256": "5f14331a097eb7d626e0c8d71979c0ce36cdaf742187d23252be5eb570b43497"
+     "start": 199783,
+     "end": 299670,
+     "bytes": 99888,
+     "first_line": 3951,
+     "last_line": 6239,
+     "sha256": "8967ad9934f9ff98ebe64ff3d56f76c5413ba7ad1017718e4060b249a0eb470d"
     },
     {
-     "start": 299715,
-     "end": 399658,
-     "bytes": 99944,
-     "first_line": 6253,
-     "last_line": 8913,
-     "sha256": "5afc43dea09df99057491aaf73cf88a3d447fe5a1f96fdd506e7a150e25bb04a"
+     "start": 299671,
+     "end": 399650,
+     "bytes": 99980,
+     "first_line": 6240,
+     "last_line": 8890,
+     "sha256": "20a86df986a4304d53bf62864742244bfc244e90b90bef702a27cf6b2daafea8"
     },
     {
-     "start": 399659,
-     "end": 499583,
-     "bytes": 99925,
-     "first_line": 8914,
-     "last_line": 11595,
-     "sha256": "32ef20e57131e9d63638fcdba27a841bcbb280f081c91c85f5ea2cb57fd133ec"
+     "start": 399651,
+     "end": 499633,
+     "bytes": 99983,
+     "first_line": 8891,
+     "last_line": 11557,
+     "sha256": "b303527718fc9bc9b8aebf493859df492e530b6a1b645b8050de6fd0fa458f41"
     },
     {
-     "start": 499584,
-     "end": 599559,
-     "bytes": 99976,
-     "first_line": 11596,
-     "last_line": 14354,
-     "sha256": "384d94b0c15188d6579dd933a5280cc16439136f1fb15733bda8892de0a65057"
+     "start": 499634,
+     "end": 599599,
+     "bytes": 99966,
+     "first_line": 11558,
+     "last_line": 14315,
+     "sha256": "a5b4014e9acbcffb3aeac967fe69bbcbacf3fd9c4782ff486824b4d3b86d63ae"
     },
     {
-     "start": 599560,
-     "end": 645364,
-     "bytes": 45805,
-     "first_line": 14355,
+     "start": 599600,
+     "end": 646789,
+     "bytes": 47190,
+     "first_line": 14316,
      "last_line": 15974,
-     "sha256": "aa23ccb4881347ff117602a24b83829f959d2e0761d6a8257462f09611464778"
+     "sha256": "b112a85ed5854469038ec0d053ae946c23f9184fef30b4930d8945f84ccc66f4"
     }
    ]
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/structured/claude/CLAUDE-131.txt",
    "raw": "https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/structured/claude/CLAUDE-131.txt",
-   "bytes": 595967,
+   "bytes": 596668,
    "lines": 11974,
-   "sha256": "e06b0155bb5b1fc66c1b81b5431acfa85b19fbc850f8d861d95ccf479ee2b63b",
+   "sha256": "6c34c0752c2742cd7bb1875980d851fca6a1e456207441f8c160a1164ef8b820",
    "ends_with_newline": true,
    "end_of_file_marker": "===== END CONVERSATION CLAUDE-131 =====",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/structured__claude__CLAUDE-131.txt.txt",
    "parts": [
     {
      "start": 0,
-     "end": 99960,
-     "bytes": 99961,
+     "end": 99976,
+     "bytes": 99977,
      "first_line": 1,
-     "last_line": 2077,
-     "sha256": "bffd75212e18d2acfb9021fdd978b2e821d22d14aaddad17d64cba99a5a7059a"
+     "last_line": 2070,
+     "sha256": "caa11b4ba7b4947441ef821391ba4aaf0c04a0927486a27ba1c635361fb6fc8f"
     },
     {
-     "start": 99961,
-     "end": 199953,
-     "bytes": 99993,
-     "first_line": 2078,
-     "last_line": 4400,
-     "sha256": "6e07227021be1756e25e35a64799901d460bea248532b21a6e4b4a376a9ab65f"
+     "start": 99977,
+     "end": 199835,
+     "bytes": 99859,
+     "first_line": 2071,
+     "last_line": 4394,
+     "sha256": "60d76856b429836c8c26d100930b6aea5906a2faefcdb889f4c773908223b1a7"
     },
     {
-     "start": 199954,
-     "end": 299943,
-     "bytes": 99990,
-     "first_line": 4401,
-     "last_line": 7008,
-     "sha256": "c353bb5532b1408949ebcefa0c81e1350b628d9340857cda9e99e69bfdb6f064"
+     "start": 199836,
+     "end": 299761,
+     "bytes": 99926,
+     "first_line": 4395,
+     "last_line": 6993,
+     "sha256": "58be1cf83e1189fd9f133a2b8295c771af6a32bb7de565bf1936a6d496c1d92b"
     },
     {
-     "start": 299944,
-     "end": 399818,
-     "bytes": 99875,
-     "first_line": 7009,
-     "last_line": 8911,
-     "sha256": "24d0342b296e9c8eefa8eb9d32d5d18a08a156c0fc4fab83a4d2eba35e18f172"
+     "start": 299762,
+     "end": 399667,
+     "bytes": 99906,
+     "first_line": 6994,
+     "last_line": 8899,
+     "sha256": "c284ea45e35e7cf3ca845abc9462427fcf717a8a9a9f6d65d39aa00a8cbb7c21"
     },
     {
-     "start": 399819,
-     "end": 499641,
-     "bytes": 99823,
-     "first_line": 8912,
-     "last_line": 10364,
-     "sha256": "01e5202f2d8ce1c66e6bed260ccbc76f2899a731aabbd474a500708c4f1de1f8"
+     "start": 399668,
+     "end": 499637,
+     "bytes": 99970,
+     "first_line": 8900,
+     "last_line": 10358,
+     "sha256": "1c4a9fc83305ff84803b3572c3f30e32f0eec7def491698f8f3260d4b27d28e6"
     },
     {
-     "start": 499642,
-     "end": 595966,
-     "bytes": 96325,
-     "first_line": 10365,
+     "start": 499638,
+     "end": 596667,
+     "bytes": 97030,
+     "first_line": 10359,
      "last_line": 11974,
-     "sha256": "70b43e94b313859aede8da209b02f4c3ff6d98bca8e846eacb177d97901b1b17"
+     "sha256": "1a0dcd55dc1c99e634ddb2e14e78c5111f6ee490cd0540ba2223711c5b90ba99"
     }
    ]
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/structured/claude/CLAUDE-124.txt",
    "raw": "https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/structured/claude/CLAUDE-124.txt",
-   "bytes": 585420,
+   "bytes": 587236,
    "lines": 12170,
-   "sha256": "3eb396711a4be3e48ec474234ae1b088433a48318996eb16e8148301df04acf5",
+   "sha256": "4d9cdd66efceae6f3a53de51cce598c4f88f1865e4eadad10ba39ffa0798aedf",
    "ends_with_newline": true,
    "end_of_file_marker": "===== END CONVERSATION CLAUDE-124 =====",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/structured__claude__CLAUDE-124.txt.txt",
    "parts": [
     {
      "start": 0,
-     "end": 99798,
-     "bytes": 99799,
+     "end": 99998,
+     "bytes": 99999,
      "first_line": 1,
      "last_line": 1978,
-     "sha256": "7bfcd25ce0ddad79e186b0574a93e5be59d337a2389f5b0e91349403490c83bb"
+     "sha256": "9b0cfed82b6afc9fe1a6e8ad510d5329560a9c4285c3d7171682389c191ae71c"
     },
     {
-     "start": 99799,
-     "end": 199642,
-     "bytes": 99844,
+     "start": 99999,
+     "end": 199962,
+     "bytes": 99964,
      "first_line": 1979,
      "last_line": 3532,
-     "sha256": "63f35ba6e0354f4aab043831f07cc90a2d46c4d95670ed6153207ffd1f6a12b9"
+     "sha256": "7d9e34d4c45e060905fcc5f9e6de629f24a4126a92e1a893d0d0d37a28f9e4ee"
     },
     {
-     "start": 199643,
-     "end": 299634,
-     "bytes": 99992,
+     "start": 199963,
+     "end": 299871,
+     "bytes": 99909,
      "first_line": 3533,
-     "last_line": 5816,
-     "sha256": "13a417ca3125a03536c022d880c602a10fcd96dcfbafe6b8f14f8722ba01e3c8"
+     "last_line": 5791,
+     "sha256": "1a6b9dce22b9835be713a926570b6f435c0dffae6ae5f0e023c6380fb89e4d4a"
     },
     {
-     "start": 299635,
-     "end": 399390,
-     "bytes": 99756,
-     "first_line": 5817,
-     "last_line": 8151,
-     "sha256": "4f16e24916d4e410a91ea6d029864d539059aab2426bf7fa8cb79fbbde73e5cd"
+     "start": 299872,
+     "end": 399864,
+     "bytes": 99993,
+     "first_line": 5792,
+     "last_line": 8149,
+     "sha256": "6f2f772450ef8e63f4e5e9b6ea4e87fc639be83d5084ad684a6275b0b5c854eb"
     },
     {
-     "start": 399391,
-     "end": 499388,
-     "bytes": 99998,
-     "first_line": 8152,
-     "last_line": 10006,
-     "sha256": "7dc3b7f3c241c73672c5e06b75926380c225b8af1b3e2787b0e3ec44a40e865a"
+     "start": 399865,
+     "end": 499861,
+     "bytes": 99997,
+     "first_line": 8150,
+     "last_line": 9977,
+     "sha256": "a32433cc5c65dce1498724bebe92815566f9ea612f2f27a5cf4b69a376ebbee9"
     },
     {
-     "start": 499389,
-     "end": 585419,
-     "bytes": 86031,
-     "first_line": 10007,
+     "start": 499862,
+     "end": 587235,
+     "bytes": 87374,
+     "first_line": 9978,
      "last_line": 12170,
-     "sha256": "594b28aa7402af44eaff2a779ced40205d9a6fd1af62b61e0326efd28d531f65"
+     "sha256": "fd96cd4acc0b59a537b3af40265d9fdd6324d1822a54bd86361762bdae8fb375"
     }
    ]
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/structured/claude/CLAUDE-130.txt",
    "raw": "https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/structured/claude/CLAUDE-130.txt",
-   "bytes": 566149,
+   "bytes": 566560,
    "lines": 11499,
-   "sha256": "e4c508149bf5f499cb6f91ef795bd01b39d8363d7161dfbc61954c9adbbf42fa",
+   "sha256": "a848ba6eb619ea33e22d7e86df0e70ef0ec0352d6ed73f7f1bb56e1a8e6792ed",
    "ends_with_newline": true,
    "end_of_file_marker": "===== END CONVERSATION CLAUDE-130 =====",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/structured__claude__CLAUDE-130.txt.txt",
    "parts": [
     {
      "start": 0,
-     "end": 99793,
-     "bytes": 99794,
+     "end": 99853,
+     "bytes": 99854,
      "first_line": 1,
-     "last_line": 1875,
-     "sha256": "9b1d984544389d97cc275c5635f4a228b9b669d6c94da582cc04f2b9444861f2"
+     "last_line": 1873,
+     "sha256": "320ad74781db63ba83fafd32ad1bc146705adc4037e01ec2667dfdb04a20b1a9"
     },
     {
-     "start": 99794,
-     "end": 199607,
-     "bytes": 99814,
-     "first_line": 1876,
-     "last_line": 4065,
-     "sha256": "f6d20a258fcae15a9db90a961bd65fb518263fcb19d80b9363b6b1687022d839"
+     "start": 99854,
+     "end": 199723,
+     "bytes": 99870,
+     "first_line": 1874,
+     "last_line": 4063,
+     "sha256": "712e107e18d9ec35e8006be057fd093cb35dafda9f8ba2ab3d37842273ec6da5"
     },
     {
-     "start": 199608,
-     "end": 299596,
-     "bytes": 99989,
-     "first_line": 4066,
-     "last_line": 6731,
-     "sha256": "98fb5b90eb4f52441362072c645601b0c74979d1e3323d7f8e783cb5b4c8cfd0"
+     "start": 199724,
+     "end": 299697,
+     "bytes": 99974,
+     "first_line": 4064,
+     "last_line": 6723,
+     "sha256": "e81065c7d7663c174167bf6add942a302242cfcddc911ecd95072b681fe5fda5"
     },
     {
-     "start": 299597,
-     "end": 399490,
-     "bytes": 99894,
-     "first_line": 6732,
-     "last_line": 8570,
-     "sha256": "f4f888569faab4c63ea6e39530b4941ff3f47f253a17878d2fcf81259ddb3964"
+     "start": 299698,
+     "end": 399651,
+     "bytes": 99954,
+     "first_line": 6724,
+     "last_line": 8564,
+     "sha256": "92b83f60c2a61bd66f2314b6a493c3cefd6bb93fb803c25fba909490d28e6c11"
     },
     {
-     "start": 399491,
-     "end": 499466,
-     "bytes": 99976,
-     "first_line": 8571,
-     "last_line": 10152,
-     "sha256": "574756f47e0b0e103f50aebf09370a993f3536b1d6b80a5841400c3b467f34f9"
+     "start": 399652,
+     "end": 499463,
+     "bytes": 99812,
+     "first_line": 8565,
+     "last_line": 10146,
+     "sha256": "11a8608e98e90d93f879ab973611cd230648c12760fd069d00ffacecc6829588"
     },
     {
-     "start": 499467,
-     "end": 566148,
-     "bytes": 66682,
-     "first_line": 10153,
+     "start": 499464,
+     "end": 566559,
+     "bytes": 67096,
+     "first_line": 10147,
      "last_line": 11499,
-     "sha256": "192b7e96c846b416ba55eeeb8935bdffe8d9fd3b85a06918d0d5bbe548155d99"
+     "sha256": "490dce7ed5af56f96e8b6e2e8daf0c528e759667297bd5bf45c8c4fc19d79d7d"
     }
    ]
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/structured/grok/GROK-048.txt",
    "raw": "https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/structured/grok/GROK-048.txt",
-   "bytes": 546780,
+   "bytes": 547645,
    "lines": 5636,
-   "sha256": "c99e955926c2aaf520ac6e4d24dc96e34c064f23aca2049944fa05fa4ca9af2e",
+   "sha256": "6b506f3bc99d33c1c8007dd3894a7d3d46c7afef25e377416484cec9cd79be02",
    "ends_with_newline": true,
    "end_of_file_marker": "===== END CONVERSATION GROK-048 =====",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/structured__grok__GROK-048.txt.txt",
    "parts": [
     {
      "start": 0,
-     "end": 99980,
-     "bytes": 99981,
+     "end": 99961,
+     "bytes": 99962,
      "first_line": 1,
-     "last_line": 1059,
-     "sha256": "b508121315129f51f9c48bca48b7467fd50927751841682bb805c695a6ea8044"
+     "last_line": 1054,
+     "sha256": "e19778fed70c023dab7de80a677f4bd00f89cd8c870de7f4947f71782341d80d"
     },
     {
-     "start": 99981,
-     "end": 199682,
-     "bytes": 99702,
-     "first_line": 1060,
+     "start": 99962,
+     "end": 199902,
+     "bytes": 99941,
+     "first_line": 1055,
      "last_line": 1996,
-     "sha256": "67592ba08fde3cdf8e5dd27927857f3d4a04afd6094e39eeb4db57fb4291e91c"
+     "sha256": "3d3fd4b86f654e90ae1fab3e5bcabaf24ca91c4cd6676a62a35be854e69cb244"
     },
     {
-     "start": 199683,
-     "end": 299180,
-     "bytes": 99498,
+     "start": 199903,
+     "end": 299570,
+     "bytes": 99668,
      "first_line": 1997,
      "last_line": 3235,
-     "sha256": "ee8dd10001ecf1b34790254cdfb8049480141ce90a3d7eeab136a9337c329799"
+     "sha256": "c81829197d9d2982d139ee367973f6f9e5233ea9a4b71dad7a6ebbadadb2ac69"
     },
     {
-     "start": 299181,
-     "end": 398944,
-     "bytes": 99764,
+     "start": 299571,
+     "end": 399449,
+     "bytes": 99879,
      "first_line": 3236,
      "last_line": 4086,
-     "sha256": "21a56de47cd1dc24a927e89acfbec2d60b4f01c24d7b51b82fb40a38b559f9ba"
+     "sha256": "edb700ac49a1445998b4f634c55905560aec425f9c017a3069a5e0e51d532acd"
     },
     {
-     "start": 398945,
-     "end": 498898,
-     "bytes": 99954,
+     "start": 399450,
+     "end": 499304,
+     "bytes": 99855,
      "first_line": 4087,
-     "last_line": 5034,
-     "sha256": "8e7bfed6fd3ad7341d85ddc7f544e0ca8356c046e097298654880617997fe5c2"
+     "last_line": 5030,
+     "sha256": "0a0e4246ac4f397a6ae71fb00ea95fdfcbd777ea355e055b1ebb8f00451fac23"
     },
     {
-     "start": 498899,
-     "end": 546779,
-     "bytes": 47881,
-     "first_line": 5035,
+     "start": 499305,
+     "end": 547644,
+     "bytes": 48340,
+     "first_line": 5031,
      "last_line": 5636,
-     "sha256": "edc3b3382a4346a26a844982975a10aaa31e4b8ca3021819c21a55a8c0eb86c5"
+     "sha256": "87d9f87332a334cc093ab6dcf341dc012c10da230044bd58efe19a69041e5538"
     }
    ]
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/structured/claude/CLAUDE-128.txt",
    "raw": "https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/structured/claude/CLAUDE-128.txt",
-   "bytes": 475328,
+   "bytes": 476820,
    "lines": 10101,
-   "sha256": "e9d15e3bfb0920c353737c77a98e58eb544d88040095fe29c7ce1215d23d5b17",
+   "sha256": "4de22fbf8e4e8a96107d009fbb2042bdc5ed24dd94dee3a48ec89b6161f2ea30",
    "ends_with_newline": true,
    "end_of_file_marker": "===== END CONVERSATION CLAUDE-128 =====",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/structured__claude__CLAUDE-128.txt.txt",
    "parts": [
     {
      "start": 0,
-     "end": 99986,
-     "bytes": 99987,
+     "end": 99974,
+     "bytes": 99975,
      "first_line": 1,
-     "last_line": 1771,
-     "sha256": "3d63622ad6affdc71c497e8e20e4c014432f9d28bf180f5deb31330a08277380"
+     "last_line": 1767,
+     "sha256": "74e6e8266139940d33b743d2c32a75e6f59e1ad66d425ad7079d8beae8ec84d6"
     },
     {
-     "start": 99987,
-     "end": 199885,
-     "bytes": 99899,
-     "first_line": 1772,
-     "last_line": 4267,
-     "sha256": "a6d59c2d95f678f6ab86ca709f8192884d1e5fa01ad0fea7f65a9c1d3cec7523"
+     "start": 99975,
+     "end": 199833,
+     "bytes": 99859,
+     "first_line": 1768,
+     "last_line": 4261,
+     "sha256": "3154b704d9120fb5f2972f78fe0af313c4b64a95773fa4697203c4dbdb1031ed"
     },
     {
-     "start": 199886,
-     "end": 299853,
-     "bytes": 99968,
-     "first_line": 4268,
-     "last_line": 6905,
-     "sha256": "56ccdb756b7c0c90025c0b55495276a951bf038b6331e9161d7dc956097826a0"
+     "start": 199834,
+     "end": 299815,
+     "bytes": 99982,
+     "first_line": 4262,
+     "last_line": 6877,
+     "sha256": "b5d3d603dd7d72b7dc1696ca8ee7b41e9136ee7336f1ac64d9cc42e20f2509b6"
     },
     {
-     "start": 299854,
-     "end": 399715,
-     "bytes": 99862,
-     "first_line": 6906,
-     "last_line": 8819,
-     "sha256": "0c6f78f7ef3f8819e80b18e6c9577711faee96e1ce646c4194ef44903b232f22"
+     "start": 299816,
+     "end": 399786,
+     "bytes": 99971,
+     "first_line": 6878,
+     "last_line": 8793,
+     "sha256": "21d990c2c5d766e9eb72257475572cc30a914024f256ee44019287cec3398d99"
     },
     {
-     "start": 399716,
-     "end": 475327,
-     "bytes": 75612,
-     "first_line": 8820,
+     "start": 399787,
+     "end": 476819,
+     "bytes": 77033,
+     "first_line": 8794,
      "last_line": 10101,
-     "sha256": "5079d22be082df44ebd7bb886c44bf5455dbf462e891aa1a54176a0289dfc924"
+     "sha256": "ea444a685c1dfe2f77b05c5f571bdb45d1bccc7e505096747145c325a3700ec3"
     }
    ]
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/structured/claude/CLAUDE-123.txt",
    "raw": "https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/structured/claude/CLAUDE-123.txt",
-   "bytes": 471886,
+   "bytes": 473156,
    "lines": 12564,
-   "sha256": "21dfee8f0e0a4f82de3d4bfd2ec12ce7ac2586c1c8b1ba9981494c81f67f4793",
+   "sha256": "a07368a96437e8e79a57073e486d0a815d7e889a59731dbdba34adade6e73658",
    "ends_with_newline": true,
    "end_of_file_marker": "===== END CONVERSATION CLAUDE-123 =====",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/structured__claude__CLAUDE-123.txt.txt",
    "parts": [
     {
      "start": 0,
-     "end": 99950,
-     "bytes": 99951,
+     "end": 99998,
+     "bytes": 99999,
      "first_line": 1,
-     "last_line": 2064,
-     "sha256": "bfdeec8d53d5374e527c3dd0df93849c3a6e0b5ac185ff5afabc23d5291b3b98"
+     "last_line": 2062,
+     "sha256": "4793d98f2cb253e4ed936a62d575e022b0b2cef529b13412eff17c04a4b8d711"
     },
     {
-     "start": 99951,
-     "end": 199825,
-     "bytes": 99875,
-     "first_line": 2065,
-     "last_line": 4628,
-     "sha256": "31ee384d034d9104416882f619af09258068add7ef67695badc697cd69d0dd4c"
+     "start": 99999,
+     "end": 199988,
+     "bytes": 99990,
+     "first_line": 2063,
+     "last_line": 4622,
+     "sha256": "f8288b9c6396f3bd84c4cc90761246dcb3a2546789ec5941bf9f6425814e6d91"
     },
     {
-     "start": 199826,
-     "end": 299794,
-     "bytes": 99969,
-     "first_line": 4629,
-     "last_line": 7307,
-     "sha256": "adaa9a44fd9f3054a92af5d423781228713745a52fc32584ce1e3c5c623a994f"
+     "start": 199989,
+     "end": 299903,
+     "bytes": 99915,
+     "first_line": 4623,
+     "last_line": 7295,
+     "sha256": "6bffc64cde9cb50ca420802ec5008af1187c2bf0c7ceaecc4f9096178ed8dd8b"
     },
     {
-     "start": 299795,
-     "end": 399786,
-     "bytes": 99992,
-     "first_line": 7308,
-     "last_line": 10171,
-     "sha256": "487a1ff812a884069fe16189d76a002d66aac833f59e35d336e771e704becee8"
+     "start": 299904,
+     "end": 399890,
+     "bytes": 99987,
+     "first_line": 7296,
+     "last_line": 10150,
+     "sha256": "40b6c0bb5acd9b3404c61cc0d14fd0e9d177d4e050c14081097719a643c5267a"
     },
     {
-     "start": 399787,
-     "end": 471885,
-     "bytes": 72099,
-     "first_line": 10172,
+     "start": 399891,
+     "end": 473155,
+     "bytes": 73265,
+     "first_line": 10151,
      "last_line": 12564,
-     "sha256": "44ee07fc31587b97d891981f1f89d1b43e28b00e4b1927b89464089f85bcc5ba"
+     "sha256": "8206b96fec8ed5f38a153536d957ab84ac1aaea0f24e65440efdd321c842c1d0"
     }
    ]
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/structured/grok/GROK-015.txt",
    "raw": "https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/structured/grok/GROK-015.txt",
-   "bytes": 465370,
+   "bytes": 465671,
    "lines": 4900,
-   "sha256": "b38d14375a8fa6a7889868025fd8848a290ca7844146a3ed0ef2c708c07fee60",
+   "sha256": "190d5e76c70e0ade966803e096c146e9fc1274f4cf5ef269ba5b9e77715816d5",
    "ends_with_newline": true,
    "end_of_file_marker": "===== END CONVERSATION GROK-015 =====",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/structured__grok__GROK-015.txt.txt",
    "parts": [
     {
      "start": 0,
-     "end": 99346,
-     "bytes": 99347,
+     "end": 99401,
+     "bytes": 99402,
      "first_line": 1,
      "last_line": 1089,
-     "sha256": "d371b17e354ba8722e26493bd1e6b056351ed99b9b20dc6bda1544bf25035058"
+     "sha256": "0f0bcd0ab0d19f5532c832f742ccb6705c06b77a07f1d353f264523c2d45587c"
     },
     {
-     "start": 99347,
-     "end": 199335,
-     "bytes": 99989,
+     "start": 99402,
+     "end": 199187,
+     "bytes": 99786,
      "first_line": 1090,
-     "last_line": 2015,
-     "sha256": "a16571326f03db0149d761b999cd58c5149625612a6830c2172da4c38928da1b"
+     "last_line": 2014,
+     "sha256": "c33a312b7b266c30fdf794c44fe830dd097b950f01c7b30bd67ea793cd973bd4"
     },
     {
-     "start": 199336,
-     "end": 298836,
-     "bytes": 99501,
-     "first_line": 2016,
+     "start": 199188,
+     "end": 298981,
+     "bytes": 99794,
+     "first_line": 2015,
      "last_line": 2999,
-     "sha256": "fcfcf394362b8c828c0408de0adc571c553a2f5e37d91c0124925b506b23f5f9"
+     "sha256": "20ee0849cf5e6dc94953be39323dd1914dda3cf91b00920241015ebc4df6ca78"
     },
     {
-     "start": 298837,
-     "end": 398641,
-     "bytes": 99805,
+     "start": 298982,
+     "end": 398857,
+     "bytes": 99876,
      "first_line": 3000,
      "last_line": 4023,
-     "sha256": "109acfdf42d3c5b40b28c08c7ac10b6c286d380fc24cf03153640a9a9e31f29d"
+     "sha256": "8995e83fdce31595c13fae51c3a1aeb304f95be8b229c32e880417d7d3d86dfd"
     },
     {
-     "start": 398642,
-     "end": 465369,
-     "bytes": 66728,
+     "start": 398858,
+     "end": 465670,
+     "bytes": 66813,
      "first_line": 4024,
      "last_line": 4900,
-     "sha256": "6107c19822377f8ca0a5a2b76540199e6144278e7ca741389bc80d879d5acc22"
+     "sha256": "879feaee14f036151d9a847686abfd383a2cefd7f5a297c51f75d6eedfd4a514"
     }
    ]
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/structured/claude/CLAUDE-136.txt",
    "raw": "https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/structured/claude/CLAUDE-136.txt",
-   "bytes": 395576,
+   "bytes": 396369,
    "lines": 10746,
-   "sha256": "e2e569d32e07789b4cd406a03676ed9a56bee62eaa9e5a3f4040c2f2d9e6253b",
+   "sha256": "a62ca9d0ba02400b4a651bfff5bc951c046cccbaebf623f65db85c62fc22d9c5",
    "ends_with_newline": true,
    "end_of_file_marker": "===== END CONVERSATION CLAUDE-136 =====",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/structured__claude__CLAUDE-136.txt.txt",
    "parts": [
     {
      "start": 0,
-     "end": 99995,
-     "bytes": 99996,
-     "first_line": 1,
-     "last_line": 2290,
-     "sha256": "e078e91fc0a3b6bea012c26d5b113503434075c6c350d6a25641e541e5c6e3ab"
-    },
-    {
-     "start": 99996,
-     "end": 199972,
+     "end": 99976,
      "bytes": 99977,
-     "first_line": 2291,
-     "last_line": 5353,
-     "sha256": "3a30f57e542562230a9449d8b573c105e484dd9d7309da292080b7bc5b3471d7"
+     "first_line": 1,
+     "last_line": 2280,
+     "sha256": "7541fbf188552f71f769412131b1873c9a72e1fee966def4509724e139359a43"
     },
     {
-     "start": 199973,
-     "end": 299935,
-     "bytes": 99963,
-     "first_line": 5354,
-     "last_line": 8539,
-     "sha256": "0913e41aa2d8b3529f7be1005440f8c8ca502128a1fef46e1f2377d2875c8629"
+     "start": 99977,
+     "end": 199967,
+     "bytes": 99991,
+     "first_line": 2281,
+     "last_line": 5347,
+     "sha256": "55022c5d70fe0ffaf5882fb261b59201960d01fbb3012623116f56314b482fb5"
     },
     {
-     "start": 299936,
-     "end": 395575,
-     "bytes": 95640,
-     "first_line": 8540,
+     "start": 199968,
+     "end": 299966,
+     "bytes": 99999,
+     "first_line": 5348,
+     "last_line": 8527,
+     "sha256": "140ae218a755de3d1a4985c0085d66a63679c1e870f4c49b4a57ac132e4e68b0"
+    },
+    {
+     "start": 299967,
+     "end": 396368,
+     "bytes": 96402,
+     "first_line": 8528,
      "last_line": 10746,
-     "sha256": "b27984bebf08e6e8f0abf7596171b41d75aa1a67320f4c8d2be6883184505a2c"
+     "sha256": "9b1751dbe4cb723e78799ca9cc76beaee044860833b0b1765518d1ec51ea3be6"
     }
    ]
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/structured/copilot/COPILOT-136.txt",
    "raw": "https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/structured/copilot/COPILOT-136.txt",
-   "bytes": 344412,
+   "bytes": 345106,
    "lines": 7843,
-   "sha256": "01e92090ee85a6b8e1bd4dae39cc865d15701cf3e8ff3ebcacbeaaf3f3b1473a",
+   "sha256": "0bcf27e21666c4dbe166caec9611a1ef38aaf688e5045b057c60283bbdf41758",
    "ends_with_newline": true,
    "end_of_file_marker": "===== END CONVERSATION COPILOT-136 =====",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/structured__copilot__COPILOT-136.txt.txt",
    "parts": [
     {
      "start": 0,
-     "end": 99896,
-     "bytes": 99897,
+     "end": 99839,
+     "bytes": 99840,
      "first_line": 1,
-     "last_line": 2020,
-     "sha256": "542126b392fd33153ccb2c2a767e5c244fab34420e0d55be5a54c86679a488ed"
+     "last_line": 2018,
+     "sha256": "8a61507cafcdefa6d26f251e4aaef7b6cc0910359cf0ebd6343b6d88183d33ed"
     },
     {
-     "start": 99897,
-     "end": 199767,
-     "bytes": 99871,
-     "first_line": 2021,
-     "last_line": 4075,
-     "sha256": "94879980b7e4f42cf9688080591f1a98ab0578b48bef7df8d305ca82e0ffc54a"
+     "start": 99840,
+     "end": 199740,
+     "bytes": 99901,
+     "first_line": 2019,
+     "last_line": 4056,
+     "sha256": "c903f0643154d2a4cc607f01722080e0f278a8b0b47003aab5ec8ade54821386"
     },
     {
-     "start": 199768,
-     "end": 299749,
-     "bytes": 99982,
-     "first_line": 4076,
-     "last_line": 6398,
-     "sha256": "fd18ef6450e6ba43323c410e4a5562b8ef4acc2c5e6acbb8aba548a1972f9aca"
+     "start": 199741,
+     "end": 299718,
+     "bytes": 99978,
+     "first_line": 4057,
+     "last_line": 6371,
+     "sha256": "f16ad84c81b9f11b166b6d023e6fb6fbe41ce63667687f7e86785fb72419ff93"
     },
     {
-     "start": 299750,
-     "end": 344411,
-     "bytes": 44662,
-     "first_line": 6399,
+     "start": 299719,
+     "end": 345105,
+     "bytes": 45387,
+     "first_line": 6372,
      "last_line": 7843,
-     "sha256": "81c7c14d1cb7460a70f5b200f46215727ba8aa339510a0cd376fdd73781b5bdd"
+     "sha256": "8857710b7c9bd5dbfb6fa9e4fc9fa8c974c89f8ad76899ba3847dd0c6e003c6e"
     }
    ]
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/structured/claude/CLAUDE-122.txt",
    "raw": "https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/structured/claude/CLAUDE-122.txt",
-   "bytes": 325571,
+   "bytes": 326296,
    "lines": 7042,
-   "sha256": "8a1c9781012c63c4223c8615afda6df6076102035cb2e31e083603c413b90aae",
+   "sha256": "f5315452af40f751d61b1b993179a7355cb2594a92c99b23df6a24668b2dcd4f",
    "ends_with_newline": true,
    "end_of_file_marker": "===== END CONVERSATION CLAUDE-122 =====",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/structured__claude__CLAUDE-122.txt.txt",
    "parts": [
     {
      "start": 0,
-     "end": 99931,
-     "bytes": 99932,
+     "end": 99985,
+     "bytes": 99986,
      "first_line": 1,
-     "last_line": 1787,
-     "sha256": "34866de4555dbb0b359a3c9686eeb7611b4042f01581f36383cca5302f962644"
+     "last_line": 1780,
+     "sha256": "77d2fd8838dbe681cac34c0021c05416a6d3e6319d65c6d5e176763a408151c4"
     },
     {
-     "start": 99932,
-     "end": 199668,
-     "bytes": 99737,
-     "first_line": 1788,
-     "last_line": 3780,
-     "sha256": "fbc0186e27ebae6306cf67b8f03d4c1a5d3124cefbca25bf9e9f85257dd94b3a"
+     "start": 99986,
+     "end": 199760,
+     "bytes": 99775,
+     "first_line": 1781,
+     "last_line": 3771,
+     "sha256": "6c8d7f89df0b942626c416845ed8f935662bec4a740d11a68262372ef413557a"
     },
     {
-     "start": 199669,
-     "end": 299554,
-     "bytes": 99886,
-     "first_line": 3781,
-     "last_line": 6335,
-     "sha256": "beb3eec4ae14ce4c1aec61a9cdda67c76dd6ac0aaa27e609ffc9dc62ec27ee18"
+     "start": 199761,
+     "end": 299516,
+     "bytes": 99756,
+     "first_line": 3772,
+     "last_line": 6313,
+     "sha256": "0ea2681968b66156020b80500f7fd2dcb0667efb805ac65b388aa5e49607b195"
     },
     {
-     "start": 299555,
-     "end": 325570,
-     "bytes": 26016,
-     "first_line": 6336,
+     "start": 299517,
+     "end": 326295,
+     "bytes": 26779,
+     "first_line": 6314,
      "last_line": 7042,
-     "sha256": "cc00d6a62bfde883c88846540259a3109badb47a2417f0419070fdeeb8e33f33"
+     "sha256": "36835c8cad0a0465e654d740b1baeaa86431cfe8f39cc188325740e26cd3c295"
     }
    ]
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/structured/claude/CLAUDE-113.txt",
    "raw": "https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/structured/claude/CLAUDE-113.txt",
-   "bytes": 318964,
+   "bytes": 319868,
    "lines": 5281,
-   "sha256": "18523e92a2370b750cea156f07f9ca71fc6f8d9d4e8445a2fba40eee95ee3bc7",
+   "sha256": "f09987763e5dbaf8829022cc99f12bddac16803f5d90302645b8250475f41b03",
    "ends_with_newline": true,
    "end_of_file_marker": "===== END CONVERSATION CLAUDE-113 =====",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/structured__claude__CLAUDE-113.txt.txt",
    "parts": [
     {
      "start": 0,
-     "end": 99982,
-     "bytes": 99983,
+     "end": 99956,
+     "bytes": 99957,
      "first_line": 1,
-     "last_line": 1677,
-     "sha256": "ae573f371e47acadaddb16c68aef0df6d0431309d6ac75f5e603e3e14c7fc689"
+     "last_line": 1675,
+     "sha256": "3fa73b3377423955f4666dc26bdb2c58587df8d21a42db5da72779cbc09bf35d"
     },
     {
-     "start": 99983,
-     "end": 199858,
-     "bytes": 99876,
-     "first_line": 1678,
-     "last_line": 3472,
-     "sha256": "b383b463b4b823e50a2d55c39b45c520277d046d15de4b4ceada971f39b90f5b"
+     "start": 99957,
+     "end": 199715,
+     "bytes": 99759,
+     "first_line": 1676,
+     "last_line": 3459,
+     "sha256": "006a56f3803432ddef7840b1ed9faff3caef545579e034a1b9be9534e4d4bb8d"
     },
     {
-     "start": 199859,
-     "end": 299814,
-     "bytes": 99956,
-     "first_line": 3473,
-     "last_line": 5010,
-     "sha256": "621eed96b3f9b5099986e2659ed26d4c3112541300a1755dcba10615a6f0cef6"
+     "start": 199716,
+     "end": 299682,
+     "bytes": 99967,
+     "first_line": 3460,
+     "last_line": 5000,
+     "sha256": "539c2d42525e92d4293deafe9e0f2e06fcce07f09943009312d55dea4829413d"
     },
     {
-     "start": 299815,
-     "end": 318963,
-     "bytes": 19149,
-     "first_line": 5011,
+     "start": 299683,
+     "end": 319867,
+     "bytes": 20185,
+     "first_line": 5001,
      "last_line": 5281,
-     "sha256": "d2f1abf2eef9139a1e2c567eef4ff127a08895f605531f48e05a947e5e82a16f"
+     "sha256": "26b52dc3e3032ff82b5f5c4a983e235da12b3ff977ddb70e117ad7868f81e9a8"
     }
    ]
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/structured/grok/GROK-043.txt",
    "raw": "https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/structured/grok/GROK-043.txt",
-   "bytes": 312207,
+   "bytes": 313201,
    "lines": 2414,
-   "sha256": "3e3d041b4e23de11290e7e6b7a3331f8c77fac348cfd3871e3487007447988a0",
+   "sha256": "70bd03b9673e60c3e74b4438fdcf65ab66c517e6465cd10008f4fde53476bee3",
    "ends_with_newline": true,
    "end_of_file_marker": "===== END CONVERSATION GROK-043 =====",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/structured__grok__GROK-043.txt.txt",
    "parts": [
     {
      "start": 0,
-     "end": 99758,
-     "bytes": 99759,
+     "end": 99975,
+     "bytes": 99976,
      "first_line": 1,
-     "last_line": 961,
-     "sha256": "82672b38fe9d61655d82ff1688be196e6c6c640031f4e680a6be1bd217c50c47"
+     "last_line": 958,
+     "sha256": "aad4e3f6c608df2296d458128d98451c510c92189b24cd0805b040dbf28f3c2e"
     },
     {
-     "start": 99759,
-     "end": 199393,
-     "bytes": 99635,
-     "first_line": 962,
-     "last_line": 1683,
-     "sha256": "9d79bc3fae97b985b1632b50cd0b26c9674c9b6badd39d3a216b900905492844"
+     "start": 99976,
+     "end": 199975,
+     "bytes": 100000,
+     "first_line": 959,
+     "last_line": 1676,
+     "sha256": "b2eef3d1b0f0f3de76102280a9958d1d9561af10c28a16b9798e7e732bcf494c"
     },
     {
-     "start": 199394,
-     "end": 299385,
-     "bytes": 99992,
-     "first_line": 1684,
-     "last_line": 2344,
-     "sha256": "198a45c92b46699b0d7aea2130e25c3197f4aa24c409081e8bf24c15e6bd4dc8"
+     "start": 199976,
+     "end": 299975,
+     "bytes": 100000,
+     "first_line": 1677,
+     "last_line": 2337,
+     "sha256": "fd54d7a5155623e9a279c1f6c35fcccb173c5abf7350742a5670f22fd6443b74"
     },
     {
-     "start": 299386,
-     "end": 312206,
-     "bytes": 12821,
-     "first_line": 2345,
+     "start": 299976,
+     "end": 313200,
+     "bytes": 13225,
+     "first_line": 2338,
      "last_line": 2414,
-     "sha256": "7773777eba0b9277fdfba48bb721689965098b26d0ddc90cdb0e781d29cff297"
+     "sha256": "899c5ec36ef2212163116a0b15870aea789bd7a2c8709f6b57881394d92b3552"
     }
    ]
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/structured/claude/CLAUDE-121.txt",
    "raw": "https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/structured/claude/CLAUDE-121.txt",
-   "bytes": 311759,
+   "bytes": 312262,
    "lines": 6792,
-   "sha256": "d976d6c0806c8b583135a6e3c8112830dcb2e83e8034e531516803f5369703cd",
+   "sha256": "a6a87df61175d2f53422775c66ddb73de5acc046b3fd535b7d236a6b6043251e",
    "ends_with_newline": true,
    "end_of_file_marker": "===== END CONVERSATION CLAUDE-121 =====",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/structured__claude__CLAUDE-121.txt.txt",
    "parts": [
     {
      "start": 0,
-     "end": 99781,
-     "bytes": 99782,
+     "end": 99916,
+     "bytes": 99917,
      "first_line": 1,
      "last_line": 1802,
-     "sha256": "530071362fc9e2a6956397b00be556f20130babf62b705f2da948aa88494cf41"
+     "sha256": "dcd1f89823896abcfcf5f984018d223e86703f4be4b750d4c9fce6737c4452d6"
     },
     {
-     "start": 99782,
-     "end": 199743,
-     "bytes": 99962,
+     "start": 99917,
+     "end": 199844,
+     "bytes": 99928,
      "first_line": 1803,
-     "last_line": 4274,
-     "sha256": "773fe3492c5de3b43fc967f6cc18186e1887307e8f756976a90409ac46b49ce6"
+     "last_line": 4268,
+     "sha256": "80ced9026dea076825545303293601c37d7d2cb7e1270c76c83a3116b96318d0"
     },
     {
-     "start": 199744,
-     "end": 299743,
-     "bytes": 100000,
-     "first_line": 4275,
-     "last_line": 6545,
-     "sha256": "18ddb8330771d0777fb876298e5b1aefe05f83473e2218702b5bce9154eb8ee1"
+     "start": 199845,
+     "end": 299827,
+     "bytes": 99983,
+     "first_line": 4269,
+     "last_line": 6527,
+     "sha256": "9fdc0ed10d9b613ae59d85ff9d605e4e634614c25d8f1d3b9c7b8c412ca77491"
     },
     {
-     "start": 299744,
-     "end": 311758,
-     "bytes": 12015,
-     "first_line": 6546,
+     "start": 299828,
+     "end": 312261,
+     "bytes": 12434,
+     "first_line": 6528,
      "last_line": 6792,
-     "sha256": "4861442536e2c32db4753e8876e832475a61cb951d242e1bcb84618a0750fa40"
+     "sha256": "9caa8f023d1fd7325620a2aee664fe708f5dfe6228a7f90eff1415db1c4beb59"
     }
    ]
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/structured/grok/GROK-104.txt",
    "raw": "https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/structured/grok/GROK-104.txt",
-   "bytes": 298595,
+   "bytes": 298981,
    "lines": 4097,
-   "sha256": "61c678ff843c9ae6e75d2c48f8044869bc232c7d4afda504f6dd7b820c061ee3",
+   "sha256": "91fe730d88aa5802f166d97763a1d47cf722e36f8f544c00ecd0ac56d6571f94",
    "ends_with_newline": true,
    "end_of_file_marker": "===== END CONVERSATION GROK-104 =====",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/structured__grok__GROK-104.txt.txt",
    "parts": [
     {
      "start": 0,
-     "end": 99498,
-     "bytes": 99499,
+     "end": 99635,
+     "bytes": 99636,
      "first_line": 1,
      "last_line": 1422,
-     "sha256": "a3de171f48e8ab68481f9574cbfa21b93d5e4f3dfb74a37171d81b14b22c7857"
+     "sha256": "98384acb647bb3f48418bd801647959b487cdbc63d820e61a9055319cbb935fb"
     },
     {
-     "start": 99499,
-     "end": 199469,
-     "bytes": 99971,
+     "start": 99636,
+     "end": 199615,
+     "bytes": 99980,
      "first_line": 1423,
-     "last_line": 2707,
-     "sha256": "157f27235d63ad8951fc99ec26e7ccfa0829599b2dcd03e0831879a36c128f2b"
+     "last_line": 2701,
+     "sha256": "c79bba0ec58a46b195e11c097144914a536f09738275d8df821ea3150e7ca345"
     },
     {
-     "start": 199470,
-     "end": 298594,
-     "bytes": 99125,
-     "first_line": 2708,
+     "start": 199616,
+     "end": 298980,
+     "bytes": 99365,
+     "first_line": 2702,
      "last_line": 4097,
-     "sha256": "3f8764b9fe5614d212f8272e72bcd3463923de865d873c2c566aa79a1db36220"
+     "sha256": "4d1d9e0ce9ba597ee5443affd21615abbf7de53705433f23f590d67d94f4b9e5"
     }
    ]
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/structured/grok/GROK-014.txt",
    "raw": "https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/structured/grok/GROK-014.txt",
-   "bytes": 296988,
+   "bytes": 297050,
    "lines": 2816,
-   "sha256": "19a69d8dc19628d5c73c51e81cf195a3911ef8fe86d99bc4293f3b41be2357bd",
+   "sha256": "16b1185af825b19dc3dc6e6e585982e01164742ab19df51e62437a8cca1759bd",
    "ends_with_newline": true,
    "end_of_file_marker": "===== END CONVERSATION GROK-014 =====",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/structured__grok__GROK-014.txt.txt",
    "parts": [
     {
      "start": 0,
-     "end": 99851,
-     "bytes": 99852,
+     "end": 99853,
+     "bytes": 99854,
      "first_line": 1,
      "last_line": 1147,
-     "sha256": "263d5ed72720af2ea58ae394e89735e847b9eadae4ac4024b46f679e4d2cc800"
+     "sha256": "718bac831cf55548c0db34d4293fc2892b3d58ecf187bffa079996c0595cd12c"
     },
     {
-     "start": 99852,
-     "end": 199778,
-     "bytes": 99927,
+     "start": 99854,
+     "end": 199818,
+     "bytes": 99965,
      "first_line": 1148,
      "last_line": 1996,
-     "sha256": "e0edb4b522cd56ca0634305cfdb461bfb4d53d7e4915035ffb7c94043b9e7117"
+     "sha256": "38e90cfe80e60f5b23352b979af5047d010afbc671ee649b053eadda0622a104"
     },
     {
-     "start": 199779,
-     "end": 296987,
-     "bytes": 97209,
+     "start": 199819,
+     "end": 297049,
+     "bytes": 97231,
      "first_line": 1997,
      "last_line": 2816,
-     "sha256": "18ca54ad8b21df3b2a948d3bc90007c42902583bdf1046b5b065cf99220c7c18"
+     "sha256": "64263bc2f8f6f9cef5a895bbe2a61f9055f98776af0ee83440bc538776b28c8c"
     }
    ]
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/structured/grok/GROK-096.txt",
    "raw": "https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/structured/grok/GROK-096.txt",
-   "bytes": 288402,
+   "bytes": 288980,
    "lines": 7241,
-   "sha256": "55b34b0f54e73c9e49ae80f8e272bd94363061bc009421d70dfb5ce09ed7222c",
+   "sha256": "483a6622dfdd2d7c9e20cfe5a1235ad6a11bcd0262e5e8a2aad95cbe23e2ce86",
    "ends_with_newline": true,
    "end_of_file_marker": "===== END CONVERSATION GROK-096 =====",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/structured__grok__GROK-096.txt.txt",
    "parts": [
     {
      "start": 0,
-     "end": 99991,
-     "bytes": 99992,
+     "end": 99992,
+     "bytes": 99993,
      "first_line": 1,
-     "last_line": 2548,
-     "sha256": "131669e78cd44521e6718e26115027991e148942985c9ac45bf7b5c1e6858bbc"
+     "last_line": 2541,
+     "sha256": "7dcbcecd5c856671057877c0d09f836e480593cbf459d2e9036882c79726281b"
     },
     {
-     "start": 99992,
-     "end": 199971,
-     "bytes": 99980,
-     "first_line": 2549,
-     "last_line": 5023,
-     "sha256": "202a426031f7bcac3968f5f3b077820073e7c2ed5dddd478a407220c5ac2a76b"
+     "start": 99993,
+     "end": 199952,
+     "bytes": 99960,
+     "first_line": 2542,
+     "last_line": 5004,
+     "sha256": "e4f7b669b7b11f43ec9341e83a45864fc9c3d5fd8524d9584aed8492632ecf66"
     },
     {
-     "start": 199972,
-     "end": 288401,
-     "bytes": 88430,
-     "first_line": 5024,
+     "start": 199953,
+     "end": 288979,
+     "bytes": 89027,
+     "first_line": 5005,
      "last_line": 7241,
-     "sha256": "45b69ebb9be97ed89c01d9e724176b52d79125737b793a43cf1cc582615e1edd"
+     "sha256": "f519294276a1f8bf8b9c16b103a5dfa605fcdb895c043eaf8c22ce4c93e78b71"
     }
    ]
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/structured/copilot/COPILOT-147.txt",
    "raw": "https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/structured/copilot/COPILOT-147.txt",
-   "bytes": 288012,
+   "bytes": 288292,
    "lines": 10685,
-   "sha256": "b4c836a30d74f6a3323ba9639d6565b82310d80b63a13bcb12bc4b02180a0227",
+   "sha256": "09233463035937dcf194a8c056b0a24b1d7b989b75c6dbb2d76ec274d9389291",
    "ends_with_newline": true,
    "end_of_file_marker": "===== END CONVERSATION COPILOT-147 =====",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/structured__copilot__COPILOT-147.txt.txt",
    "parts": [
     {
      "start": 0,
-     "end": 99582,
-     "bytes": 99583,
+     "end": 99715,
+     "bytes": 99716,
      "first_line": 1,
      "last_line": 3446,
-     "sha256": "e35b65a8dd821e417cf5a0ec5574d1e75d608c27d42726b3a53fbd3c0ce44bbd"
+     "sha256": "7ae0a2b69b57175d1d4e3f272b7c0304ae2e52ebf57dca7fa61b6f83661ac673"
     },
     {
-     "start": 99583,
-     "end": 199575,
-     "bytes": 99993,
+     "start": 99716,
+     "end": 199692,
+     "bytes": 99977,
      "first_line": 3447,
-     "last_line": 7305,
-     "sha256": "8a10cb72f023089de60b1393a8912bd2a79347605a6b16513c5a15908ee6dbb1"
+     "last_line": 7298,
+     "sha256": "9487e513a2681adba7424f3f88d7c60e639bfc9c54bdaed1564d27d5bad8bef6"
     },
     {
-     "start": 199576,
-     "end": 288011,
-     "bytes": 88436,
-     "first_line": 7306,
+     "start": 199693,
+     "end": 288291,
+     "bytes": 88599,
+     "first_line": 7299,
      "last_line": 10685,
-     "sha256": "478c1d574c976d431179943d6f4ba98a2c61bb471383b7822e06aa756748194d"
+     "sha256": "43653ac46ba833be8329172371aa21391dda040034fda4ae4590af833d96637a"
     }
    ]
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/structured/claude/CLAUDE-105.txt",
    "raw": "https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/structured/claude/CLAUDE-105.txt",
-   "bytes": 276098,
+   "bytes": 276781,
    "lines": 6352,
-   "sha256": "d5d8a8d964747d2a8591746a3a9a1714847f49c3b0c9ff9e980474692c0d9b23",
+   "sha256": "5bf506804a9d3a27292e9ca30242c0a5f567a9fd56cbf2bfdef680cd5a0b055f",
    "ends_with_newline": true,
    "end_of_file_marker": "===== END CONVERSATION CLAUDE-105 =====",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/structured__claude__CLAUDE-105.txt.txt",
    "parts": [
     {
      "start": 0,
-     "end": 99925,
-     "bytes": 99926,
+     "end": 99877,
+     "bytes": 99878,
      "first_line": 1,
-     "last_line": 2245,
-     "sha256": "5c3932e26a37fa2cdf6777db740d26e406acc5f215bb388586e3c7ac129ee1f5"
+     "last_line": 2238,
+     "sha256": "3615c1a0455b9d5baf6b0bfc531e4aa92dfd204d9e57d7be080f74d855a96551"
     },
     {
-     "start": 99926,
-     "end": 199838,
-     "bytes": 99913,
-     "first_line": 2246,
-     "last_line": 4777,
-     "sha256": "6dbbf6aa1a0a04228428b07d9677bbcf3319b103898b943d14d00fd5782b4c78"
+     "start": 99878,
+     "end": 199816,
+     "bytes": 99939,
+     "first_line": 2239,
+     "last_line": 4763,
+     "sha256": "34d077f9693ebee0e38e1c657d233da87923b07254f507f5411967666f2c64f9"
     },
     {
-     "start": 199839,
-     "end": 276097,
-     "bytes": 76259,
-     "first_line": 4778,
+     "start": 199817,
+     "end": 276780,
+     "bytes": 76964,
+     "first_line": 4764,
      "last_line": 6352,
-     "sha256": "63bc3a09500633d8d98d915af2322dc7fa9d43b836787f71dbc6b6dad0e30bc3"
+     "sha256": "d9385b9c60e1a52cdaf66aa051dcfcced7c437274d29f58318396e9d5e8caa03"
     }
    ]
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/structured/claude/CLAUDE-076.txt",
    "raw": "https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/structured/claude/CLAUDE-076.txt",
-   "bytes": 272537,
+   "bytes": 273765,
    "lines": 4866,
-   "sha256": "8e047f513aec9fb3a8f1d1169ffaf1eb1629176f8f6dbc3ad2e6ec4ee0745282",
+   "sha256": "f0f8c770d46dc2250beefd93c3834af2f2e81c9ac477fd73b9b437721a46867c",
    "ends_with_newline": true,
    "end_of_file_marker": "===== END CONVERSATION CLAUDE-076 =====",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/structured__claude__CLAUDE-076.txt.txt",
    "parts": [
     {
      "start": 0,
-     "end": 98883,
-     "bytes": 98884,
+     "end": 99314,
+     "bytes": 99315,
      "first_line": 1,
      "last_line": 1685,
-     "sha256": "dcdb68a4cb3c0d0fc330415046b65809f64bcb29f7cb2833e140d7661f0f3151"
+     "sha256": "c09ed2183c84dfee056f8bbd209d66f6866641ffd5f6b9c61bfdd48e8553fb02"
     },
     {
-     "start": 98884,
-     "end": 198833,
-     "bytes": 99950,
+     "start": 99315,
+     "end": 199070,
+     "bytes": 99756,
      "first_line": 1686,
-     "last_line": 3447,
-     "sha256": "2897bc8ce60c4e9f4b216283325121118b338065259eb7c6f1810b86e330e927"
+     "last_line": 3443,
+     "sha256": "3e923f961bc44722f45406c05e1876e80d7767fe0c0d7e749316afc8bb36b5ea"
     },
     {
-     "start": 198834,
-     "end": 272536,
-     "bytes": 73703,
-     "first_line": 3448,
+     "start": 199071,
+     "end": 273764,
+     "bytes": 74694,
+     "first_line": 3444,
      "last_line": 4866,
-     "sha256": "9fba475c7ff98c8d909a6fd986e84f8d428844daa5bb16f4a94fd79b2a2b2385"
+     "sha256": "67c6d1fb9c02f34ed78d0b3849a80fc902ba959d25b468dc1db4ec2deb77f3b9"
     }
    ]
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/structured/copilot/COPILOT-119.txt",
    "raw": "https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/structured/copilot/COPILOT-119.txt",
-   "bytes": 265943,
+   "bytes": 266399,
    "lines": 6779,
-   "sha256": "55e985d1d870e3944b286553617194745b95b654fa5624a5a5df0f043dca8145",
+   "sha256": "9cb44dcd8456b2c3711fb1c3a75166301cf584feffd7c9fc3b8acfb5821253a4",
    "ends_with_newline": true,
    "end_of_file_marker": "===== END CONVERSATION COPILOT-119 =====",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/structured__copilot__COPILOT-119.txt.txt",
    "parts": [
     {
      "start": 0,
-     "end": 99986,
-     "bytes": 99987,
+     "end": 99975,
+     "bytes": 99976,
      "first_line": 1,
-     "last_line": 2397,
-     "sha256": "0f16438979c7dbe2db58f97373e4c970ca8af868b42eb4828340aeb522a08856"
+     "last_line": 2394,
+     "sha256": "397e659a6f257f811fb8a493110937dbfa0167d497c211c02d2ea78edaf067b7"
     },
     {
-     "start": 99987,
-     "end": 199794,
-     "bytes": 99808,
-     "first_line": 2398,
-     "last_line": 4982,
-     "sha256": "25d2c826515e047dc95a3529a68e5ae42154b6c90cfd89c4e270815987283f10"
+     "start": 99976,
+     "end": 199964,
+     "bytes": 99989,
+     "first_line": 2395,
+     "last_line": 4977,
+     "sha256": "649980cfa7e5d5a4079c10d5e68540df1ea4014cb7e3eb66b06d0c3e5fe60991"
     },
     {
-     "start": 199795,
-     "end": 265942,
-     "bytes": 66148,
-     "first_line": 4983,
+     "start": 199965,
+     "end": 266398,
+     "bytes": 66434,
+     "first_line": 4978,
      "last_line": 6779,
-     "sha256": "e0d31b24ab91a9413374a93fdf4f5be0ef327a9813ae659ad8a6381348ea4d87"
+     "sha256": "df6a91affb4c24e01b84e81f312f20a77b7a40c76ba9ff857edb164f111192d4"
     }
    ]
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/structured/claude/CLAUDE-127.txt",
    "raw": "https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/structured/claude/CLAUDE-127.txt",
-   "bytes": 261916,
+   "bytes": 262394,
    "lines": 5447,
-   "sha256": "b3aee1f5bdd91e067ccbc4b52427dd1344a56e051a209cb20e2b1a1e773a5a87",
+   "sha256": "0e9f736b7536731c13e80c62831c756f0e0dd05ce1433d68c427e1871b688709",
    "ends_with_newline": true,
    "end_of_file_marker": "===== END CONVERSATION CLAUDE-127 =====",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/structured__claude__CLAUDE-127.txt.txt",
    "parts": [
     {
      "start": 0,
-     "end": 99946,
-     "bytes": 99947,
+     "end": 99899,
+     "bytes": 99900,
      "first_line": 1,
-     "last_line": 1807,
-     "sha256": "37b08d11cfa0f436851803bc404ecd3f9be0d925f0dd0891fbe093965c668d4a"
+     "last_line": 1802,
+     "sha256": "778c87aaac1a499f44514d05c98d893d4b6193faa9df9ba2bfe4b1c6800dbbe7"
     },
     {
-     "start": 99947,
-     "end": 199939,
-     "bytes": 99993,
-     "first_line": 1808,
-     "last_line": 3944,
-     "sha256": "581a4d86ac0e22697a9d1ea2c9e03babf0991524d0e46ac71bd854a4a4763d34"
+     "start": 99900,
+     "end": 199886,
+     "bytes": 99987,
+     "first_line": 1803,
+     "last_line": 3926,
+     "sha256": "063a34a598d47c0e44e935a4fef4121fed07f7868638035cff7d7dcd0fb8364a"
     },
     {
-     "start": 199940,
-     "end": 261915,
-     "bytes": 61976,
-     "first_line": 3945,
+     "start": 199887,
+     "end": 262393,
+     "bytes": 62507,
+     "first_line": 3927,
      "last_line": 5447,
-     "sha256": "0bc9325731260dc3e217e1312c76769e7d8d27aca91d129c47aebe969036dacc"
+     "sha256": "8295c8936d82f332de2c202889c443999dee5dae7ad5f4f9ac7d933d3e7f88f9"
     }
    ]
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/structured/claude/CLAUDE-114.txt",
    "raw": "https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/structured/claude/CLAUDE-114.txt",
-   "bytes": 258647,
+   "bytes": 259280,
    "lines": 5053,
-   "sha256": "b1480501dea83477a2fd861e19092789f3bec8ee7c02060e8599a853aa317a71",
+   "sha256": "65f9f0f6d4ab5dee82fb970908d1944b5ff2133ef8d890f3aa30018b15d67995",
    "ends_with_newline": true,
    "end_of_file_marker": "===== END CONVERSATION CLAUDE-114 =====",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/structured__claude__CLAUDE-114.txt.txt",
    "parts": [
     {
      "start": 0,
-     "end": 99948,
-     "bytes": 99949,
+     "end": 99988,
+     "bytes": 99989,
      "first_line": 1,
-     "last_line": 1840,
-     "sha256": "5c61ad503b0fbf43074f5e6c0fdf0b6936641e368a200ffd9000a7d9e65387ad"
+     "last_line": 1838,
+     "sha256": "2afe6560b6e8623c34ba1d5b219e5d447921681b02c7b9c1552f899e5c29992d"
     },
     {
-     "start": 99949,
-     "end": 199913,
-     "bytes": 99965,
-     "first_line": 1841,
-     "last_line": 3645,
-     "sha256": "0158771a2c5e2d749153134052700c5e8133a1d4bccddbf9e876864e74e01545"
+     "start": 99989,
+     "end": 199947,
+     "bytes": 99959,
+     "first_line": 1839,
+     "last_line": 3629,
+     "sha256": "52ed958b93d9416a25974472dddbdcec7ecd1c5a7ca07dd0305afda416656095"
     },
     {
-     "start": 199914,
-     "end": 258646,
-     "bytes": 58733,
-     "first_line": 3646,
+     "start": 199948,
+     "end": 259279,
+     "bytes": 59332,
+     "first_line": 3630,
      "last_line": 5053,
-     "sha256": "754db46761d703b86d9afb4c6990335141c67194a3c678875607afd4feb05b11"
+     "sha256": "9e4955a9d5a24d4df3a79eb05bd74d0f5b4464c3aa83d4940aa24249844f3795"
     }
    ]
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/structured/grok/GROK-084.txt",
    "raw": "https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/structured/grok/GROK-084.txt",
-   "bytes": 252403,
+   "bytes": 253408,
    "lines": 3604,
-   "sha256": "74a90028398ada5872c4dedf23e5588e5b835619c2785264218c869e37b7ab64",
+   "sha256": "f1b05150d17cf431c05792e121a6042f0d51b3088e95af10b2a14b3356c60044",
    "ends_with_newline": true,
    "end_of_file_marker": "===== END CONVERSATION GROK-084 =====",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/structured__grok__GROK-084.txt.txt",
    "parts": [
     {
      "start": 0,
-     "end": 99596,
-     "bytes": 99597,
+     "end": 99750,
+     "bytes": 99751,
      "first_line": 1,
-     "last_line": 1428,
-     "sha256": "fea0cc64802d521e859dcedc78033d33eb6c70351db84549e2ab8114dc4ac44a"
+     "last_line": 1426,
+     "sha256": "4df7fa4cb6eb5ef7e402f9ec922c158c79043f5cd2941e8bf4738d5ee8016558"
     },
     {
-     "start": 99597,
-     "end": 198949,
-     "bytes": 99353,
-     "first_line": 1429,
-     "last_line": 2853,
-     "sha256": "2a58d670c076c05f22396858fce92113a436a25ff53c56b7e40626d7de03308d"
+     "start": 99751,
+     "end": 199650,
+     "bytes": 99900,
+     "first_line": 1427,
+     "last_line": 2849,
+     "sha256": "bbf91d999d19c18d30e6a4bc078a5d1487d90752f6417649a2f27856c0dfddbd"
     },
     {
-     "start": 198950,
-     "end": 252402,
-     "bytes": 53453,
-     "first_line": 2854,
+     "start": 199651,
+     "end": 253407,
+     "bytes": 53757,
+     "first_line": 2850,
      "last_line": 3604,
-     "sha256": "bfc5a1af748d1b6f28cd195078428fa9458a16efeb85be9479df17f90a3b38f2"
+     "sha256": "c75a078a92d2ce6526f9de33777d8dabd83a135ad1e2a01d58a366f3757fe973"
     }
    ]
   }

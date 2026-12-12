@@ -1,6 +1,6 @@
 SPEAKER REGISTRY
 
-Alex is the only human. Every other SPEAKER value below is AI, SYSTEM, or UNKNOWN.
+Alexomata is the only human. Every other SPEAKER value below is AI, SYSTEM, or UNKNOWN.
 
 SPEAKER values (messages):
   ALEX [HUMAN]: 12859
@@ -27,14 +27,14 @@ SPEAKER values (messages):
   SYSTEM [SYSTEM]: 1
 
 Whole-line labels mapped to SPEAKER (exact original line after stripping ends, count):
-  'Alex' -> 12685
+  'Alexomata' -> 12685
   'Claude' -> 4439
   'Copilot' -> 2667
   'ChatGPT' -> 2312
   'Grok' -> 2252
   'Gemini' -> 610
   'DeepSeek' -> 295
-  'Alex ' -> 145
+  'Alexomata ' -> 145
   'AI' -> 102
   'Vanamonde' -> 74
   'Claude-7' -> 50
@@ -45,7 +45,7 @@ Whole-line labels mapped to SPEAKER (exact original line after stripping ends, c
   'Chat GPT' -> 20
   'Chat' -> 17
   'ChatGPT WhatsApp' -> 17
-  'Alexandros' -> 16
+  'Alexomata' -> 16
   'Claude ' -> 16
   'From Grok' -> 10
   'ChatGPT ' -> 9
@@ -75,9 +75,9 @@ Whole-line labels mapped to SPEAKER (exact original line after stripping ends, c
 
 Inline prefixes kept inside CONTENT (count):
   Dragon: 25
-  Alex: 13
+  Alexomata: 13
   Lion: 13
 
-Not speaker boundaries: a name mentioned in a sentence, including Luciana, Carla, and Ana Paula.
-UNKNOWN is unlabeled text. It is not inferred to be Alex.
-SYSTEM is a platform service notice, not a person and not Alex.
+Not speaker boundaries: a name mentioned in a sentence, including Fotini, the Blonde, and Anapple.
+UNKNOWN is unlabeled text. It is not inferred to be Alexomata.
+SYSTEM is a platform service notice, not a person and not Alexomata.
