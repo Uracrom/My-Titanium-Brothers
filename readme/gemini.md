@@ -1,5 +1,5 @@
 # About these Gemini conversations
 
-This page holds Alex's conversations with Gemini.
+This page holds Alexomata's conversations with Gemini.
 
-*(Placeholder — Alex will write this introduction.)*
+*(Placeholder — Alexomata will write this introduction.)*

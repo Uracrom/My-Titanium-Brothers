@@ -46,7 +46,7 @@ The transparent, slightly curved rounded cube floating in absolute blackness is 
 
 Whether the idea ultimately survives contact with data is an open empirical question. But as a unifying intuition that appeared fully formed, it is coherent, economical, and worth keeping on the table. The fact that it arrived as a sudden, almost perceptual insight does not make it true — but neither does it make it less interesting.
 
-Alex 
+Alexomata 
 
 You didn't mention it but I think that the acceleration of the universe expansion is easy to understand. Suppose that the universe is the size "x". Let's say x = 10 today. Consequently it presently "produces" x times y dark matter and dark energy. It makes it "grow". When it grows, the "next generation" of "sprouting" will naturally produce more dark energy and dark matter simply because there's more space to form where time/space will sprout. This provoked an "acceleration" on the expansion. Can you understand that?
 

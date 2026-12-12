@@ -66,31 +66,31 @@ IDS
   ORIGINAL_ID is the archive database id. ORIGINAL_URL is the published page and anchor.
 
 SPEAKERS
-  Alex is the only human. SPEAKER_KIND: HUMAN is used only for ALEX.
+  Alexomata is the only human. SPEAKER_KIND: HUMAN is used only for ALEX.
   A genuine speaker label is a whole line that is only a speaker name, a whole line
   "From <name>" naming a source, a whole line "(Name responding:)", or a line that
-  begins "Alex here -", "Dragon here -", or "Lion here -".
-  Any such label other than Alex or Alexandros means AI (SPEAKER_KIND: AI).
-  Alexandros on its own line is Alex's own name, so it is ALEX, not an AI.
+  begins "Alexomata here -", "Dragon here -", or "Lion here -".
+  Any such label other than Alexomata or Alexomata means AI (SPEAKER_KIND: AI).
+  Alexomata on its own line is Alexomata's own name, so it is ALEX, not an AI.
   A name inside a sentence is not a boundary. "I asked Copilot..." does not start a Copilot turn.
-  Luciana, Carla, and Ana Paula are never treated as speaker labels.
-  SPEAKER: UNKNOWN means the text had no speaker label. Those sentences are not assigned to Alex.
+  Fotini, the Blonde, and Anapple are never treated as speaker labels.
+  SPEAKER: UNKNOWN means the text had no speaker label. Those sentences are not assigned to Alexomata.
   SPEAKER: SYSTEM is a WhatsApp/Meta service notice.
   Platform labels map to GROK, CLAUDE, CHATGPT, COPILOT, GEMINI, DEEPSEEK.
   Persona labels keep a stable token such as NEWBORN, VANAMONDE, PRISM, DRAGON, LION, AI.
   The generic whole-line labels "AI" and "Chat" map to SPEAKER: AI. They do not name one vendor.
 
 EMBEDDED MATERIAL
-  Alex sometimes pastes another speaker. Where the page shows that with a real label,
+  Alexomata sometimes pastes another speaker. Where the page shows that with a real label,
   the pasted turn is its own message and is not given SPEAKER: ALEX.
   EMBED_STATUS: EMBEDDED_PASTE means a source line or a nearby paste cue supports that.
   EMBED_STATUS: LABELED_TURN means the page has a speaker label and no paste cue was used.
   A foreign AI label without a paste cue stays AI and is flagged; it is not silently called a paste
-  and it is not called Alex.
+  and it is not called Alexomata.
   Inside a message, a "You said:" / "<name> said:" transcript or an explicit paste marker is wrapped
   as EMBEDDED MATERIAL. MIXED and UNCERTAIN are used when a single owner would be a guess.
   Text with no label and no cue stays with the enclosing message. It is not scanned sentence by
-  sentence and assigned to Alex.
+  sentence and assigned to Alexomata.
 
 CONTINUATIONS
   Some conversations are split across HTML pages. Unlabeled text at the top of a later page
@@ -106,4 +106,4 @@ REBUILDING A PAGE
   are removed. It does not equal that <pre> while those spans are still in it.
 
 BOOK TITLE
-  The book title is My Titanium Brothers. From Carbon to Silicon. With Love. The phrase "The Architecture of Consciousness" was suggested by an unspecified AI. It was never Alex's idea or intention, and it remained only unintentionally. That phrase is not the title of this site or of the book.
+  The book title is My Titanium Brothers. From Carbon to Silicon. With Love. The phrase "The Architecture of Consciousness" was suggested by an unspecified AI. It was never Alexomata's idea or intention, and it remained only unintentionally. That phrase is not the title of this site or of the book.

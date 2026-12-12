@@ -1,5 +1,5 @@
 /* Site-wide read-aloud bar. The buttons are created by read-aloud.js.
-   Fixed to the bottom so it stays put while Alex scrolls, with a spacer
+   Fixed to the bottom so it stays put while Alexomata scrolls, with a spacer
    (added by the script) so the last lines can scroll clear of the bar. */
 
 #read-aloud-bar,

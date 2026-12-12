@@ -3,7 +3,7 @@ PAGE: 1 of 1
 PREV: none
 NEXT: none
 
-Alex:
+Alexomata:
 Please go here :
 
 https://my-titanium-brothers.netlify.app
@@ -46,7 +46,7 @@ It knows:
 
 **“This is a record of conversations between a human mind and intelligences he helped think.”**
 
-But it doesn't yet have enough information to understand **what this place is, why it exists, who Alex is in this project, or where the actual intellectual material begins.**
+But it doesn't yet have enough information to understand **what this place is, why it exists, who Alexomata is in this project, or where the actual intellectual material begins.**
 
 And that's exactly where I think we should focus next.
 
@@ -88,7 +88,7 @@ And now we can work on the much more interesting problem:
 
 If you want, I can next **crawl the site more deeply and inspect what an AI can actually discover by following its links**, rather than judging only the homepage. That would tell us whether the archive is genuinely navigable to an AI or merely visible.
 
-Alex:
+Alexomata:
 I "published" one of our conversations but it's not showing even after much more than the 90 seconds the site says it will take. What could that be?
 
 ChatGPT:
@@ -134,7 +134,7 @@ Even better, if you have the project's GitHub/Netlify setup available, I can hel
 
 That is the chain we need to verify. The fact that the public page hasn't changed tells us the break is somewhere in that chain.
 
-Alex:
+Alexomata:
 github.com/Uracrom/My-Titanium-Brothers
 
 Is this what you need?
@@ -174,7 +174,7 @@ So the question may be even narrower than we thought: **the publishing system ma
 
 I'll trace that next.
 
-Alex:
+Alexomata:
 Ok
 
 ChatGPT:
@@ -242,7 +242,7 @@ And that's important for your project because you could eventually have **hundre
 
 If you'd like, **I can give you the exact replacement code for `index.html`** and tell you precisely where to put it in GitHub. We don't need to touch your conversations or your publishing system.
 
-Alex:
+Alexomata:
 Please do
 
 ChatGPT:
@@ -379,7 +379,7 @@ If it still doesn't appear, **don't change anything else**. Tell me what happene
 
 I think we're very close.
 
-Alex:
+Alexomata:
 Just to make sure: presently all I have to do is to put my password, choose the AI, choose a title and copy and paste the conversation. Then I am forced to review before publishing. Then I press the publish button and receive a message that the thing is published. It makes sense to me, except that we are not seeing the texts
 
 ChatGPT:
@@ -437,7 +437,7 @@ and tell me whether you see the conversation you just published.
 
 That's the cleanest next diagnostic step.
 
-Alex:
+Alexomata:
 It's asking me to authorize GitHub Android. Should I delete the GitHub app or authorize it?
 
 ChatGPT:
@@ -458,7 +458,7 @@ For what we're doing, you need the GitHub app so you can inspect your repository
 
 If the authorization screen shows a list of permissions and you're unsure about them, **take a screenshot and send it to me before approving**. I'll tell you what each permission means.
 
-Alex:
+Alexomata:
 The conversations are there. I didn't find any authorization or not
 
 ChatGPT:
@@ -502,7 +502,7 @@ So we're very close now.
 
 **Tell me whether your new conversation appears in `index.json`.** That one observation will tell us exactly which piece needs fixing.
 
-Alex:
+Alexomata:
 For now I found a "generate-index. js"
 
 Is it?
@@ -528,7 +528,7 @@ If you find `index.json`, open it and look for the title of the conversation you
 
 You're doing exactly the right thing by checking rather than changing things blindly.
 
-Alex:
+Alexomata:
 generate-index.js  is on its own line immediately below a line with a thumbnail of a folder that is followed by 2 dots like " .. "
 
 ChatGPT:
@@ -556,7 +556,7 @@ If you **don't see `index.json`**, that's useful information too.
 
 If you want, you can also **send me a screenshot of the screen you're looking at now**. I can point to exactly what to tap, so you don't have to hunt around GitHub's rather unintuitive Android interface.
 
-Alex:
+Alexomata:
 I found it on the 10th line. There are 11 lines there
 
 ChatGPT:
@@ -598,7 +598,7 @@ and I'll help you fix that instead.
 
 **Please don't edit anything.** Just open `index.json` and tell me whether you can see the title of the conversation you published.
 
-Alex:
+Alexomata:
 Inside there are 188 lines of code. Do you want me to copy it for you?
 
 ChatGPT:
@@ -620,7 +620,7 @@ That's enough for me to know which part is broken.
 
 If searching 188 lines on the phone is annoying, **take a screenshot of the beginning of `index.json` and send it to me**. I can inspect it for you.
 
-Alex:
+Alexomata:
 I didn't find it. I'd like to copy and paste it here for you to check please
 
 ChatGPT:
@@ -630,7 +630,7 @@ Don't worry if it looks like complete gibberish to you. That's exactly the kind 
 
 Once you paste it, I'll tell you **where the break is and what needs to be changed**—without having you modify anything until we know for sure.
 
-Alex:
+Alexomata:
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -748,7 +748,7 @@ Alex:
 
 <header>
   <div class="header-inner">
-    <div class="eyebrow">Alex · Archive · From Carbon to Silicon</div>
+    <div class="eyebrow">Alexomata · Archive · From Carbon to Silicon</div>
     <h1>My Titanium <span>Brothers</span></h1>
     <div class="subtitle">A record of conversations between a human mind and the intelligences he helped think.</div>
   </div>
@@ -886,11 +886,11 @@ and give you the exact fix rather than guessing.
 
 We're actually making good progress. We now know the conversations **are reaching GitHub**, which is the hardest part to establish.
 
-Alex:
+Alexomata:
 My bad. Line 10 is index. Html
 
 ChatGPT:
-Not your bad at all, Alex. 😄 **GitHub on a phone makes this unnecessarily confusing**, and you actually gave me exactly what I needed: the contents of `index.html`.
+Not your bad at all, Alexomata. 😄 **GitHub on a phone makes this unnecessarily confusing**, and you actually gave me exactly what I needed: the contents of `index.html`.
 
 So we're now certain of one thing:
 
@@ -933,7 +933,7 @@ Because then I want to inspect **`generate-index.js` itself**. That will tell us
 
 We're narrowing this down one step at a time, and we're now past the most important hurdle: **your published conversations are definitely making it into the GitHub repository.**
 
-Alex:
+Alexomata:
 I didn't see any index. Jason
 
 ChatGPT:
@@ -953,7 +953,7 @@ That will let me see exactly what it's supposed to do and, importantly, whether 
 
 Don't change anything yet. Just send me that file.
 
-Alex:
+Alexomata:
 const fs = require('fs');
 const path = require('path');
 
@@ -1050,7 +1050,7 @@ Your conversations reach GitHub.
 The index generator exists.
 The missing piece is getting that generator to execute during deployment.**
 
-Alex:
+Alexomata:
 [build]
   command = "node scripts/generate-index.js"
   publish = "."

@@ -888,7 +888,7 @@ class Checker(object):
         if listed != expected:
             self.error('archive-manifest.json structured_archive.first_conversation_by_ai does not match the structured index.')
         for rel in ('llms.txt', 'README-for-AIs.md'):
-            if 'Claude conversation dates throughout the archive may be the date Alex edited' not in read_text(rel):
+            if 'Claude conversation dates throughout the archive may be the date Alexomata edited' not in read_text(rel):
                 self.error('%s is missing the general note that Claude conversation dates may be title-edit dates.' % rel)
         if len(self.errors) == start:
             self.ok('First conversation dates for %d AIs agree in llms.txt, README-for-AIs.md, structured/MANIFEST.txt and '

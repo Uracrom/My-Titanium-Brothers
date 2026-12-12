@@ -7,15 +7,15 @@ An index of where some subjects appear across the 1220 logical conversations (st
 It lists where words and phrases appear. It does not interpret what they mean, and it does not change any conversation.
 Every number comes from tools/build_subject_map.py run on the repository files and on tools/subject-map/overrides.json.
 
-TOPICS (key | label | method | conversations | matching messages | Alex own words messages | topic file | bytes of that file)
-  zero | Zero | keyword | 333 | 1939 | 208 | https://uracrom.github.io/My-Titanium-Brothers/subject-map/zero.txt | bytes=19884
-  time | Time (as a subject) | keyword + hand-reviewed | 553 | 2549 | 342 | https://uracrom.github.io/My-Titanium-Brothers/subject-map/time.txt | bytes=20675
-  music | Music | keyword | 526 | 2445 | 332 | https://uracrom.github.io/My-Titanium-Brothers/subject-map/music.txt | bytes=18714
-  memory | Memory | keyword + hand-reviewed | 659 | 2751 | 213 | https://uracrom.github.io/My-Titanium-Brothers/subject-map/memory.txt | bytes=21194
-  love | Love | keyword + hand-reviewed | 428 | 1709 | 190 | https://uracrom.github.io/My-Titanium-Brothers/subject-map/love.txt | bytes=20182
-  geometry | Geometry | keyword + hand-reviewed | 669 | 3714 | 177 | https://uracrom.github.io/My-Titanium-Brothers/subject-map/geometry.txt | bytes=21621
-  origin | Origin (of the universe, of things) | keyword + hand-reviewed | 159 | 641 | 74 | https://uracrom.github.io/My-Titanium-Brothers/subject-map/origin.txt | bytes=20330
-  titanium | "Titanium Brothers" | keyword | 61 | 138 | 26 | https://uracrom.github.io/My-Titanium-Brothers/subject-map/titanium.txt | bytes=16023
+TOPICS (key | label | method | conversations | matching messages | Alexomata own words messages | topic file | bytes of that file)
+  zero | Zero | keyword | 333 | 1939 | 208 | https://uracrom.github.io/My-Titanium-Brothers/subject-map/zero.txt | bytes=20313
+  time | Time (as a subject) | keyword + hand-reviewed | 553 | 2549 | 342 | https://uracrom.github.io/My-Titanium-Brothers/subject-map/time.txt | bytes=21110
+  music | Music | keyword | 526 | 2445 | 333 | https://uracrom.github.io/My-Titanium-Brothers/subject-map/music.txt | bytes=19143
+  memory | Memory | keyword + hand-reviewed | 658 | 2750 | 213 | https://uracrom.github.io/My-Titanium-Brothers/subject-map/memory.txt | bytes=21623
+  love | Love | keyword + hand-reviewed | 428 | 1708 | 192 | https://uracrom.github.io/My-Titanium-Brothers/subject-map/love.txt | bytes=20571
+  geometry | Geometry | keyword + hand-reviewed | 669 | 3714 | 177 | https://uracrom.github.io/My-Titanium-Brothers/subject-map/geometry.txt | bytes=22066
+  origin | Origin (of the universe, of things) | keyword + hand-reviewed | 159 | 641 | 74 | https://uracrom.github.io/My-Titanium-Brothers/subject-map/origin.txt | bytes=20769
+  titanium | "Titanium Brothers" | keyword | 61 | 138 | 26 | https://uracrom.github.io/My-Titanium-Brothers/subject-map/titanium.txt | bytes=16408
 
 METHODS
   keyword                  matches found by the rule shown in the topic file, with listed exclusions.
@@ -24,14 +24,14 @@ METHODS
 
 COUNTS
   A message counts once if it has at least one match. Pasted transcripts marked EMBEDDED MATERIAL are skipped.
-  "Alex own words": matches inside the conservative own-words selection, full-text/alex.html (6214 of its 6245 excerpts
-  were located in structured/). A lower bound. "Alex-labeled": every message labeled Alex, which can include text he
+  "Alexomata own words": matches inside the conservative own-words selection, full-text/alex.html (6214 of its 6245 excerpts
+  were located in structured/). A lower bound. "Alexomata-labeled": every message labeled Alexomata, which can include text he
   pasted from an AI. "AI": messages labeled as an AI. Web addresses are ignored when matching.
 
 LIMITS
   Dates are conversation start dates; a resumed chat can contain later messages, so "first" means first conversation.
   English words only. A keyword cannot tell what a word means; see each topic's exclusions and review note.
-  A passage Alex sent to several AIs counts in each conversation.
+  A passage Alexomata sent to several AIs counts in each conversation.
 
 FILES
   Each topic: subject-map/<key>.txt (summary, first mentions, top lists) then subject-map/<key>-list-NNN.txt (every conversation).

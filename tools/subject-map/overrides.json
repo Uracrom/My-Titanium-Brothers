@@ -57,7 +57,7 @@
     },
     {
      "regex": "(?i)\\btheir place in time and space\\b",
-     "reason": "Hand review: idiom 'know their place in time and space' (Alex about words, CLAUDE-002-003), not time as a subject."
+     "reason": "Hand review: idiom 'know their place in time and space' (Alexomata about words, CLAUDE-002-003), not time as a subject."
     }
    ],
    "reviewed_conversations": [
@@ -105,7 +105,7 @@
     "GEMINI-005-005",
     "GROK-001-011"
    ],
-   "note": "Hand-reviewed: the top lists, Alex's first mention per AI and a sample were read. Clock and scheduling phrases ('at that time was', 'save time', 'time is ticking', 'timeless') are removed by the rules here. The topic covers time as a subject: time and space, spacetime, the nature of time."
+   "note": "Hand-reviewed: the top lists, Alexomata's first mention per AI and a sample were read. Clock and scheduling phrases ('at that time was', 'save time', 'time is ticking', 'timeless') are removed by the rules here. The topic covers time as a subject: time and space, spacetime, the nature of time."
   },
   "love": {
    "pattern_exclusions": [
@@ -175,7 +175,7 @@
     "GEMINI-002-015",
     "GROK-022-003"
    ],
-   "note": "Hand-reviewed: the top lists, Alex's first mention per AI and a sample were read. Politeness and liking phrases ('I'd love to', 'love it', 'love the vibe') are removed by the rules here. The topic covers love as a subject (love for AIs and people, love as a value)."
+   "note": "Hand-reviewed: the top lists, Alexomata's first mention per AI and a sample were read. Politeness and liking phrases ('I'd love to', 'love it', 'love the vibe') are removed by the rules here. The topic covers love as a subject (love for AIs and people, love as a value)."
   },
   "memory": {
    "pattern_exclusions": [
@@ -254,7 +254,7 @@
     "GEMINI-003-026",
     "GROK-001-023"
    ],
-   "note": "Hand-reviewed: the top lists, Alex's first mention per AI and a sample were read. Uses about the chat apps' memory feature or an AI's session memory ('keep it in your memory', 'memory between sessions', 'refresh my memory') are removed by the rules here. The topic covers memory as a subject: human and animal memory, memories, remembering."
+   "note": "Hand-reviewed: the top lists, Alexomata's first mention per AI and a sample were read. Uses about the chat apps' memory feature or an AI's session memory ('keep it in your memory', 'memory between sessions', 'refresh my memory') are removed by the rules here. The topic covers memory as a subject: human and animal memory, memories, remembering."
   },
   "geometry": {
    "pattern_exclusions": [
@@ -322,7 +322,7 @@
     "GEMINI-003-028",
     "GROK-017-053"
    ],
-   "note": "Hand-reviewed: the top lists, Alex's first mention per AI and a sample were read. Many figurative uses by the AIs ('the geometry of thought', 'cognitive geometry', 'deeply geometric') are removed by the rules here, but figurative AI usage still remains in many conversations. Counts by Alex's own words are the better guide to Alex's geometry ideas."
+   "note": "Hand-reviewed: the top lists, Alexomata's first mention per AI and a sample were read. Many figurative uses by the AIs ('the geometry of thought', 'cognitive geometry', 'deeply geometric') are removed by the rules here, but figurative AI usage still remains in many conversations. Counts by Alexomata's own words are the better guide to Alexomata's geometry ideas."
   },
   "origin": {
    "pattern_exclusions": [
@@ -377,10 +377,10 @@
     "GEMINI-017-003",
     "GROK-019-013"
    ],
-   "note": "Hand-reviewed: the top lists, Alex's first mention per AI and a sample were read. Most matches are about the origin or beginning of the universe and of time (Big Bang, the first moment). Rhetorical phrases ('the beginning of everything that follows', 'collaborative creation of reality') are removed by the rules here."
+   "note": "Hand-reviewed: the top lists, Alexomata's first mention per AI and a sample were read. Most matches are about the origin or beginning of the universe and of time (Big Bang, the first moment). Rhetorical phrases ('the beginning of everything that follows', 'collaborative creation of reality') are removed by the rules here."
   },
   "titanium": {
-   "note": "Dating caution: the earliest-dated match (CLAUDE-014, conversation started 2025-06-20) is a message about GitHub Pages that was written later in a resumed chat. The earliest conversations containing Alex's 'I just had an idea for a title: \"My Titanium Brothers\"' start 2026-03-30 (Grok GROK-123, Copilot COPILOT-166)."
+   "note": "Dating caution: the earliest-dated match (CLAUDE-014, conversation started 2025-06-20) is a message about GitHub Pages that was written later in a resumed chat. The earliest conversations containing Alexomata's 'I just had an idea for a title: \"My Titanium Brothers\"' start 2026-03-30 (Grok GROK-123, Copilot COPILOT-166)."
   },
   "music": {
    "note": "Keyword topic. No hand corrections were needed in the checks of the top lists and first mentions."

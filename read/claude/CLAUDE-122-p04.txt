@@ -3,7 +3,7 @@ PAGE: 4 of 4
 PREV: https://uracrom.github.io/My-Titanium-Brothers/read/claude/CLAUDE-122-p03.txt
 NEXT: none
 
-Alex:
+Alexomata:
 What about this?
 
 <!DOCTYPE html>
@@ -126,7 +126,7 @@ Let me fix it with a version that works:
 
 Fixed - using the r128 Three.js from cdnjs (which Claude artifacts support), removed the OrbitControls dependency, and added simple auto-rotation plus mouse drag controls. The 3D torus now rotates slowly and you can drag to view from different angles. The cyan/magenta dot circulates through both halves, crossing the translucent green barrier plane.
 
-Alex:
+Alexomata:
 Can you run it without altering it?
 
 Claude:
@@ -147,7 +147,7 @@ If you want to see your exact code attempt to run despite this limitation, I can
 
 Would you prefer I create it anyway to show you the error, or use the working version I already made?
 
-Alex:
+Alexomata:
 Try now.
 
 <!DOCTYPE html>
@@ -312,7 +312,7 @@ Claude:
 
 Perfect - it’s running with controls for speed, pause/resume, Möbius twist toggle, and interactive rotation. The dot circulates with proper barrier crossing detection (commented hooks for future particle spawning). Works exactly as you wrote it.
 
-Alex:
+Alexomata:
 Did you alter the code?
 
 Claude:

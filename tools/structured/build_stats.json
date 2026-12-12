@@ -87,7 +87,7 @@
    "date": "2025-06-18",
    "conversation": "CLAUDE-002",
    "date_uncertain": true,
-   "date_note": "Claude dates are unreliable: Claude changes a conversation's date when its title is edited, and Alex edited titles to mark copied chats, so the dates shown for Claude may be later or earlier than the real ones."
+   "date_note": "Claude dates are unreliable: Claude changes a conversation's date when its title is edited, and Alexomata edited titles to mark copied chats, so the dates shown for Claude may be later or earlier than the real ones."
   }
  ],
  "flag_parts": [
@@ -98,7 +98,7 @@
   "structured/flags/FLAGS-005.txt"
  ],
  "labelraw": {
-  "Alex": 12685,
+  "Alexomata": 12685,
   "Grok": 2252,
   "Claude": 4439,
   "AI": 102,
@@ -124,7 +124,7 @@
   "From ChatGPT": 4,
   "From Copilot": 5,
   "DeepSeek": 295,
-  "Alex ": 145,
+  "Alexomata ": 145,
   "Claude-7": 50,
   "From Grok": 10,
   "ChatGPT WhatsApp": 17,

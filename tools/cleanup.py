@@ -147,6 +147,10 @@ def _is_ui_date(lines, index):
         return True
     if PART_RE.match(nxt) or nxt.startswith('Artifact:'):
         return True
+    # The published speaker line for the human is Alexomata. It is the same
+    # boundary the cleaner already accepted when the line read Alex.
+    if nxt == 'Alexomata':
+        return True
     hit = _classify_line(nxt)
     return bool(hit) and hit[1] == 'label'
 

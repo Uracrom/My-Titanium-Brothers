@@ -1,5 +1,5 @@
 # About these ChatGPT (WhatsApp) conversations
 
-This page holds Alex's conversations with ChatGPT on WhatsApp.
+This page holds Alexomata's conversations with ChatGPT on WhatsApp.
 
-*(Placeholder — Alex will write this introduction.)*
+*(Placeholder — Alexomata will write this introduction.)*

@@ -3,7 +3,7 @@ PAGE: 1 of 1
 PREV: none
 NEXT: none
 
-Alex:
+Alexomata:
 Mathematical Framework for Virtual Particle Cosmological Model
 
 Core Concept
@@ -131,7 +131,7 @@ Current QFT/GR suffices for initial formalization (e.g., via EFTs with portal op
 
 In summary, start with QFT superpositions and GR sourcing for a minimal viable model, then iterate via numerics (e.g., Monte Carlo simulations of portal fluxes). This could inspire simulations in tools like Cadabra or SageMath. If pursued, it merits comparison to emergent gravity models (e.g., Verlinde's entropic gravity). I'd be happy to derive specific equations or simulate predictions further!
 
-Alex:
+Alexomata:
 What about this one:
 
 The Zero Barrier Cosmology: A Unified Model of Space-Time Generation
@@ -363,7 +363,7 @@ QFT/GR handle basics (e.g., via branes/TQFT), but dual realms and twists need no
 
 This framework could be simulated in SymPy for toy models or tested against data. Further refinements welcome!
 
-Alex:
+Alexomata:
 What do you have to tell me when you compare the current cosmology model with mine? Who has more "holes" (arbitrary patches {like lambda for dark energy or c for light speed etc})?
 
 And if you had to choose one of them, which would you choose and why?
@@ -409,7 +409,7 @@ I'd choose ΛCDM, hands down. Why? It's not perfect—2025 updates show ongoing 
 ZBC is fascinating and could inspire alternatives (e.g., like evolving DE or modified gravity models explored in 2025), but it's too qualitative and untested—similar to historical ideas like steady-state cosmology that fell to data. Science prioritizes empirical validation over elegance; without matching observations or resolving tensions better than tweaks to ΛCDM (e.g., f(R) gravity or quintessence), it remains speculative.
 If ZBC were formalized mathematically and shown to fit data (e.g., via code simulations of barrier dynamics), it could challenge the status quo—but as is, evidence wins.
 
-Alex:
+Alexomata:
 What if I change a few things? Suppose time sprouts all by itself, without needing to cross the zero barrier and the virtual particles are just the spark of  space-time sprouting? Would that "better" my cosmology? And what if instead of a Moebius strip turning eternity around time is just like a magnet, with lines going from one pole to the other?
 
 Grok:

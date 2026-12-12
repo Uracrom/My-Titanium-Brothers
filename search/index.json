@@ -9,24 +9,24 @@
  "normalization": "lowercase; apostrophes removed; URLs removed; words of 2 to 40 letters or digits; stopwords removed; accents kept in the word",
  "deliberate_exclusions": "A small number of words are deliberately excluded at the author's request (see tools/build_search_index.py). This is separate from the stopwords.",
  "shard_key_rule": "remove accents, lowercase, remove apostrophes, replace every character outside a-z and 0-9 with _, append _; the terms file is the FILE whose KEYS contain the longest prefix of this shard key",
- "line_format": "word | messages | Alex-own-words messages | conversations | MESSAGES or COMMON | CONVERSATION-ID:NNN,NNN*; ...",
+ "line_format": "word | messages | Alexomata-own-words messages | conversations | MESSAGES or COMMON | CONVERSATION-ID:NNN,NNN*; ...",
  "list_files": "When the last field is \"SEE search/common/<word>.txt (bytes=N)\" or \"SEE search/long/<word>.txt (bytes=N)\", the full reference list is in that file, wrapped over several lines. COMMON words always use search/common/.",
  "common_dir": "https://uracrom.github.io/My-Titanium-Brothers/search/common/",
  "long_dir": "https://uracrom.github.io/My-Titanium-Brothers/search/long/",
  "max_line_chars": 2000,
  "common_limit": 3000,
  "counts": {
-  "words": 41290,
+  "words": 41250,
   "shards": 132,
   "messages": 25992,
   "conversations": 1220,
-  "references": 2276238,
+  "references": 2275235,
   "common": 61,
   "common_list_files": 61,
   "long_list_files": 3251,
-  "largest_shard_bytes": 84177,
-  "total_shard_bytes": 7389653,
-  "largest_list_bytes": 23471
+  "largest_shard_bytes": 84004,
+  "total_shard_bytes": 7385828,
+  "largest_list_bytes": 23481
  },
  "shards": [
   {
@@ -37,7 +37,7 @@
    "first": "00000000000465",
    "last": "0xffffff",
    "terms": 85,
-   "bytes": 13506,
+   "bytes": 13516,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/0.txt"
   },
   {
@@ -48,7 +48,7 @@
    "first": "100000",
    "last": "1x1x1",
    "terms": 344,
-   "bytes": 25285,
+   "bytes": 25279,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/1.txt"
   },
   {
@@ -61,7 +61,7 @@
    "first": "2000",
    "last": "4y",
    "terms": 357,
-   "bytes": 42783,
+   "bytes": 42793,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/2.txt"
   },
   {
@@ -76,7 +76,7 @@
    "first": "5000",
    "last": "9the",
    "terms": 331,
-   "bytes": 40681,
+   "bytes": 40691,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/5.txt"
   },
   {
@@ -92,8 +92,8 @@
    "file": "search/terms/_.txt",
    "first": "ø₀",
    "last": "abysses",
-   "terms": 265,
-   "bytes": 36629,
+   "terms": 263,
+   "bytes": 36515,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/_.txt"
   },
   {
@@ -104,7 +104,7 @@
    "first": "ac",
    "last": "acutely",
    "terms": 292,
-   "bytes": 62452,
+   "bytes": 62462,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/ac.txt"
   },
   {
@@ -119,7 +119,7 @@
    "first": "ad5a",
    "last": "ahn",
    "terms": 381,
-   "bytes": 78167,
+   "bytes": 78163,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/ad.txt"
   },
   {
@@ -132,8 +132,8 @@
    "file": "search/terms/ai.txt",
    "first": "ai1",
    "last": "always",
-   "terms": 315,
-   "bytes": 49049,
+   "terms": 313,
+   "bytes": 49195,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/ai.txt"
   },
   {
@@ -144,7 +144,7 @@
    "first": "ama",
    "last": "amygdala",
    "terms": 134,
-   "bytes": 24308,
+   "bytes": 24318,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/am.txt"
   },
   {
@@ -155,8 +155,8 @@
    "file": "search/terms/an.txt",
    "first": "ana",
    "last": "aother",
-   "terms": 370,
-   "bytes": 63810,
+   "terms": 369,
+   "bytes": 63603,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/an.txt"
   },
   {
@@ -168,7 +168,7 @@
    "first": "apagá",
    "last": "aquire",
    "terms": 241,
-   "bytes": 38230,
+   "bytes": 38240,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/ap.txt"
   },
   {
@@ -179,7 +179,7 @@
    "first": "ar",
    "last": "arxiv",
    "terms": 252,
-   "bytes": 43186,
+   "bytes": 43175,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/ar.txt"
   },
   {
@@ -191,7 +191,7 @@
    "first": "às",
    "last": "atypical",
    "terms": 384,
-   "bytes": 79499,
+   "bytes": 79509,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/as.txt"
   },
   {
@@ -212,7 +212,7 @@
    "first": "audacious",
    "last": "b64encode",
    "terms": 274,
-   "bytes": 48014,
+   "bytes": 48114,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/au.txt"
   },
   {
@@ -226,7 +226,7 @@
    "first": "baars",
    "last": "bd",
    "terms": 314,
-   "bytes": 47646,
+   "bytes": 47647,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/ba.txt"
   },
   {
@@ -239,7 +239,7 @@
    "first": "beach",
    "last": "bhs",
    "terms": 250,
-   "bytes": 45921,
+   "bytes": 46220,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/be.txt"
   },
   {
@@ -252,7 +252,7 @@
    "first": "bi",
    "last": "blushes",
    "terms": 365,
-   "bytes": 64907,
+   "bytes": 65480,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/bi.txt"
   },
   {
@@ -264,7 +264,7 @@
    "first": "bo",
    "last": "bpx",
    "terms": 242,
-   "bytes": 43800,
+   "bytes": 43796,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/bo.txt"
   },
   {
@@ -277,7 +277,7 @@
    "first": "br",
    "last": "btn",
    "terms": 259,
-   "bytes": 49505,
+   "bytes": 49504,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/br.txt"
   },
   {
@@ -310,7 +310,7 @@
    "first": "bubble",
    "last": "camus",
    "terms": 363,
-   "bytes": 58365,
+   "bytes": 58375,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/bu.txt"
   },
   {
@@ -326,8 +326,8 @@
    "file": "search/terms/can.txt",
    "first": "canada",
    "last": "cautiousness",
-   "terms": 384,
-   "bytes": 67698,
+   "terms": 383,
+   "bytes": 67432,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/can.txt"
   },
   {
@@ -347,7 +347,7 @@
    "first": "cavalga",
    "last": "chews",
    "terms": 373,
-   "bytes": 65352,
+   "bytes": 66011,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/cav.txt"
   },
   {
@@ -364,7 +364,7 @@
    "first": "chi",
    "last": "cker",
    "terms": 296,
-   "bytes": 45737,
+   "bytes": 45743,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/chi.txt"
   },
   {
@@ -385,7 +385,7 @@
    "first": "cl₀",
    "last": "coffin",
    "terms": 391,
-   "bytes": 71343,
+   "bytes": 71336,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/cl.txt"
   },
   {
@@ -408,7 +408,7 @@
    "first": "cog",
    "last": "comoving",
    "terms": 341,
-   "bytes": 63007,
+   "bytes": 63001,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/cog.txt"
   },
   {
@@ -423,7 +423,7 @@
    "first": "comp",
    "last": "concussive",
    "terms": 387,
-   "bytes": 74244,
+   "bytes": 74254,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/comp.txt"
   },
   {
@@ -444,7 +444,7 @@
    "first": "condé",
    "last": "conrads",
    "terms": 252,
-   "bytes": 41669,
+   "bytes": 41679,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/cond.txt"
   },
   {
@@ -455,7 +455,7 @@
    "first": "cons",
    "last": "consumptive",
    "terms": 210,
-   "bytes": 36713,
+   "bytes": 36723,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/cons.txt"
   },
   {
@@ -472,7 +472,7 @@
    "first": "conta",
    "last": "coqueiros",
    "terms": 364,
-   "bytes": 78301,
+   "bytes": 78307,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/cont.txt"
   },
   {
@@ -492,7 +492,7 @@
    "first": "cor",
    "last": "cqg",
    "terms": 307,
-   "bytes": 55520,
+   "bytes": 55698,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/cor.txt"
   },
   {
@@ -505,7 +505,7 @@
    "first": "crabs",
    "last": "ctx",
    "terms": 316,
-   "bytes": 53822,
+   "bytes": 53832,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/cr.txt"
   },
   {
@@ -532,7 +532,7 @@
    "first": "cub",
    "last": "de",
    "terms": 366,
-   "bytes": 60336,
+   "bytes": 60549,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/cu.txt"
   },
   {
@@ -552,7 +552,7 @@
    "first": "deactivate",
    "last": "déjà",
    "terms": 376,
-   "bytes": 71333,
+   "bytes": 70960,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/dea.txt"
   },
   {
@@ -568,7 +568,7 @@
    "first": "del",
    "last": "derrubar",
    "terms": 282,
-   "bytes": 53544,
+   "bytes": 53536,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/del.txt"
   },
   {
@@ -581,7 +581,7 @@
    "first": "desabou",
    "last": "deus",
    "terms": 343,
-   "bytes": 54184,
+   "bytes": 54186,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/des.txt"
   },
   {
@@ -609,8 +609,8 @@
    "file": "search/terms/dev.txt",
    "first": "dev",
    "last": "diptych",
-   "terms": 360,
-   "bytes": 68878,
+   "terms": 358,
+   "bytes": 68758,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/dev.txt"
   },
   {
@@ -639,7 +639,7 @@
    "first": "dir",
    "last": "disrupts",
    "terms": 348,
-   "bytes": 69690,
+   "bytes": 69692,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/dir.txt"
   },
   {
@@ -659,7 +659,7 @@
    "first": "diss",
    "last": "dnye",
    "terms": 236,
-   "bytes": 45066,
+   "bytes": 45043,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/diss.txt"
   },
   {
@@ -674,7 +674,7 @@
    "first": "doable",
    "last": "dtype",
    "terms": 362,
-   "bytes": 73749,
+   "bytes": 73758,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/do.txt"
   },
   {
@@ -704,7 +704,7 @@
    "first": "dual",
    "last": "ekpyrotic",
    "terms": 379,
-   "bytes": 64501,
+   "bytes": 64511,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/du.txt"
   },
   {
@@ -719,7 +719,7 @@
    "first": "el",
    "last": "enbodynment",
    "terms": 372,
-   "bytes": 67396,
+   "bytes": 67402,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/el.txt"
   },
   {
@@ -745,7 +745,7 @@
    "first": "encaixa",
    "last": "enumeration",
    "terms": 368,
-   "bytes": 66692,
+   "bytes": 66685,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/enc.txt"
   },
   {
@@ -761,8 +761,8 @@
    "file": "search/terms/env.txt",
    "first": "envelhecer",
    "last": "eryons",
-   "terms": 224,
-   "bytes": 38392,
+   "terms": 223,
+   "bytes": 38349,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/env.txt"
   },
   {
@@ -775,7 +775,7 @@
    "first": "esa",
    "last": "eusocial",
    "terms": 389,
-   "bytes": 48690,
+   "bytes": 48700,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/es.txt"
   },
   {
@@ -794,7 +794,7 @@
    "first": "ev",
    "last": "exotics",
    "terms": 337,
-   "bytes": 62990,
+   "bytes": 63000,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/ev.txt"
   },
   {
@@ -813,8 +813,8 @@
    "file": "search/terms/exp.txt",
    "first": "exp",
    "last": "f9e5d7",
-   "terms": 350,
-   "bytes": 66768,
+   "terms": 349,
+   "bytes": 66728,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/exp.txt"
   },
   {
@@ -827,7 +827,7 @@
    "first": "fable",
    "last": "fd246824",
    "terms": 302,
-   "bytes": 59280,
+   "bytes": 59400,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/fa.txt"
   },
   {
@@ -839,8 +839,8 @@
    "file": "search/terms/fe.txt",
    "first": "fe07",
    "last": "fhis",
-   "terms": 172,
-   "bytes": 27366,
+   "terms": 171,
+   "bytes": 27224,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/fe.txt"
   },
   {
@@ -851,7 +851,7 @@
    "first": "fi",
    "last": "fizzling",
    "terms": 290,
-   "bytes": 49099,
+   "bytes": 49222,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/fi.txt"
   },
   {
@@ -862,8 +862,8 @@
    "file": "search/terms/fl.txt",
    "first": "fl",
    "last": "fmri",
-   "terms": 277,
-   "bytes": 60677,
+   "terms": 275,
+   "bytes": 60254,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/fl.txt"
   },
   {
@@ -875,8 +875,8 @@
    "file": "search/terms/fo.txt",
    "first": "fo",
    "last": "fqxi",
-   "terms": 353,
-   "bytes": 66249,
+   "terms": 354,
+   "bytes": 66570,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/fo.txt"
   },
   {
@@ -892,7 +892,7 @@
    "first": "fr",
    "last": "gμν",
    "terms": 383,
-   "bytes": 65615,
+   "bytes": 65621,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/fr.txt"
   },
   {
@@ -906,8 +906,8 @@
    "file": "search/terms/ga.txt",
    "first": "gabriel",
    "last": "ghz",
-   "terms": 387,
-   "bytes": 64490,
+   "terms": 385,
+   "bytes": 63646,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/ga.txt"
   },
   {
@@ -923,7 +923,7 @@
    "first": "giant",
    "last": "gpus",
    "terms": 283,
-   "bytes": 48525,
+   "bytes": 48504,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/gi.txt"
   },
   {
@@ -934,8 +934,8 @@
    "file": "search/terms/gr.txt",
    "first": "gr",
    "last": "gtx",
-   "terms": 319,
-   "bytes": 61233,
+   "terms": 320,
+   "bytes": 60403,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/gr.txt"
   },
   {
@@ -956,7 +956,7 @@
    "first": "guanting",
    "last": "h5",
    "terms": 104,
-   "bytes": 17301,
+   "bytes": 17298,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/gu.txt"
   },
   {
@@ -969,7 +969,7 @@
    "first": "ha",
    "last": "hd",
    "terms": 302,
-   "bytes": 56949,
+   "bytes": 56959,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/ha.txt"
   },
   {
@@ -983,8 +983,8 @@
    "file": "search/terms/he.txt",
    "first": "hé",
    "last": "hmmmmmmmm",
-   "terms": 368,
-   "bytes": 64299,
+   "terms": 367,
+   "bytes": 64233,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/he.txt"
   },
   {
@@ -1001,7 +1001,7 @@
    "first": "ho",
    "last": "hvac",
    "terms": 370,
-   "bytes": 73324,
+   "bytes": 73297,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/ho.txt"
   },
   {
@@ -1027,7 +1027,7 @@
    "first": "hybernate",
    "last": "ilya",
    "terms": 284,
-   "bytes": 44237,
+   "bytes": 44247,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/hy.txt"
   },
   {
@@ -1037,10 +1037,10 @@
     "inb"
    ],
    "file": "search/terms/im.txt",
-   "first": "imaculada",
+   "first": "imagability",
    "last": "inboxes",
-   "terms": 343,
-   "bytes": 65586,
+   "terms": 341,
+   "bytes": 65478,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/im.txt"
   },
   {
@@ -1052,8 +1052,8 @@
    "file": "search/terms/inc.txt",
    "first": "inc",
    "last": "inextricably",
-   "terms": 333,
-   "bytes": 60996,
+   "terms": 331,
+   "bytes": 60603,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/inc.txt"
   },
   {
@@ -1074,7 +1074,7 @@
    "first": "infall",
    "last": "inquisitive",
    "terms": 279,
-   "bytes": 52401,
+   "bytes": 52377,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/inf.txt"
   },
   {
@@ -1087,7 +1087,7 @@
    "first": "ins",
    "last": "intangible",
    "terms": 174,
-   "bytes": 37290,
+   "bytes": 37300,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/ins.txt"
   },
   {
@@ -1103,7 +1103,7 @@
    "first": "inte",
    "last": "intp",
    "terms": 354,
-   "bytes": 68650,
+   "bytes": 68643,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/inte.txt"
   },
   {
@@ -1128,8 +1128,8 @@
    "file": "search/terms/intr.txt",
    "first": "intra",
    "last": "izes",
-   "terms": 388,
-   "bytes": 84177,
+   "terms": 386,
+   "bytes": 84004,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/intr.txt"
   },
   {
@@ -1139,8 +1139,8 @@
    "file": "search/terms/j.txt",
    "first": "já",
    "last": "jwst",
-   "terms": 282,
-   "bytes": 43094,
+   "terms": 276,
+   "bytes": 42289,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/j.txt"
   },
   {
@@ -1154,8 +1154,8 @@
    "file": "search/terms/k.txt",
    "first": "k1",
    "last": "l4",
-   "terms": 274,
-   "bytes": 37941,
+   "terms": 272,
+   "bytes": 37762,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/k.txt"
   },
   {
@@ -1168,7 +1168,7 @@
    "first": "la",
    "last": "ldm",
    "terms": 229,
-   "bytes": 47363,
+   "bytes": 47373,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/la.txt"
   },
   {
@@ -1180,8 +1180,8 @@
    "file": "search/terms/le.txt",
    "first": "le1",
    "last": "lhe",
-   "terms": 253,
-   "bytes": 41169,
+   "terms": 252,
+   "bytes": 40914,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/le.txt"
   },
   {
@@ -1196,7 +1196,7 @@
    "first": "li",
    "last": "ln",
    "terms": 312,
-   "bytes": 55278,
+   "bytes": 55334,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/li.txt"
   },
   {
@@ -1221,8 +1221,8 @@
    "file": "search/terms/lo.txt",
    "first": "lo",
    "last": "maestro",
-   "terms": 389,
-   "bytes": 63319,
+   "terms": 381,
+   "bytes": 61195,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/lo.txt"
   },
   {
@@ -1244,7 +1244,7 @@
    "first": "mag",
    "last": "marys",
    "terms": 368,
-   "bytes": 65810,
+   "bytes": 65803,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/mag.txt"
   },
   {
@@ -1265,7 +1265,7 @@
    "first": "mas",
    "last": "mdt",
    "terms": 180,
-   "bytes": 35147,
+   "bytes": 35153,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/mas.txt"
   },
   {
@@ -1277,7 +1277,7 @@
    "first": "mea",
    "last": "mgm",
    "terms": 394,
-   "bytes": 70293,
+   "bytes": 68608,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/me.txt"
   },
   {
@@ -1299,8 +1299,8 @@
    "file": "search/terms/mi_.txt",
    "first": "mi",
    "last": "misusing",
-   "terms": 382,
-   "bytes": 63197,
+   "terms": 383,
+   "bytes": 63286,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/mi_.txt"
   },
   {
@@ -1329,8 +1329,8 @@
    "file": "search/terms/mit.txt",
    "first": "mit",
    "last": "mostrou",
-   "terms": 370,
-   "bytes": 60542,
+   "terms": 371,
+   "bytes": 60608,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/mit.txt"
   },
   {
@@ -1356,7 +1356,7 @@
    "first": "mote",
    "last": "n5",
    "terms": 356,
-   "bytes": 58891,
+   "bytes": 59314,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/mot.txt"
   },
   {
@@ -1369,7 +1369,7 @@
    "first": "na",
    "last": "ndo",
    "terms": 196,
-   "bytes": 30945,
+   "bytes": 30955,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/na.txt"
   },
   {
@@ -1386,8 +1386,8 @@
    "file": "search/terms/ne.txt",
    "first": "ne",
    "last": "nns",
-   "terms": 320,
-   "bytes": 52641,
+   "terms": 319,
+   "bytes": 52702,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/ne.txt"
   },
   {
@@ -1410,8 +1410,8 @@
    "file": "search/terms/no.txt",
    "first": "nó",
    "last": "oaths",
-   "terms": 341,
-   "bytes": 58183,
+   "terms": 343,
+   "bytes": 58397,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/no.txt"
   },
   {
@@ -1434,7 +1434,7 @@
    "first": "obedience",
    "last": "onward",
    "terms": 388,
-   "bytes": 62119,
+   "bytes": 62112,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/ob.txt"
   },
   {
@@ -1449,7 +1449,7 @@
    "first": "oo",
    "last": "otter",
    "terms": 351,
-   "bytes": 65552,
+   "bytes": 65528,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/oo.txt"
   },
   {
@@ -1469,7 +1469,7 @@
    "first": "ou",
    "last": "pádua",
    "terms": 387,
-   "bytes": 56252,
+   "bytes": 56262,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/ou.txt"
   },
   {
@@ -1488,7 +1488,7 @@
    "first": "paga",
    "last": "pasture",
    "terms": 389,
-   "bytes": 70895,
+   "bytes": 70849,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/pag.txt"
   },
   {
@@ -1521,8 +1521,8 @@
    "file": "search/terms/pat.txt",
    "first": "patagonia",
    "last": "pequenos",
-   "terms": 259,
-   "bytes": 45572,
+   "terms": 258,
+   "bytes": 44706,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/pat.txt"
   },
   {
@@ -1536,8 +1536,8 @@
    "file": "search/terms/per.txt",
    "first": "per",
    "last": "pfo",
-   "terms": 323,
-   "bytes": 57908,
+   "terms": 322,
+   "bytes": 57794,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/per.txt"
   },
   {
@@ -1550,7 +1550,7 @@
    "first": "ph",
    "last": "pkg",
    "terms": 285,
-   "bytes": 54866,
+   "bytes": 55513,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/ph.txt"
   },
   {
@@ -1573,7 +1573,7 @@
    "first": "pl",
    "last": "pontys",
    "terms": 390,
-   "bytes": 69658,
+   "bytes": 69668,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/pl.txt"
   },
   {
@@ -1596,7 +1596,7 @@
    "first": "poof",
    "last": "prazo",
    "terms": 317,
-   "bytes": 56048,
+   "bytes": 56058,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/poo.txt"
   },
   {
@@ -1607,7 +1607,7 @@
    "first": "pre",
    "last": "preythe",
    "terms": 363,
-   "bytes": 61062,
+   "bytes": 61072,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/pre.txt"
   },
   {
@@ -1633,7 +1633,7 @@
    "first": "price",
    "last": "prookes",
    "terms": 339,
-   "bytes": 71925,
+   "bytes": 71935,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/pri.txt"
   },
   {
@@ -1654,7 +1654,7 @@
    "first": "prop",
    "last": "ptsd",
    "terms": 302,
-   "bytes": 56063,
+   "bytes": 56060,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/prop.txt"
   },
   {
@@ -1667,7 +1667,7 @@
    "first": "pub",
    "last": "pytorchs",
    "terms": 197,
-   "bytes": 32796,
+   "bytes": 32806,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/pu.txt"
   },
   {
@@ -1682,7 +1682,7 @@
    "first": "q₀",
    "last": "r³",
    "terms": 259,
-   "bytes": 38574,
+   "bytes": 38584,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/q.txt"
   },
   {
@@ -1697,7 +1697,7 @@
    "first": "ra",
    "last": "reawakens",
    "terms": 370,
-   "bytes": 72661,
+   "bytes": 72671,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/ra.txt"
   },
   {
@@ -1709,7 +1709,7 @@
    "first": "rebalance",
    "last": "recycling",
    "terms": 337,
-   "bytes": 61480,
+   "bytes": 61490,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/reb.txt"
   },
   {
@@ -1724,7 +1724,7 @@
    "first": "red",
    "last": "reheats",
    "terms": 358,
-   "bytes": 61440,
+   "bytes": 61450,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/red.txt"
   },
   {
@@ -1740,8 +1740,8 @@
    "file": "search/terms/rei.txt",
    "first": "reidentification",
    "last": "reorients",
-   "terms": 323,
-   "bytes": 68496,
+   "terms": 322,
+   "bytes": 69669,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/rei.txt"
   },
   {
@@ -1754,7 +1754,7 @@
    "first": "repaid",
    "last": "rerun",
    "terms": 185,
-   "bytes": 42551,
+   "bytes": 42561,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/rep.txt"
   },
   {
@@ -1767,7 +1767,7 @@
    "first": "res",
    "last": "reusing",
    "terms": 362,
-   "bytes": 78506,
+   "bytes": 78516,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/res.txt"
   },
   {
@@ -1787,7 +1787,7 @@
    "first": "reveal",
    "last": "rnas",
    "terms": 328,
-   "bytes": 66144,
+   "bytes": 65967,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/rev.txt"
   },
   {
@@ -1810,8 +1810,8 @@
    "file": "search/terms/ro.txt",
    "first": "road",
    "last": "s8",
-   "terms": 304,
-   "bytes": 51279,
+   "terms": 302,
+   "bytes": 50642,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/ro.txt"
   },
   {
@@ -1821,8 +1821,8 @@
    "file": "search/terms/sa.txt",
    "first": "saatchi",
    "last": "says",
-   "terms": 276,
-   "bytes": 44390,
+   "terms": 281,
+   "bytes": 45403,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/sa.txt"
   },
   {
@@ -1845,7 +1845,7 @@
    "first": "scaffold",
    "last": "sejam",
    "terms": 389,
-   "bytes": 79905,
+   "bytes": 80385,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/sc.txt"
   },
   {
@@ -1870,7 +1870,7 @@
    "first": "selada",
    "last": "sgr",
    "terms": 317,
-   "bytes": 61809,
+   "bytes": 61772,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/sel.txt"
   },
   {
@@ -1881,7 +1881,7 @@
    "first": "shackles",
    "last": "shyest",
    "terms": 277,
-   "bytes": 61212,
+   "bytes": 61193,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/sh.txt"
   },
   {
@@ -1892,8 +1892,8 @@
    "file": "search/terms/si.txt",
    "first": "si",
    "last": "skyward",
-   "terms": 384,
-   "bytes": 71425,
+   "terms": 383,
+   "bytes": 71387,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/si.txt"
   },
   {
@@ -1906,7 +1906,7 @@
    "first": "sl",
    "last": "snug",
    "terms": 244,
-   "bytes": 47580,
+   "bytes": 47586,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/sl.txt"
   },
   {
@@ -1917,7 +1917,7 @@
    "first": "só",
    "last": "sozinhos",
    "terms": 278,
-   "bytes": 53018,
+   "bytes": 53011,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/so.txt"
   },
   {
@@ -1932,7 +1932,7 @@
    "first": "space",
    "last": "st",
    "terms": 375,
-   "bytes": 75540,
+   "bytes": 75550,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/sp.txt"
   },
   {
@@ -1947,8 +1947,8 @@
    "file": "search/terms/sta.txt",
    "first": "sta",
    "last": "stove",
-   "terms": 372,
-   "bytes": 71872,
+   "terms": 370,
+   "bytes": 71763,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/sta.txt"
   },
   {
@@ -1963,7 +1963,7 @@
    "first": "straddle",
    "last": "suaves",
    "terms": 231,
-   "bytes": 54002,
+   "bytes": 54012,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/str.txt"
   },
   {
@@ -1985,7 +1985,7 @@
    "first": "sub",
    "last": "suǒ",
    "terms": 321,
-   "bytes": 53938,
+   "bytes": 53944,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/sub.txt"
   },
   {
@@ -2002,7 +2002,7 @@
    "first": "supabase",
    "last": "sxsw",
    "terms": 349,
-   "bytes": 67259,
+   "bytes": 67235,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/sup.txt"
   },
   {
@@ -2022,7 +2022,7 @@
    "first": "sy",
    "last": "teasing",
    "terms": 371,
-   "bytes": 70179,
+   "bytes": 70406,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/sy.txt"
   },
   {
@@ -2051,7 +2051,7 @@
    "first": "tecendo",
    "last": "tfrac12",
    "terms": 387,
-   "bytes": 69157,
+   "bytes": 69167,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/tec.txt"
   },
   {
@@ -2062,7 +2062,7 @@
    "first": "th",
    "last": "thz",
    "terms": 271,
-   "bytes": 50902,
+   "bytes": 50893,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/th.txt"
   },
   {
@@ -2075,8 +2075,8 @@
    "file": "search/terms/ti.txt",
    "first": "ti",
    "last": "tms",
-   "terms": 180,
-   "bytes": 36755,
+   "terms": 179,
+   "bytes": 36543,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/ti.txt"
   },
   {
@@ -2090,7 +2090,7 @@
    "first": "tô",
    "last": "tr",
    "terms": 251,
-   "bytes": 35167,
+   "bytes": 35031,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/to.txt"
   },
   {
@@ -2102,7 +2102,7 @@
    "first": "trabalha",
    "last": "três",
    "terms": 388,
-   "bytes": 69346,
+   "bytes": 69342,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/tra.txt"
   },
   {
@@ -2137,7 +2137,7 @@
    "first": "tri",
    "last": "un",
    "terms": 390,
-   "bytes": 70204,
+   "bytes": 70197,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/tri.txt"
   },
   {
@@ -2152,7 +2152,7 @@
    "first": "unable",
    "last": "unextended",
    "terms": 357,
-   "bytes": 60397,
+   "bytes": 60407,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/una.txt"
   },
   {
@@ -2175,7 +2175,7 @@
    "first": "unfailingly",
    "last": "unruh",
    "terms": 376,
-   "bytes": 69193,
+   "bytes": 69199,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/unf.txt"
   },
   {
@@ -2208,7 +2208,7 @@
    "first": "uns",
    "last": "vᵧ",
    "terms": 356,
-   "bytes": 59437,
+   "bytes": 59415,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/uns.txt"
   },
   {
@@ -2221,7 +2221,7 @@
    "first": "vá",
    "last": "vdid",
    "terms": 177,
-   "bytes": 33906,
+   "bytes": 33916,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/va.txt"
   },
   {
@@ -2233,7 +2233,7 @@
    "first": "vê",
    "last": "vfx",
    "terms": 220,
-   "bytes": 34384,
+   "bytes": 34394,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/ve.txt"
   },
   {
@@ -2252,7 +2252,7 @@
    "first": "vi",
    "last": "vtrue",
    "terms": 391,
-   "bytes": 65977,
+   "bytes": 65979,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/vi.txt"
   },
   {
@@ -2270,7 +2270,7 @@
    "first": "vu",
    "last": "weyl",
    "terms": 328,
-   "bytes": 67696,
+   "bytes": 67684,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/vu.txt"
   },
   {
@@ -2283,7 +2283,7 @@
    "first": "wh8eas",
    "last": "wmap",
    "terms": 278,
-   "bytes": 55248,
+   "bytes": 55763,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/wh.txt"
   },
   {
@@ -2300,8 +2300,8 @@
    "file": "search/terms/wo.txt",
    "first": "wǒ",
    "last": "yurts",
-   "terms": 314,
-   "bytes": 55814,
+   "terms": 312,
+   "bytes": 55705,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/wo.txt"
   },
   {
@@ -2312,7 +2312,7 @@
    "first": "z₀",
    "last": "zyn",
    "terms": 84,
-   "bytes": 9179,
+   "bytes": 9189,
    "url": "https://uracrom.github.io/My-Titanium-Brothers/search/terms/z.txt"
   }
  ]
