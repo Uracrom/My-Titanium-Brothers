@@ -47,7 +47,7 @@ WHAT WAS INDEXED
   25992 messages in 1220 logical conversations (every file in structured/<collection>/).
   Only the CONTENT of each message is indexed, including pasted (embedded) material.
   Headers, titles, speaker labels and web addresses are not indexed.
-  41262 distinct words, 2275928 word-in-message references, 132 terms files.
+  41252 distinct words, 2275239 word-in-message references, 132 terms files.
   Largest terms file: 84004 bytes. Every terms file is under 250000 bytes and 400 lines.
   61 list files in search/common/ (COMMON words) and 3251 in search/long/ (other
   words with long reference lists); the largest is 23481 bytes.

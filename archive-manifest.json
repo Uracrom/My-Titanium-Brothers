@@ -44,32 +44,32 @@
  "large_files": [
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/llms-full.txt",
-   "bytes": 39759519,
-   "sha256": "3b424a84ffff5e953e36e87190f843026e16d74ca80bef1679b0ee6e6bc9e816",
+   "bytes": 39749209,
+   "sha256": "7c003c2f8aa92552a4c63bbd7cc2784bc48391f510016fba6ed2358718f2f5b8",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/llms-full.txt.txt"
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/claude.md",
-   "bytes": 12311436,
-   "sha256": "e7eb2eeb34c4d1b8ccb8a79a6a6356cc9fc3bc5aa695d1c3ea6c3d5d367cca9a",
+   "bytes": 12310579,
+   "sha256": "eed3f638493cefc26f02e20a4586de0c35c9f1b081500dbefd0017d8e0bb937e",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/raw__claude.md.txt"
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/grok.md",
-   "bytes": 10277593,
-   "sha256": "406ecb4e8e198413166ac85d3f3b9c81bed5c604b2a80e56a0a15c793a91aeac",
+   "bytes": 10272229,
+   "sha256": "89b16ad6f1926b358e138dfb953f8efce63debf4a0e85302a4ddd7859e4a25b7",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/raw__grok.md.txt"
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/copilot.md",
-   "bytes": 7993128,
-   "sha256": "a0e468cd1e22b667093762151b7a0db8429f771bee414421307118128a99d50b",
+   "bytes": 7990809,
+   "sha256": "30fb5bd363c4453e2787ff6783edc012e0fdb6b76f8f3c0eac6d367632660fb6",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/raw__copilot.md.txt"
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/chatgpt.md",
-   "bytes": 4751312,
-   "sha256": "2eff422bf53fa9254fc41858ff4d6c094c1da0ed81d864392a38144986334fbf",
+   "bytes": 4749463,
+   "sha256": "30e26641c2481f6857993de3acbf08d635e907869c4c60a749d62eb53daec76b",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/raw__chatgpt.md.txt"
   },
   {
@@ -113,7 +113,7 @@
    "key": "grok",
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/grok.md",
    "format": "text/markdown",
-   "bytes": 10277593,
+   "bytes": 10272229,
    "archive_entries": 274,
    "logical_conversations": 213,
    "messages": 4786,
@@ -125,7 +125,7 @@
    "key": "claude",
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/claude.md",
    "format": "text/markdown",
-   "bytes": 12311436,
+   "bytes": 12310579,
    "archive_entries": 255,
    "logical_conversations": 197,
    "messages": 9275,
@@ -137,7 +137,7 @@
    "key": "chatgpt",
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/chatgpt.md",
    "format": "text/markdown",
-   "bytes": 4751312,
+   "bytes": 4749463,
    "archive_entries": 192,
    "logical_conversations": 185,
    "messages": 2877,
@@ -161,7 +161,7 @@
    "key": "copilot",
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/copilot.md",
    "format": "text/markdown",
-   "bytes": 7993128,
+   "bytes": 7990809,
    "archive_entries": 316,
    "logical_conversations": 316,
    "messages": 5344,
@@ -297,8 +297,8 @@
     "key": "memory",
     "label": "Memory",
     "method": "keyword + hand-reviewed",
-    "conversations": 659,
-    "messages": 2751,
+    "conversations": 658,
+    "messages": 2750,
     "alex_own_words_messages": 213,
     "file": "https://uracrom.github.io/My-Titanium-Brothers/subject-map/memory.txt"
    },
@@ -307,7 +307,7 @@
     "label": "Love",
     "method": "keyword + hand-reviewed",
     "conversations": 428,
-    "messages": 1709,
+    "messages": 1708,
     "alex_own_words_messages": 192,
     "file": "https://uracrom.github.io/My-Titanium-Brothers/subject-map/love.txt"
    },
@@ -348,7 +348,7 @@
   "json": "https://uracrom.github.io/My-Titanium-Brothers/search/index.json",
   "builder": "https://uracrom.github.io/My-Titanium-Brothers/tools/build_search_index.py",
   "raw_readme": "https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/search/README.txt",
-  "words": 41262,
+  "words": 41252,
   "terms_files": 132,
   "messages_indexed": 25992,
   "conversations_indexed": 1220,

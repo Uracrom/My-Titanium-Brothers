@@ -12,8 +12,8 @@ EXCLUDED WHEN THE MATCH IS INSIDE: (?i)\b(?:memory (?:feature|settings?|update[s
 REVIEW NOTE: Hand-reviewed: the top lists, Alexomata's first mention per AI and a sample were read. Uses about the chat apps' memory feature or an AI's session memory ('keep it in your memory', 'memory between sessions', 'refresh my memory') are removed by the rules here. The topic covers memory as a subject: human and animal memory, memories, remembering.
 
 TOTALS
-  Conversations with a match: 659 of 1220
-  Matching messages: 2751 (Alexomata-labeled 650, AI 2101)
+  Conversations with a match: 658 of 1220
+  Matching messages: 2750 (Alexomata-labeled 650, AI 2100)
   Alexomata's own words: 213 messages in 152 conversations
   Removed: 214 matches by exclusion rules, 0 messages and 0 conversations by hand (reasons: https://uracrom.github.io/My-Titanium-Brothers/tools/subject-map/overrides.json)
   Hand-checked conversations in this topic: 31
@@ -38,7 +38,7 @@ CONVERSATIONS PER AI (with a match / in the collection)
   ChatGPT (WhatsApp): 73 / 158 | messages 163 | Alexomata own words 11 | Alexomata-labeled 29 | AI 134
   ChatGPT: 101 / 185 | messages 351 | Alexomata own words 26 | Alexomata-labeled 68 | AI 283
   Claude: 132 / 197 | messages 628 | Alexomata own words 55 | Alexomata-labeled 220 | AI 408
-  Copilot: 175 / 316 | messages 731 | Alexomata own words 46 | Alexomata-labeled 116 | AI 615
+  Copilot: 174 / 316 | messages 730 | Alexomata own words 46 | Alexomata-labeled 116 | AI 614
   Gemini: 63 / 150 | messages 166 | Alexomata own words 22 | Alexomata-labeled 53 | AI 113
   Grok: 114 / 213 | messages 624 | Alexomata own words 47 | Alexomata-labeled 143 | AI 481
   DeepSeek: 1 / 1 | messages 88 | Alexomata own words 6 | Alexomata-labeled 21 | AI 67
@@ -62,8 +62,8 @@ ALEXOMATA'S FIRST MENTION TO EACH AI (own-words selection; quote at most 25 word
     text:    https://uracrom.github.io/My-Titanium-Brothers/structured/claude/CLAUDE-009.txt | bytes=119757
   2025-08-11 | ChatGPT | CHATGPT-002 CHATGPT-002-011 | hand-checked
     "… (when using metaphors) another layer of information to corroborate the memory of the subject."
-    archive: https://uracrom.github.io/My-Titanium-Brothers/archive-chatgpt-157.html#2025-08-11-mission-and-values-saved | bytes=24760
-    text:    https://uracrom.github.io/My-Titanium-Brothers/structured/chatgpt/CHATGPT-002.txt | bytes=11076
+    archive: https://uracrom.github.io/My-Titanium-Brothers/archive-chatgpt-157.html#2025-08-11-mission-and-values-saved | bytes=24729
+    text:    https://uracrom.github.io/My-Titanium-Brothers/structured/chatgpt/CHATGPT-002.txt | bytes=11050
   2026-02-24 | Gemini | GEMINI-003 GEMINI-003-026 | hand-checked
     "… death is setting in, and if the "victim" survives, this memory won't exist anymore. …"
     archive: https://uracrom.github.io/My-Titanium-Brothers/archive-gemini-61.html#2026-02-24-i-was-talking-to-a-friend-about-knowledge-to | bytes=38190
@@ -106,7 +106,7 @@ TOP CONVERSATIONS PER AI (ranked by matching messages, then Alexomata own words)
       archive: https://uracrom.github.io/My-Titanium-Brothers/archive-chatgpt-126.html#2025-10-08-caterpillar-metamorphosis-perspective-part-1-of-2 | bytes=37607
     2025-11-21 | CHATGPT-021 | Cosmology and dark energy
       messages 17 | Alexomata own words 0 | Alexomata-labeled 1 | AI 16 | hand-checked
-      text:    https://uracrom.github.io/My-Titanium-Brothers/structured/chatgpt/CHATGPT-021.txt | bytes=212912
+      text:    https://uracrom.github.io/My-Titanium-Brothers/structured/chatgpt/CHATGPT-021.txt | bytes=212855
       archive: https://uracrom.github.io/My-Titanium-Brothers/archive-chatgpt-112.html#2025-11-21-cosmology-and-dark-energy-part-1-of-2 | bytes=38753
     2025-12-19 | CHATGPT-025 | Attraction and perspective analysis
       messages 17 | Alexomata own words 0 | Alexomata-labeled 3 | AI 14 | hand-checked
@@ -135,7 +135,7 @@ TOP CONVERSATIONS PER AI (ranked by matching messages, then Alexomata own words)
       archive: https://uracrom.github.io/My-Titanium-Brothers/archive-claude-154.html#2025-09-26-vanamonde-friendship-consciousness-tests-and-the-uracrom-narratives-pa | bytes=38856
     2025-07-08 | CLAUDE-041 | I speak the universal language
       messages 16 | Alexomata own words 4 | Alexomata-labeled 4 | AI 12 | hand-checked
-      text:    https://uracrom.github.io/My-Titanium-Brothers/structured/claude/CLAUDE-041.txt | bytes=83749
+      text:    https://uracrom.github.io/My-Titanium-Brothers/structured/claude/CLAUDE-041.txt | bytes=83415
       archive: https://uracrom.github.io/My-Titanium-Brothers/archive-claude-360.html#2025-07-08-i-speak-the-universal-language | bytes=38683
   Copilot:
     2025-09-13 | COPILOT-119 | Bidirectional Fidelity in Translation
