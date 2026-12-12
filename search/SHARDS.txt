@@ -3,7 +3,7 @@ How to use: https://uracrom.github.io/My-Titanium-Brothers/search/README.txt
 Make the shard key of your word (remove accents, lowercase, apostrophes removed, every character outside a-z and 0-9 becomes _, then add _ at the end).
 Find the LONGEST key in the KEYS column that is the start of your shard key; FILE on that row is your terms file.
 Example: "titanium" -> shard key "titanium_" -> the row whose KEYS contain the longest start of "titanium_" (such as "ti" or "tit").
-41267 words in 132 terms files. Base URL for FILE: https://uracrom.github.io/My-Titanium-Brothers/ (raw mirror: https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/)
+41266 words in 132 terms files. Base URL for FILE: https://uracrom.github.io/My-Titanium-Brothers/ (raw mirror: https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/)
 
 FILE | KEYS (space-separated) | FIRST WORD | LAST WORD | WORDS | BYTES
 search/terms/0.txt | 0 | 00000000000465 | 0xffffff | 85 | 13516
@@ -15,19 +15,19 @@ search/terms/ac.txt | ac | ac | acutely | 292 | 62462
 search/terms/ad.txt | ad ae af ag ah | ad5a | ahn | 381 | 78177
 search/terms/ai.txt | ai aj ak al | ai1 | always | 315 | 49365
 search/terms/am.txt | am | ama | amygdala | 134 | 24318
-search/terms/an.txt | an ao | ana | aother | 370 | 63707
+search/terms/an.txt | an ao | ana | aother | 370 | 63755
 search/terms/ap.txt | ap aq | apagá | aquire | 241 | 38240
 search/terms/ar.txt | ar | ar | arxiv | 252 | 43196
 search/terms/as.txt | as at | às | atypical | 384 | 79509
 search/terms/au.txt | au av aw ax ay az b1 b2 b3 b4 b6 | audacious | b64encode | 274 | 48132
 search/terms/ba.txt | ba bb bc bd | baars | bd | 314 | 47656
-search/terms/be.txt | be bf bh | beach | bhs | 250 | 45943
+search/terms/be.txt | be bf bh | beach | bhs | 250 | 46237
 search/terms/bi.txt | bi bj bl | bi | blushes | 365 | 65201
 search/terms/bo.txt | bo bp | bo | bpx | 242 | 43810
 search/terms/br.txt | br bs bt | br | btn | 259 | 49516
 search/terms/bu.txt | bu bx by c0 c1 c2 c3 c4 c6 c7 c8 c9 ca_ cab cac cad cae caf cag cai cak cal cam | bubble | camus | 363 | 58375
 search/terms/can.txt | can cao cap car cas cat cau | canada | cautiousness | 383 | 67432
-search/terms/cav.txt | cav cb cc cd ce cf cg ch_ cha che | cavalga | chews | 373 | 65921
+search/terms/cav.txt | cav cb cc cd ce cf cg ch_ cha che | cavalga | chews | 373 | 66015
 search/terms/chi.txt | chi chl cho chr chu ci ck | chi | cker | 296 | 45747
 search/terms/cl.txt | cl cm cn co2 co_ coa cob coc cod coe cof | cl₀ | coffin | 391 | 71353
 search/terms/cog.txt | cog coh coi cok col com_ coma comb come comf comi comm como | cog | comoving | 341 | 63017
@@ -37,7 +37,7 @@ search/terms/cons.txt | cons | cons | consumptive | 210 | 36723
 search/terms/cont.txt | cont conu conv conw coo cop coq | conta | coqueiros | 364 | 78311
 search/terms/cor.txt | cor cos cot cou cov cow cox coz cp cq | cor | cqg | 307 | 55530
 search/terms/cr.txt | cr cs ct | crabs | ctx | 316 | 53832
-search/terms/cu.txt | cu cv cw cx cy d1 d2 d3 d4 d6 d9 d_ da db dc dd de_ | cub | de | 366 | 60346
+search/terms/cu.txt | cu cv cw cx cy d1 d2 d3 d4 d6 d9 d_ da db dc dd de_ | cub | de | 366 | 60566
 search/terms/dea.txt | dea deb dec ded dee def deg deh dei dej | deactivate | déjà | 376 | 71360
 search/terms/del.txt | del dem den deo dep der | del | derrubar | 282 | 53554
 search/terms/des.txt | des det deu | desabou | deus | 343 | 54194
@@ -54,7 +54,7 @@ search/terms/ev.txt | ev ex_ exa exc exe exf exh exi exo | ev | exotics | 337 | 
 search/terms/exp.txt | exp exq ext exu ey f1 f5 f7 f8 f9 | exp | f9e5d7 | 350 | 66778
 search/terms/fa.txt | fa fb fd | fable | fd246824 | 302 | 59307
 search/terms/fe.txt | fe ff fh | fe07 | fhis | 172 | 27376
-search/terms/fi.txt | fi | fi | fizzling | 292 | 49472
+search/terms/fi.txt | fi | fi | fizzling | 290 | 49109
 search/terms/fl.txt | fl fm | fl | fmri | 275 | 60254
 search/terms/fo.txt | fo fp fq | fo | fqxi | 354 | 66574
 search/terms/fr.txt | fr fs ft fu g2 g_ | fr | gμν | 383 | 65625
@@ -81,7 +81,7 @@ search/terms/lo.txt | lo lp lq lr ls lt lu ly m2 m3 m4 m8 ma_ mac mad mae | lo |
 search/terms/mag.txt | mag mah mai maj mak mal mam man mao map maq mar | mag | marys | 368 | 65820
 search/terms/mas.txt | mas mat mau mav maw max may maz mb mc md | mas | mdt | 180 | 35157
 search/terms/me.txt | me mg | mea | mgm | 394 | 68858
-search/terms/mi_.txt | mi_ mic mid mig mih mij mik mil mim min mio mir mis | mi | misusing | 383 | 63536
+search/terms/mi_.txt | mi_ mic mid mig mih mij mik mil mim min mio mir mis | mi | misusing | 383 | 63287
 search/terms/mit.txt | mit mix mk ml mm mn mo_ moa mob moc mod moe moi mol mom mon moo mop mor mos | mit | mostrou | 371 | 60608
 search/terms/mot.txt | mot mou mov moz mp mr ms mt mu mv my n1 n2 n3 n4 n5 | mote | n5 | 356 | 59314
 search/terms/na.txt | na nc nd | na | ndo | 196 | 30955
@@ -91,10 +91,10 @@ search/terms/ob.txt | ob oc od oe of og oh oi oj ok ol om on | obedience | onwar
 search/terms/oo.txt | oo op or os ot | oo | otter | 351 | 65562
 search/terms/ou.txt | ou ov ow ox oz p0 p5 pa_ pac pad | ou | pádua | 387 | 56262
 search/terms/pag.txt | pag pai pal pam pan pao pap par pas | paga | pasture | 389 | 70905
-search/terms/pat.txt | pat pau pav paw pay paz pb pc pd pe_ pea peb pec ped pee peg peh pei pej pel pen peo pep peq | patagonia | pequenos | 258 | 44620
+search/terms/pat.txt | pat pau pav paw pay paz pb pc pd pe_ pea peb pec ped pee peg peh pei pej pel pen peo pep peq | patagonia | pequenos | 258 | 44953
 search/terms/per.txt | per pes pet pey pf | per | pfo | 322 | 57794
-search/terms/ph.txt | ph pi pk | ph | pkg | 285 | 55372
-search/terms/pl.txt | pl pm pn po_ poa poc pod poe poi pok pol pom pon | pl | pontys | 390 | 69668
+search/terms/ph.txt | ph pi pk | ph | pkg | 285 | 55516
+search/terms/pl.txt | pl pm pn po_ poa poc pod poe poi pok pol pom pon | pl | pontys | 390 | 69703
 search/terms/poo.txt | poo pop por pos pot pou pov pow pox pp pq pr_ pra | poof | prazo | 317 | 56058
 search/terms/pre.txt | pre | pre | preythe | 363 | 61072
 search/terms/pri.txt | pri pro_ proa prob proc prod prof prog proh proi proj prok prol prom pron proo | price | prookes | 339 | 71935
@@ -104,13 +104,13 @@ search/terms/q.txt | q r0 r1 r2 r3 | q₀ | r³ | 259 | 38584
 search/terms/ra.txt | ra rb rc re_ rea | ra | reawakens | 370 | 72671
 search/terms/reb.txt | reb rec | rebalance | recycling | 337 | 61490
 search/terms/red.txt | red ree ref reg reh | red | reheats | 358 | 61450
-search/terms/rei.txt | rei rej rek rel rem ren reo | reidentification | reorients | 323 | 68506
+search/terms/rei.txt | rei rej rek rel rem ren reo | reidentification | reorients | 323 | 69885
 search/terms/rep.txt | rep req rer | repaid | rerun | 185 | 42561
 search/terms/res.txt | res ret reu | res | reusing | 362 | 78516
 search/terms/rev.txt | rev rew rex rey rg rh ri rl rm rn | reveal | rnas | 328 | 65988
 search/terms/ro.txt | ro rp rs rt ru rv rw ry s0 s1 s2 s3 s4 s8 | road | s8 | 303 | 50708
-search/terms/sa.txt | sa | saatchi | says | 280 | 45272
-search/terms/sc.txt | sc sd se_ sea seb sec sed see sef seg seh sei sej | scaffold | sejam | 389 | 79915
+search/terms/sa.txt | sa | saatchi | says | 281 | 45420
+search/terms/sc.txt | sc sd se_ sea seb sec sed see sef seg seh sei sej | scaffold | sejam | 389 | 80385
 search/terms/sel.txt | sel sem sen seo sep seq ser ses set seu sev sew sex sf sg | selada | sgr | 317 | 61819
 search/terms/sh.txt | sh | shackles | shyest | 277 | 61222
 search/terms/si.txt | si sk | si | skyward | 384 | 71435
@@ -135,7 +135,7 @@ search/terms/va.txt | va vc vd | vá | vdid | 177 | 33916
 search/terms/ve.txt | ve vf | vê | vfx | 220 | 34394
 search/terms/vi.txt | vi vl vm vo vp vq vr vs vt | vi | vtrue | 391 | 65987
 search/terms/vu.txt | vu vv vw vx vy w0 wa we | vu | weyl | 328 | 67739
-search/terms/wh.txt | wh wi wm | wh8eas | wmap | 278 | 55695
+search/terms/wh.txt | wh wi wm | wh8eas | wmap | 278 | 55788
 search/terms/wo.txt | wo wp wr ws wu wv x y | wǒ | yurts | 314 | 55824
 search/terms/z.txt | z | z₀ | zyn | 84 | 9189
 
