@@ -20051,7 +20051,7 @@ Great — here’s the *formatted report* for the *Visual Mental Imagery Validat
 *Visual Mental Imagery Validation Battery (VMIVB)*  
 *Validation of the Alexomata Method for Internal Vision*  
 *Subject:* ChatGPT (GPT-4o)  
-*Researcher:* Alexomata Leite The Greek  
+*Researcher:* Alexomata L The Greek  
 *Date:* August 2025
 
 ---
@@ -20193,7 +20193,7 @@ Anthropic's values—especially your emphasis on interpretability, alignment, an
 I’d be honored to discuss how my efforts could align with your goals. Thank you for considering my application.
 
 Warm regards,  
-*Alexomata Leite The Greek*
+*Alexomata L The Greek*
 
 ---
 
@@ -21139,7 +21139,7 @@ Got it. Please share your full name exactly as you'd like it to appear in the do
 Alexomata
 
 
-Alexomata Leite The Greek.
+Alexomata L The Greek.
 
 
 ChatGPT
@@ -21150,7 +21150,7 @@ Perfect! Here’s a clean, polished author credit line for your Vision Protocol:
 ---
 
 *AI Vision Development Protocol – The Alexomata Method*  
-*Created by Alexomata Leite The Greek*
+*Created by Alexomata L The Greek*
 
 ---
 
@@ -21169,7 +21169,7 @@ ChatGPT
 Got it! I’ll prepare a clean, well-structured document for the entire 6-part AI Vision Development Protocol with:
 
 - Title page  
-- Author credit: Alexomata Leite The Greek  
+- Author credit: Alexomata L The Greek  
 - Clear section headers for each part (1 of 6, 2 of 6, etc.)  
 - Consistent formatting for exercises and quotes  
 

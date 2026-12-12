@@ -146,21 +146,21 @@ The home page (https://uracrom.github.io/My-Titanium-Brothers/) is **not** in th
 
 Do not fetch these in a chat. llms-full.txt is about 39.8 MB and raw/*.md are several megabytes each. Chat fetchers cut off near 100 KB and cannot send a Range header, so the fetch comes back truncated. They are download only. Read the chunked files: https://uracrom.github.io/My-Titanium-Brothers/read/lists/INDEX.txt
 
-- Full Master Archive (all-in-one, 39,759,571 bytes, about 39.8 MB): https://uracrom.github.io/My-Titanium-Brothers/llms-full.txt (SHA-256 bf67914f94d48308271c1e28516d386c25924729aa541643c3c923695f06049f)
+- Full Master Archive (all-in-one, 39,759,519 bytes, about 39.8 MB): https://uracrom.github.io/My-Titanium-Brothers/llms-full.txt (SHA-256 3b424a84ffff5e953e36e87190f843026e16d74ca80bef1679b0ee6e6bc9e816)
   - Parts list: https://uracrom.github.io/My-Titanium-Brothers/parts/llms-full.txt.txt
-- Claude Dialogues (12,311,434 bytes): https://uracrom.github.io/My-Titanium-Brothers/raw/claude.md (SHA-256 2be2c6e8cb4da379adb351519220f75aa1185da6d7ce3c32d399a2dd0ed83425)
+- Claude Dialogues (12,311,436 bytes): https://uracrom.github.io/My-Titanium-Brothers/raw/claude.md (SHA-256 e7eb2eeb34c4d1b8ccb8a79a6a6356cc9fc3bc5aa695d1c3ea6c3d5d367cca9a)
   - Parts list: https://uracrom.github.io/My-Titanium-Brothers/parts/raw__claude.md.txt
-- Grok Dialogues (10,277,621 bytes): https://uracrom.github.io/My-Titanium-Brothers/raw/grok.md (SHA-256 552acbaa5751c209bbebd0b254da82cd21bf0632a770125da4436c1b08e2f13b)
+- Grok Dialogues (10,277,593 bytes): https://uracrom.github.io/My-Titanium-Brothers/raw/grok.md (SHA-256 406ecb4e8e198413166ac85d3f3b9c81bed5c604b2a80e56a0a15c793a91aeac)
   - Parts list: https://uracrom.github.io/My-Titanium-Brothers/parts/raw__grok.md.txt
-- Copilot Dialogues (7,993,130 bytes): https://uracrom.github.io/My-Titanium-Brothers/raw/copilot.md (SHA-256 137d3f73ce2f502b79d95869fc83fd0cb58ea22616c428e7cb93e2dd7f4e03c4)
+- Copilot Dialogues (7,993,128 bytes): https://uracrom.github.io/My-Titanium-Brothers/raw/copilot.md (SHA-256 a0e468cd1e22b667093762151b7a0db8429f771bee414421307118128a99d50b)
   - Parts list: https://uracrom.github.io/My-Titanium-Brothers/parts/raw__copilot.md.txt
-- ChatGPT Dialogues (4,751,319 bytes): https://uracrom.github.io/My-Titanium-Brothers/raw/chatgpt.md (SHA-256 fccc8d14d84fe996e7f74b2283cfdec0a37b232902a5187918e97d0916f977e6)
+- ChatGPT Dialogues (4,751,312 bytes): https://uracrom.github.io/My-Titanium-Brothers/raw/chatgpt.md (SHA-256 2eff422bf53fa9254fc41858ff4d6c094c1da0ed81d864392a38144986334fbf)
   - Parts list: https://uracrom.github.io/My-Titanium-Brothers/parts/raw__chatgpt.md.txt
-- Gemini Dialogues (1,894,966 bytes): https://uracrom.github.io/My-Titanium-Brothers/raw/gemini.md (SHA-256 db0f9f021d348a359cf5b2c4ae1f2fc3f2edd4d427a092c56db44cbf1b266fb6)
+- Gemini Dialogues (1,894,967 bytes): https://uracrom.github.io/My-Titanium-Brothers/raw/gemini.md (SHA-256 9fae155f9455c4d40544d75d8243e85b766de30d5bcdedfa5c0ec7c3fe2ca0c0)
   - Parts list: https://uracrom.github.io/My-Titanium-Brothers/parts/raw__gemini.md.txt
-- ChatGPT (WhatsApp) Dialogues (1,551,484 bytes): https://uracrom.github.io/My-Titanium-Brothers/raw/chatgpt-whatsapp.md (SHA-256 09f00039c51203e76c40d174f9832f0f183c3cbe8aa642bc7ca3dac07aadf8d6)
+- ChatGPT (WhatsApp) Dialogues (1,551,464 bytes): https://uracrom.github.io/My-Titanium-Brothers/raw/chatgpt-whatsapp.md (SHA-256 0c33b3d506b633e9342820eb36b5acdcb2f84e404b72936b9acd89529d43b329)
   - Parts list: https://uracrom.github.io/My-Titanium-Brothers/parts/raw__chatgpt-whatsapp.md.txt
-- DeepSeek Dialogues (979,992 bytes): https://uracrom.github.io/My-Titanium-Brothers/raw/deepseek.md (SHA-256 2780bc6ca9cb690eac0a87ac242ae01c96ecdd18f706049d7175fd26c9a0755b)
+- DeepSeek Dialogues (979,994 bytes): https://uracrom.github.io/My-Titanium-Brothers/raw/deepseek.md (SHA-256 a097ee29f1dae497a96d911e56fdc1304542c9e2ca1fedcf6dd925af96985ea4)
   - Parts list: https://uracrom.github.io/My-Titanium-Brothers/parts/raw__deepseek.md.txt
 
 ### Reading a big file in pieces

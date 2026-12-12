@@ -3,7 +3,7 @@ FILE: https://uracrom.github.io/My-Titanium-Brothers/subject-map.json
 RAW: https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/subject-map.json
 BYTES: 2549779
 LINES: 79410
-SHA256: 81efe0a7ecc465e1b70d81401ccffcd97acbdf5183daeb3b24c79ac02c13f8c4
+SHA256: 0c1698d582f082eb76119d10b03d5f71ecb8bce07b5a00cfcea0d0eb38229854
 ENDS_WITH_NEWLINE: yes
 LAST_16_BYTES_HEX: 7d0a2020205d0a20207d0a205d0a7d0a
 END-OF-FILE MARKER (last non-empty line, first 70 characters): }
@@ -25,11 +25,11 @@ HOW TO KNOW YOU HAVE IT ALL, AND HOW TO RESUME
   Each part has its own SHA256, so a part can be checked on its own.
 
 PART | START_BYTE | END_BYTE | BYTES | START_LINE | END_LINE | SHA256 | START OF FIRST LINE
-001 | 0 | 499978 | 499979 | 1 | 15588 | d45273a32c7c69d99bc26c5d183fea605bf6019a525b8a32a5e5ca005f7603f7 | {
-002 | 499979 | 999960 | 499982 | 15589 | 31196 | 9631746f6fd11cd8c99ad513973012e1793d67ac2d0e994ccdebb67dcd1dafa8 |      "ai": "ChatGPT (WhatsApp)",
-003 | 999961 | 1499926 | 499966 | 31197 | 46677 | 96275c901f037d40b38b7123e77f91809fe8c7bdf3bf361cd69541f3bd2a4326 |      "id": "GEMINI-068",
-004 | 1499927 | 1999917 | 499991 | 46678 | 62164 | 6e60663366b6deb1e43930ced2bf17dce0810a4fab3b190950595de83a7321b8 |      "archive": "https://uracrom.github.io/My-Titanium-Brothers/archiv...
-005 | 1999918 | 2499917 | 500000 | 62165 | 77878 | f490859ff1f16e9d2be296b1ac87469924fb9e9913d3ccef9b2a4dbd887b08b7 |       "GROK-083-066",
-006 | 2499918 | 2549778 | 49861 | 77879 | 79410 | 4583c45b9aab934aff322f64259c3919789e6cc3978c06c259ff4bac93c3213d |      "occurrences": 3,
+001 | 0 | 499978 | 499979 | 1 | 15588 | fe7d25dbb278a3774c08485d516363d7ce4babef58a891644ed3790883e72626 | {
+002 | 499979 | 999960 | 499982 | 15589 | 31196 | 37e3dbd81643e121346eddea780313f66d49db423446661ff3085682217ff88e |      "ai": "ChatGPT (WhatsApp)",
+003 | 999961 | 1499926 | 499966 | 31197 | 46677 | 1d53d4f38eb6d5321c26fa9d8230bccdacb8929bd14cb3423507cc225d95ef37 |      "id": "GEMINI-068",
+004 | 1499927 | 1999917 | 499991 | 46678 | 62164 | 18761d3d8377fb4a8cd5331d39cabb44b50025aa6f43727701de0bae27991b64 |      "archive": "https://uracrom.github.io/My-Titanium-Brothers/archiv...
+005 | 1999918 | 2499917 | 500000 | 62165 | 77878 | 1e1d9b16b0683e3e3cf6e26d68530ff7c8d423d95586fc6bdbf0c7d5e831fb2e |       "GROK-083-066",
+006 | 2499918 | 2549778 | 49861 | 77879 | 79410 | 66f8bdff9a697deeb805a3cf375ba3b3f3eb65fcc790ee90aabbb9704b4f948a |      "occurrences": 3,
 
 END OF PARTS LIST (6 parts, 2549779 bytes in total)
