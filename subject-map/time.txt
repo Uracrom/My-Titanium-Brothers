@@ -12,11 +12,11 @@ EXCLUDED WHEN THE MATCH IS INSIDE: (?i)\b(?:every|each|this|next|last|first|the 
 REVIEW NOTE: Hand-reviewed: the top lists, Alexomata's first mention per AI and a sample were read. Clock and scheduling phrases ('at that time was', 'save time', 'time is ticking', 'timeless') are removed by the rules here. The topic covers time as a subject: time and space, spacetime, the nature of time.
 
 TOTALS
-  Conversations with a match: 553 of 1220
-  Matching messages: 2549 (Alexomata-labeled 716, AI 1833)
+  Conversations with a match: 551 of 1215
+  Matching messages: 2544 (Alexomata-labeled 714, AI 1830)
   Alexomata's own words: 342 messages in 192 conversations
-  For comparison, the plain word alone appears in 7753 messages; those are not counted.
-  Removed: 405 matches by exclusion rules, 0 messages and 0 conversations by hand (reasons: https://uracrom.github.io/My-Titanium-Brothers/tools/subject-map/overrides.json)
+  For comparison, the plain word alone appears in 7688 messages; those are not counted.
+  Removed: 386 matches by exclusion rules, 0 messages and 0 conversations by hand (reasons: https://uracrom.github.io/My-Titanium-Brothers/tools/subject-map/overrides.json)
   Hand-checked conversations in this topic: 34
 
 SIZES
@@ -36,12 +36,12 @@ FIRST MATCH IN ALEXOMATA'S OWN WORDS: 2025-05-20 | ChatGPT (WhatsApp) | CHATGPT-
   archive: https://uracrom.github.io/My-Titanium-Brothers/archive-chatgpt-whatsapp-48.html#2025-05-20-summarizing-an-author-s-books-c2 | bytes=39226
 
 CONVERSATIONS PER AI (with a match / in the collection)
-  ChatGPT (WhatsApp): 62 / 158 | messages 149 | Alexomata own words 22 | Alexomata-labeled 45 | AI 104
+  ChatGPT (WhatsApp): 61 / 158 | messages 147 | Alexomata own words 22 | Alexomata-labeled 43 | AI 104
   ChatGPT: 77 / 185 | messages 306 | Alexomata own words 47 | Alexomata-labeled 86 | AI 220
-  Claude: 105 / 197 | messages 762 | Alexomata own words 115 | Alexomata-labeled 226 | AI 536
+  Claude: 105 / 195 | messages 762 | Alexomata own words 115 | Alexomata-labeled 226 | AI 536
   Copilot: 138 / 316 | messages 571 | Alexomata own words 74 | Alexomata-labeled 159 | AI 412
   Gemini: 65 / 150 | messages 141 | Alexomata own words 16 | Alexomata-labeled 36 | AI 105
-  Grok: 105 / 213 | messages 544 | Alexomata own words 60 | Alexomata-labeled 144 | AI 400
+  Grok: 104 / 210 | messages 541 | Alexomata own words 60 | Alexomata-labeled 144 | AI 397
   DeepSeek: 1 / 1 | messages 76 | Alexomata own words 8 | Alexomata-labeled 20 | AI 56
 
 ALEXOMATA'S FIRST MENTION TO EACH AI (own-words selection; quote at most 25 words, exactly as written; … marks a cut)
@@ -132,12 +132,12 @@ TOP CONVERSATIONS PER AI (ranked by matching messages, then Alexomata own words)
       archive: https://uracrom.github.io/My-Titanium-Brothers/archive-claude-103.html#2025-10-21-threshold-meets-helix-logic-over-flattery-and-the-revised-zero-barrier-c2 | bytes=30972
     2025-09-30 | CLAUDE-123 | Five questions, a testimony from Grok and the mountain climb
       messages 30 | Alexomata own words 1 | Alexomata-labeled 4 | AI 26 | hand-checked
-      text:    https://uracrom.github.io/My-Titanium-Brothers/structured/claude/CLAUDE-123.txt | bytes=473104
-      archive: https://uracrom.github.io/My-Titanium-Brothers/archive-claude-132.html#2025-09-30-five-questions-a-testimony-from-grok-and-the-mountain-climb-part-1-of- | bytes=39174
+      text:    https://uracrom.github.io/My-Titanium-Brothers/structured/claude/CLAUDE-123.txt | bytes=473093
+      archive: https://uracrom.github.io/My-Titanium-Brothers/archive-claude-132.html#2025-09-30-five-questions-a-testimony-from-grok-and-the-mountain-climb-part-1-of- | bytes=39114
     2025-09-29 | CLAUDE-122 | A friend's questions, a mind's eye and the complete cosmology
       messages 27 | Alexomata own words 2 | Alexomata-labeled 5 | AI 22 | hand-checked
-      text:    https://uracrom.github.io/My-Titanium-Brothers/structured/claude/CLAUDE-122.txt | bytes=326296
-      archive: https://uracrom.github.io/My-Titanium-Brothers/archive-claude-145.html#2025-09-29-a-friend-s-questions-a-mind-s-eye-and-the-complete-cosmology-part-1-of | bytes=32271
+      text:    https://uracrom.github.io/My-Titanium-Brothers/structured/claude/CLAUDE-122.txt | bytes=325155
+      archive: https://uracrom.github.io/My-Titanium-Brothers/archive-claude-145.html#2025-09-29-a-friend-s-questions-a-mind-s-eye-and-the-complete-cosmology-part-1-of | bytes=31074
   Copilot:
     2025-10-23 | COPILOT-129 | Comparing AI Relational Styles and Symbolic Cognition
       messages 42 | Alexomata own words 1 | Alexomata-labeled 13 | AI 29 | hand-checked

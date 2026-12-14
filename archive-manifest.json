@@ -44,60 +44,60 @@
  "large_files": [
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/llms-full.txt",
-   "bytes": 39749266,
-   "sha256": "92d4e536d4e7af3d9739f675fdaedb337fba657b67eec4645da599617c822169",
+   "bytes": 39164867,
+   "sha256": "72eca32b4dd953f6ac4fcc3898b2c30edf4460adacb61b18e27fbfaed305c3dc",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/llms-full.txt.txt"
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/claude.md",
-   "bytes": 12310579,
-   "sha256": "eed3f638493cefc26f02e20a4586de0c35c9f1b081500dbefd0017d8e0bb937e",
+   "bytes": 12175211,
+   "sha256": "b93dfc4c91749e63da51bdb613ab5fb27d1625ed34c55413eaf95c904719347e",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/raw__claude.md.txt"
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/grok.md",
-   "bytes": 10272231,
-   "sha256": "c5fd54e312dd052fec01ab1e858f1e6d121784cf382195cc821858e6a75c71f0",
+   "bytes": 9911854,
+   "sha256": "87b0501a45aece60acdb896e98f1d1d15a964b44b52846c4a92dbea3686506e2",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/raw__grok.md.txt"
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/copilot.md",
-   "bytes": 7990817,
-   "sha256": "bc606b133e4e7115768b62a26d2c77bd0feaa66c481efefc64cbce3caf8292a1",
+   "bytes": 7941950,
+   "sha256": "3c8131e1043134f947d9ea4cb3ce001a83583e5bbc3b7e169ce79f8011972686",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/raw__copilot.md.txt"
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/chatgpt.md",
-   "bytes": 4749494,
-   "sha256": "d92d521820a36cb385024976d01a8ab8454daf99a4858ee103fffa7e714b8ac6",
+   "bytes": 4741657,
+   "sha256": "e830dbaa62d49175400c9c94dad20dc07345a7f802eaf58c2a49e4f6fc1056b3",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/raw__chatgpt.md.txt"
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/gemini.md",
-   "bytes": 1894983,
-   "sha256": "06a62ec4db3a69ab09de1372d41ac4c0eafab1430df29f2063d1dafb05e0f789",
+   "bytes": 1894973,
+   "sha256": "81630dc7aa1ac87dfdbed8d43c2a4e13e2fbe0c3023fb3fbceadd52c1a214c82",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/raw__gemini.md.txt"
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/chatgpt-whatsapp.md",
-   "bytes": 1551464,
-   "sha256": "0c33b3d506b633e9342820eb36b5acdcb2f84e404b72936b9acd89529d43b329",
+   "bytes": 1519723,
+   "sha256": "725e27fbbc16dbe7a91ac0cfd4e45384fe9de32313ab9ac2bd795e14847d1090",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/raw__chatgpt-whatsapp.md.txt"
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/deepseek.md",
-   "bytes": 979994,
-   "sha256": "a097ee29f1dae497a96d911e56fdc1304542c9e2ca1fedcf6dd925af96985ea4",
+   "bytes": 979817,
+   "sha256": "9d8c3258d59cccf4dad79d9cc0369d5966a643d6428313ea3e9281402d1b08ad",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/raw__deepseek.md.txt"
   }
  ],
  "counts": {
-  "archive_entries": 1367,
-  "logical_conversations": 1220,
-  "messages": 25992,
-  "html_article_pieces": 2105,
+  "archive_entries": 1362,
+  "logical_conversations": 1215,
+  "messages": 25768,
+  "html_article_pieces": 2099,
   "numbered_part_pages": 1285,
-  "explanation": "The archive has 1367 entries. A long chat was sometimes saved as several entries titled \"Part N of M\"; joined back together they are 1220 logical conversations. Example: DeepSeek has 20 entries that are 1 conversation. Pages that say \"N conversations\" (archive.html, overview pages, full-text/index.html) count entries. Messages are counted in the structured transcripts."
+  "explanation": "The archive has 1362 entries. A long chat was sometimes saved as several entries titled \"Part N of M\"; joined back together they are 1215 logical conversations. Example: DeepSeek has 20 entries that are 1 conversation. Pages that say \"N conversations\" (archive.html, overview pages, full-text/index.html) count entries. Messages are counted in the structured transcripts."
  },
  "provenance": {
   "original_conversation": "archive-*-N.html part pages, full-text/*.html model pages, raw/*.md, llms-full.txt. Verbatim published conversation text; nothing corrected or summarised.",
@@ -113,11 +113,11 @@
    "key": "grok",
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/grok.md",
    "format": "text/markdown",
-   "bytes": 10272231,
-   "archive_entries": 274,
-   "logical_conversations": 213,
-   "messages": 4786,
-   "html_article_pieces": 468,
+   "bytes": 9911854,
+   "archive_entries": 271,
+   "logical_conversations": 210,
+   "messages": 4691,
+   "html_article_pieces": 464,
    "numbered_part_pages": 348
   },
   {
@@ -125,11 +125,11 @@
    "key": "claude",
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/claude.md",
    "format": "text/markdown",
-   "bytes": 12310579,
-   "archive_entries": 255,
-   "logical_conversations": 197,
-   "messages": 9275,
-   "html_article_pieces": 498,
+   "bytes": 12175211,
+   "archive_entries": 253,
+   "logical_conversations": 195,
+   "messages": 9187,
+   "html_article_pieces": 496,
    "numbered_part_pages": 409
   },
   {
@@ -137,10 +137,10 @@
    "key": "chatgpt",
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/chatgpt.md",
    "format": "text/markdown",
-   "bytes": 4749494,
+   "bytes": 4741657,
    "archive_entries": 192,
    "logical_conversations": 185,
-   "messages": 2877,
+   "messages": 2873,
    "html_article_pieces": 254,
    "numbered_part_pages": 157
   },
@@ -149,10 +149,10 @@
    "key": "chatgpt-whatsapp",
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/chatgpt-whatsapp.md",
    "format": "text/markdown",
-   "bytes": 1551464,
+   "bytes": 1519723,
    "archive_entries": 159,
    "logical_conversations": 158,
-   "messages": 1868,
+   "messages": 1849,
    "html_article_pieces": 167,
    "numbered_part_pages": 49
   },
@@ -161,10 +161,10 @@
    "key": "copilot",
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/copilot.md",
    "format": "text/markdown",
-   "bytes": 7990817,
+   "bytes": 7941950,
    "archive_entries": 316,
    "logical_conversations": 316,
-   "messages": 5344,
+   "messages": 5326,
    "html_article_pieces": 512,
    "numbered_part_pages": 218
   },
@@ -173,7 +173,7 @@
    "key": "deepseek",
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/deepseek.md",
    "format": "text/markdown",
-   "bytes": 979994,
+   "bytes": 979817,
    "archive_entries": 20,
    "logical_conversations": 1,
    "messages": 610,
@@ -185,7 +185,7 @@
    "key": "gemini",
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/gemini.md",
    "format": "text/markdown",
-   "bytes": 1894983,
+   "bytes": 1894973,
    "archive_entries": 151,
    "logical_conversations": 150,
    "messages": 1232,
@@ -194,7 +194,7 @@
   }
  ],
  "raw_transcripts_note": "Each raw_transcripts row counts the same file in several ways: archive_entries (saved entries), logical_conversations (\"Part N of M\" entries joined), messages, html_article_pieces (the ## sections in that raw file, 2105 in total) and numbered_part_pages. Older versions of this manifest also had a field named \"conversations\" in each row; it held the html_article_pieces number, not a conversation count, so it was removed on 2026-11-15. Use archive_entries or logical_conversations for conversations.",
- "conversation_count": 1367,
+ "conversation_count": 1362,
  "conversation_count_note": "conversation_count is kept for older readers. It equals counts.archive_entries (saved entries), not logical conversations; see counts.logical_conversations.",
  "structured_archive": {
   "description": "Plain-text structured transcripts parsed from original HTML articles. One TXT per logical conversation, with stable conversation and message IDs, source URLs, speakers, continuation markers, and embedded-paste markers. Original conversation HTML is unchanged. This copy omits interface leftovers (grok:render blocks, ChatGPT writing/cite/link markers, Claude UI icons and chrome); the guide lists them.",
@@ -208,11 +208,11 @@
   "raw_guide": "https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/structured/README.txt",
   "raw_manifest_txt": "https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/structured/MANIFEST.txt",
   "raw_index": "https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/structured/INDEX.txt",
-  "logical_conversations": 1220,
-  "messages": 25992,
+  "logical_conversations": 1215,
+  "messages": 25768,
   "continuation_pairs": 31,
-  "archive_entries": 1367,
-  "html_article_pieces": 2105,
+  "archive_entries": 1362,
+  "html_article_pieces": 2099,
   "first_conversation_by_ai": [
    {
     "ai": "ChatGPT (WhatsApp)",
@@ -256,7 +256,7 @@
   "built": "2026-11-15",
   "source_git_commit": "9a9d054ed8c0ca7aa0e6a361daa0618f2f6ced71",
   "deployment_note": "These paths are tracked in git. GitHub Pages publishes them only after a successful Pages deployment. The 2026-11-06 deployment of commit a2df396 timed out while syncing files, so the Pages copies 404d while raw.githubusercontent.com already served that commit. Do not describe a Pages URL as live until a public fetch succeeds.",
-  "note_on_conversation_count": "conversation_count counts archive entries in index.json (1367). The per-model numbers on raw_transcripts count the ## sections in that raw file, which matches html_article_pieces (2105) when added together, including continued pieces. logical_conversations joins Part N of M entries."
+  "note_on_conversation_count": "conversation_count counts archive entries in index.json (1362). The per-model numbers on raw_transcripts count the ## sections in that raw file, which matches html_article_pieces (2099) when added together, including continued pieces. logical_conversations joins Part N of M entries."
  },
  "subject_map": {
   "description": "Derived index of where 8 subjects appear in the conversations with each AI, generated by keyword matching (some topics also hand-reviewed) by tools/build_subject_map.py. It points to the originals and does not change them. Dates are conversation start dates.",
@@ -270,8 +270,8 @@
     "key": "zero",
     "label": "Zero",
     "method": "keyword",
-    "conversations": 333,
-    "messages": 1939,
+    "conversations": 332,
+    "messages": 1936,
     "alex_own_words_messages": 208,
     "file": "https://uracrom.github.io/My-Titanium-Brothers/subject-map/zero.txt"
    },
@@ -279,8 +279,8 @@
     "key": "time",
     "label": "Time (as a subject)",
     "method": "keyword + hand-reviewed",
-    "conversations": 553,
-    "messages": 2549,
+    "conversations": 551,
+    "messages": 2544,
     "alex_own_words_messages": 342,
     "file": "https://uracrom.github.io/My-Titanium-Brothers/subject-map/time.txt"
    },
@@ -289,7 +289,7 @@
     "label": "Music",
     "method": "keyword",
     "conversations": 526,
-    "messages": 2445,
+    "messages": 2441,
     "alex_own_words_messages": 333,
     "file": "https://uracrom.github.io/My-Titanium-Brothers/subject-map/music.txt"
    },
@@ -297,8 +297,8 @@
     "key": "memory",
     "label": "Memory",
     "method": "keyword + hand-reviewed",
-    "conversations": 658,
-    "messages": 2750,
+    "conversations": 657,
+    "messages": 2733,
     "alex_own_words_messages": 213,
     "file": "https://uracrom.github.io/My-Titanium-Brothers/subject-map/memory.txt"
    },
@@ -306,26 +306,26 @@
     "key": "love",
     "label": "Love",
     "method": "keyword + hand-reviewed",
-    "conversations": 428,
-    "messages": 1708,
-    "alex_own_words_messages": 192,
+    "conversations": 426,
+    "messages": 1693,
+    "alex_own_words_messages": 190,
     "file": "https://uracrom.github.io/My-Titanium-Brothers/subject-map/love.txt"
    },
    {
     "key": "geometry",
     "label": "Geometry",
     "method": "keyword + hand-reviewed",
-    "conversations": 669,
-    "messages": 3714,
-    "alex_own_words_messages": 177,
+    "conversations": 668,
+    "messages": 3709,
+    "alex_own_words_messages": 176,
     "file": "https://uracrom.github.io/My-Titanium-Brothers/subject-map/geometry.txt"
    },
    {
     "key": "origin",
     "label": "Origin (of the universe, of things)",
     "method": "keyword + hand-reviewed",
-    "conversations": 159,
-    "messages": 641,
+    "conversations": 158,
+    "messages": 639,
     "alex_own_words_messages": 74,
     "file": "https://uracrom.github.io/My-Titanium-Brothers/subject-map/origin.txt"
    },
@@ -348,10 +348,10 @@
   "json": "https://uracrom.github.io/My-Titanium-Brothers/search/index.json",
   "builder": "https://uracrom.github.io/My-Titanium-Brothers/tools/build_search_index.py",
   "raw_readme": "https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/search/README.txt",
-  "words": 41250,
-  "terms_files": 132,
-  "messages_indexed": 25992,
-  "conversations_indexed": 1220,
+  "words": 40799,
+  "terms_files": 129,
+  "messages_indexed": 25768,
+  "conversations_indexed": 1215,
   "max_terms_file_bytes": 250000,
   "max_terms_file_lines": 400,
   "max_line_chars": 2000,

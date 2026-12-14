@@ -12,7 +12,7 @@ ChatGPT, ChatGPT (WhatsApp), Copilot, DeepSeek, Gemini) in a few fetches:
 Every result is a stable conversation ID and message ID from structured/ (see structured/README.txt).
 
 FOR VERY FREQUENT WORDS SUCH AS "time": READ THIS FIRST
-  Words found in more than 3000 messages are COMMON. "time" is in 7497 messages, so its list gives
+  Words found in more than 3000 messages are COMMON. "time" is in 7437 messages, so its list gives
   only conversation IDs, not message numbers. Pair such a word with a rarer word from the passage
   you want (see EXACT-PHRASE SEARCH below), or, for a broad subject such as Time, start with the
   subject map, a derived index of 8 subjects: https://uracrom.github.io/My-Titanium-Brothers/subject-map/INDEX.txt
@@ -25,32 +25,32 @@ LONG REFERENCE LISTS LIVE IN THEIR OWN FILES
 
 EXAMPLE: FIND ZERO AND TIME IN FOUR FETCHES (real data from this build)
   Fetch 1: https://uracrom.github.io/My-Titanium-Brothers/search/SHARDS.txt
-    "zero" -> shard key "zero_" -> longest listed key "z" -> search/terms/z.txt (keys: z)
+    "zero" -> shard key "zero_" -> longest listed key "z" -> search/terms/wo.txt (keys: wo wp wr ws wu x y z)
     "time" -> shard key "time_" -> longest listed key "ti" -> search/terms/ti.txt
-  Fetch 2: https://uracrom.github.io/My-Titanium-Brothers/search/terms/z.txt, the line that starts with "zero | ":
-    zero | 2076 | 479 | 372 | MESSAGES | SEE search/long/zero.txt (bytes=14323)
-    = 2076 messages in 372 conversations; in 479 of them the word is in Alexomata's own text (marked *).
+  Fetch 2: https://uracrom.github.io/My-Titanium-Brothers/search/terms/wo.txt, the line that starts with "zero | ":
+    zero | 2073 | 479 | 371 | MESSAGES | SEE search/long/zero.txt (bytes=14301)
+    = 2073 messages in 371 conversations; in 479 of them the word is in Alexomata's own text (marked *).
   Fetch 3: https://uracrom.github.io/My-Titanium-Brothers/search/long/zero.txt (the full list for "zero"), whose references begin:
     CHATGPT-007:015*,016,018,029*; ...
     CHATGPT-007:015* means message CHATGPT-007-015, and Alexomata wrote it.
   Fetch 4: https://uracrom.github.io/My-Titanium-Brothers/structured/chatgpt/CHATGPT-007.txt
     then find the line "----- BEGIN MESSAGE CHATGPT-007-015 -----" and read to "----- END MESSAGE CHATGPT-007-015 -----".
   Time: in https://uracrom.github.io/My-Titanium-Brothers/search/terms/ti.txt the line is
-    time | 7497 | 2349 | 990 | COMMON | SEE search/common/time.txt (bytes=16995)
-    = 7497 messages in 990 conversations, COMMON: its list gives only conversation IDs with a count of messages, no message numbers.
+    time | 7437 | 2336 | 985 | COMMON | SEE search/common/time.txt (bytes=16899)
+    = 7437 messages in 985 conversations, COMMON: its list gives only conversation IDs with a count of messages, no message numbers.
     So for Time as a subject, fetch https://uracrom.github.io/My-Titanium-Brothers/subject-map/time.txt instead. It is a derived
     index (keyword matching + hand review) of messages that talk about time itself, with Alexomata's first
     mention to each AI and links to the exact messages in structured/.
   If a URL fails on GitHub Pages, use the raw mirror: replace https://uracrom.github.io/My-Titanium-Brothers/ with https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/
 
 WHAT WAS INDEXED
-  25992 messages in 1220 logical conversations (every file in structured/<collection>/).
+  25768 messages in 1215 logical conversations (every file in structured/<collection>/).
   Only the CONTENT of each message is indexed, including pasted (embedded) material.
   Headers, titles, speaker labels and web addresses are not indexed.
-  41250 distinct words, 2275235 word-in-message references, 132 terms files.
-  Largest terms file: 84004 bytes. Every terms file is under 250000 bytes and 400 lines.
-  61 list files in search/common/ (COMMON words) and 3251 in search/long/ (other
-  words with long reference lists); the largest is 23481 bytes.
+  40799 distinct words, 2240123 word-in-message references, 129 terms files.
+  Largest terms file: 82620 bytes. Every terms file is under 250000 bytes and 400 lines.
+  57 list files in search/common/ (COMMON words) and 3222 in search/long/ (other
+  words with long reference lists); the largest is 23695 bytes.
   No line in any search file is longer than 2000 characters.
 
 HOW WORDS ARE WRITTEN IN THE INDEX
@@ -96,7 +96,7 @@ LINE FORMAT IN A TERMS FILE
     pasted part.
   COMMON references (words in more than 3000 messages, in search/common/): CONVERSATION-ID(number of messages).
     Message numbers are not listed for these. Pair the word with a rarer word, or open the
-    conversation and search inside it. COMMON words in this build: 61.
+    conversation and search inside it. COMMON words in this build: 57.
   Real example from this build (search/terms/va.txt):
     vanamonde | 190 | 37 | 53 | MESSAGES | CHATGPT-013:017,054; CHATGPT-WHATSAPP-063:005*; CHATGPT-WHATSAPP-073:001*; CHATGPT-WHATSAPP-076:024; CLAUDE-002:058; CLAUDE-003:036,040,042,074,098; CLAUDE-009:083*,084,085*,086,089*,090,094,096,109*,110,112; CLAUDE-014:001*,002,010; CLAUDE-064:049*,050; ...
 
@@ -130,7 +130,7 @@ EXACT-PHRASE SEARCH
      or line breaks. The index only says the words are in the same message.
   5. If no message has all the words, the phrase is not in the archive in that wording.
      Try fewer words, other word forms (singular/plural), or a COMMON word paired with a rare one.
-  Example: "spinning at the speed of light" -> words spinning, speed, light (messages: spinning 212, speed 850, light 2555).
+  Example: "spinning at the speed of light" -> words spinning, speed, light (messages: spinning 212, speed 850, light 2547).
   "spinning" is the rarest. 54 messages have all three words; one is GROK-001-001, Alexomata's dream text. Reading them confirms which
   ones contain the exact phrase.
 

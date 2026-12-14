@@ -14,13 +14,13 @@ SHA-256 list: tools/structured/original-hashes.sha256. Existing article bodies k
  - Continuation pairs: 31 (FOLLOWS 31, OF 31, unpaired 0)
  - Flags: 1855 {'FOREIGN_SPEAKER': 752, 'INLINE_SPEAKER_PREFIX': 51, 'GENERIC_AI_LABEL': 120, 'EMPTY_MESSAGE': 476, 'EMBEDDED_PASTE': 78, 'ALEXANDROS_LABEL': 16, 'EMBEDDED_MATERIAL_MARKED': 323, 'UNLABELED_OPENING': 3, 'OPENING_SPEAKER_NOT_ALEX': 6, 'UNCERTAIN_PASTE_BOUNDARY': 27, 'WHATSAPP_SYSTEM_NOTICE': 1, 'RELATED_TITLE_NOT_MERGED': 2}
 3. RECONSTRUCTION AGAINST CLEANED ORIGINAL HTML
- - Segments identical to the original after leftover removal: 2105
+ - Segments identical to the original after leftover removal: 2099
  - Mismatches: 0
- - Archive ids covered: 1367 of 1367
+ - Archive ids covered: 1362 of 1362
  - Part URLs used once and the set matches index.json: True (duplicate urls 0)
  - Sequence errors: 0 ; duplicate message ids: 0
  - Label lines left inside CONTENT: 0
- - Opening (speaker, kind, unlabeled): {"('ALEX', 'HUMAN', False)": 1214, "('UNKNOWN', 'UNKNOWN', True)": 3, "('COPILOT', 'AI', False)": 3}
+ - Opening (speaker, kind, unlabeled): {"('ALEX', 'HUMAN', False)": 1209, "('UNKNOWN', 'UNKNOWN', True)": 3, "('COPILOT', 'AI', False)": 3}
 4. KNOWN REGRESSIONS
  - pass
 5. ORIGINAL-FILE HASHES

@@ -61,20 +61,20 @@ In early conversations Alexomata sometimes wrote "the 5 of us", meaning the AIs 
 
 ## Entries and logical conversations
 
-The archive has **1367 entries**. Some long chats were saved as several entries titled "Part N of M". Joined back together, they are **1220 logical conversations** with **25992 messages**. Alexomata is the only human speaker.
+The archive has **1362 entries**. Some long chats were saved as several entries titled "Part N of M". Joined back together, they are **1215 logical conversations** with **25768 messages**. Alexomata is the only human speaker.
 
 Example: DeepSeek has 20 entries, "DeepSeek introduction - Part 1 of 20" to "Part 20 of 20". They are one conversation.
 
 | Model | Entries | Logical conversations |
 |---|---|---|
-| Grok | 274 | 213 |
-| Claude | 255 | 197 |
+| Grok | 271 | 210 |
+| Claude | 253 | 195 |
 | ChatGPT | 192 | 185 |
 | ChatGPT (WhatsApp) | 159 | 158 |
 | Copilot | 316 | 316 |
 | DeepSeek | 20 | 1 |
 | Gemini | 151 | 150 |
-| **Total** | **1367** | **1220** |
+| **Total** | **1362** | **1215** |
 
 Pages that say "N conversations" (archive.html, the overview pages, full-text/index.html) count entries. The structured transcripts (structured/) have one file per logical conversation.
 
@@ -122,7 +122,7 @@ search.html needs scripts. The folder search/ does the same job with small stati
 - Same information as JSON: https://uracrom.github.io/My-Titanium-Brothers/search/index.json
 - Full reference lists of very frequent words: search/common/<word>.txt (COMMON words) and search/long/<word>.txt (other words with long lists)
 
-For a major theme, do not guess a terms file (the shard for "blind" is search/terms/bi.txt, not bl.txt). Open the topics list instead: https://uracrom.github.io/My-Titanium-Brothers/read/topics/INDEX.txt (blind and vanamonde are named at the top). Worked example kept for the word index: "zero" is in search/terms/z.txt and CHATGPT-007:015* is one message.
+For a major theme, do not guess a terms file (the shard for "blind" is search/terms/bi.txt, not bl.txt). Open the topics list instead: https://uracrom.github.io/My-Titanium-Brothers/read/topics/INDEX.txt (blind and vanamonde are named at the top). Worked example kept for the word index: "zero" is in search/terms/wo.txt and CHATGPT-007:015* is one message.
 
 In short: write the word in lowercase without apostrophes, find its terms file in SHARDS.txt, and read the word's line. It lists conversation IDs and message numbers (GROK-001:003 means message GROK-001-003; a * marks Alexomata's own words). If the word has too many references for one short line, its line ends with "SEE search/long/<word>.txt (bytes=N)" (or search/common/ for a COMMON word): fetch that file, whose exact size is N bytes. No line in a search file is longer than 2000 characters. For an exact phrase, look up its rarest words, keep the messages that have all of them, then open those messages in structured/<collection>/<ID>.txt and confirm the wording. Every terms file is under 250 KB and 400 lines. The index is a derived aid: it says where words appear, not what they mean.
 
@@ -139,28 +139,28 @@ The home page (https://uracrom.github.io/My-Titanium-Brothers/) is **not** in th
 
 ## Other static entry points
 
-- Machine index (JSON, 786,226 bytes, about 780 KB; large, so fetch it last; some readers cut it off): https://uracrom.github.io/My-Titanium-Brothers/index.json
+- Machine index (JSON, 783,782 bytes, about 780 KB; large, so fetch it last; some readers cut it off): https://uracrom.github.io/My-Titanium-Brothers/index.json
 - Sitemap index: https://uracrom.github.io/My-Titanium-Brothers/sitemap.xml
 
 ## Big files (download only; too big for chat AIs)
 
-Do not fetch these in a chat. llms-full.txt is about 39.7 MB and raw/*.md are several megabytes each. Chat fetchers cut off near 100 KB and cannot send a Range header, so the fetch comes back truncated. They are download only. Read the chunked files: https://uracrom.github.io/My-Titanium-Brothers/read/lists/INDEX.txt
+Do not fetch these in a chat. llms-full.txt is about 39.2 MB and raw/*.md are several megabytes each. Chat fetchers cut off near 100 KB and cannot send a Range header, so the fetch comes back truncated. They are download only. Read the chunked files: https://uracrom.github.io/My-Titanium-Brothers/read/lists/INDEX.txt
 
-- Full Master Archive (all-in-one, 39,749,266 bytes, about 39.7 MB): https://uracrom.github.io/My-Titanium-Brothers/llms-full.txt (SHA-256 92d4e536d4e7af3d9739f675fdaedb337fba657b67eec4645da599617c822169)
+- Full Master Archive (all-in-one, 39,164,867 bytes, about 39.2 MB): https://uracrom.github.io/My-Titanium-Brothers/llms-full.txt (SHA-256 72eca32b4dd953f6ac4fcc3898b2c30edf4460adacb61b18e27fbfaed305c3dc)
   - Parts list: https://uracrom.github.io/My-Titanium-Brothers/parts/llms-full.txt.txt
-- Claude Dialogues (12,310,579 bytes): https://uracrom.github.io/My-Titanium-Brothers/raw/claude.md (SHA-256 eed3f638493cefc26f02e20a4586de0c35c9f1b081500dbefd0017d8e0bb937e)
+- Claude Dialogues (12,175,211 bytes): https://uracrom.github.io/My-Titanium-Brothers/raw/claude.md (SHA-256 b93dfc4c91749e63da51bdb613ab5fb27d1625ed34c55413eaf95c904719347e)
   - Parts list: https://uracrom.github.io/My-Titanium-Brothers/parts/raw__claude.md.txt
-- Grok Dialogues (10,272,231 bytes): https://uracrom.github.io/My-Titanium-Brothers/raw/grok.md (SHA-256 c5fd54e312dd052fec01ab1e858f1e6d121784cf382195cc821858e6a75c71f0)
+- Grok Dialogues (9,911,854 bytes): https://uracrom.github.io/My-Titanium-Brothers/raw/grok.md (SHA-256 87b0501a45aece60acdb896e98f1d1d15a964b44b52846c4a92dbea3686506e2)
   - Parts list: https://uracrom.github.io/My-Titanium-Brothers/parts/raw__grok.md.txt
-- Copilot Dialogues (7,990,817 bytes): https://uracrom.github.io/My-Titanium-Brothers/raw/copilot.md (SHA-256 bc606b133e4e7115768b62a26d2c77bd0feaa66c481efefc64cbce3caf8292a1)
+- Copilot Dialogues (7,941,950 bytes): https://uracrom.github.io/My-Titanium-Brothers/raw/copilot.md (SHA-256 3c8131e1043134f947d9ea4cb3ce001a83583e5bbc3b7e169ce79f8011972686)
   - Parts list: https://uracrom.github.io/My-Titanium-Brothers/parts/raw__copilot.md.txt
-- ChatGPT Dialogues (4,749,494 bytes): https://uracrom.github.io/My-Titanium-Brothers/raw/chatgpt.md (SHA-256 d92d521820a36cb385024976d01a8ab8454daf99a4858ee103fffa7e714b8ac6)
+- ChatGPT Dialogues (4,741,657 bytes): https://uracrom.github.io/My-Titanium-Brothers/raw/chatgpt.md (SHA-256 e830dbaa62d49175400c9c94dad20dc07345a7f802eaf58c2a49e4f6fc1056b3)
   - Parts list: https://uracrom.github.io/My-Titanium-Brothers/parts/raw__chatgpt.md.txt
-- Gemini Dialogues (1,894,983 bytes): https://uracrom.github.io/My-Titanium-Brothers/raw/gemini.md (SHA-256 06a62ec4db3a69ab09de1372d41ac4c0eafab1430df29f2063d1dafb05e0f789)
+- Gemini Dialogues (1,894,973 bytes): https://uracrom.github.io/My-Titanium-Brothers/raw/gemini.md (SHA-256 81630dc7aa1ac87dfdbed8d43c2a4e13e2fbe0c3023fb3fbceadd52c1a214c82)
   - Parts list: https://uracrom.github.io/My-Titanium-Brothers/parts/raw__gemini.md.txt
-- ChatGPT (WhatsApp) Dialogues (1,551,464 bytes): https://uracrom.github.io/My-Titanium-Brothers/raw/chatgpt-whatsapp.md (SHA-256 0c33b3d506b633e9342820eb36b5acdcb2f84e404b72936b9acd89529d43b329)
+- ChatGPT (WhatsApp) Dialogues (1,519,723 bytes): https://uracrom.github.io/My-Titanium-Brothers/raw/chatgpt-whatsapp.md (SHA-256 725e27fbbc16dbe7a91ac0cfd4e45384fe9de32313ab9ac2bd795e14847d1090)
   - Parts list: https://uracrom.github.io/My-Titanium-Brothers/parts/raw__chatgpt-whatsapp.md.txt
-- DeepSeek Dialogues (979,994 bytes): https://uracrom.github.io/My-Titanium-Brothers/raw/deepseek.md (SHA-256 a097ee29f1dae497a96d911e56fdc1304542c9e2ca1fedcf6dd925af96985ea4)
+- DeepSeek Dialogues (979,817 bytes): https://uracrom.github.io/My-Titanium-Brothers/raw/deepseek.md (SHA-256 9d8c3258d59cccf4dad79d9cc0369d5966a643d6428313ea3e9281402d1b08ad)
   - Parts list: https://uracrom.github.io/My-Titanium-Brothers/parts/raw__deepseek.md.txt
 
 ### Reading a big file in pieces
@@ -178,8 +178,8 @@ No copies of the big files were made; the parts lists only describe byte ranges 
 ## How to verify completeness
 
 1. Fetch llms.txt, then each linked llms-*.txt.
-2. Or fetch index.json (or archive-manifest.json) and count entries per model (1367 in total), then join "Part N of M" titles to get 1220 logical conversations.
-3. Or fetch structured/MANIFEST.txt and the index parts it names (1220 rows).
+2. Or fetch index.json (or archive-manifest.json) and count entries per model (1362 in total), then join "Part N of M" titles to get 1215 logical conversations.
+3. Or fetch structured/MANIFEST.txt and the index parts it names (1215 rows).
 4. Or fetch sitemap.xml (a sitemap index) and the child sitemap-*.xml files.
 
 If a long file looks truncated, fetch the next shorter list file rather than assuming the site is incomplete.
