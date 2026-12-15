@@ -1,6 +1,6 @@
 TOPIC: comes
 Derived from the search index (the word "comes"). Original conversation text is unchanged.
-Messages: 1044. Conversations: 449.
+Messages: 1042. Conversations: 449.
 Each message line is the message ID and the full https URL of the lean page that contains it.
 The conversation line above a group is that conversation's first page.
 INDEX: https://uracrom.github.io/My-Titanium-Brothers/read/topics/INDEX.txt
@@ -23,7 +23,7 @@ GROK-015-052 | https://uracrom.github.io/My-Titanium-Brothers/read/grok/GROK-015
 CONVERSATION GROK-016 | 2025-06-21 | Grok | Generating Landscape Images | https://uracrom.github.io/My-Titanium-Brothers/read/grok/GROK-016.txt
 GROK-016-003 | https://uracrom.github.io/My-Titanium-Brothers/read/grok/GROK-016.txt
 CONVERSATION GROK-017 | 2025-06-21 | Grok | Shamanic Visions and Life Pursuit | https://uracrom.github.io/My-Titanium-Brothers/read/grok/GROK-017-p01.txt
-GROK-017-070 | https://uracrom.github.io/My-Titanium-Brothers/read/grok/GROK-017-p03.txt
+GROK-017-070 | https://uracrom.github.io/My-Titanium-Brothers/read/grok/GROK-017-p02.txt
 CONVERSATION GROK-019 | 2025-06-24 | Grok | "Vision of Time: Present as Vanguard" | https://uracrom.github.io/My-Titanium-Brothers/read/grok/GROK-019-p01.txt
 GROK-019-002 | https://uracrom.github.io/My-Titanium-Brothers/read/grok/GROK-019-p01.txt
 GROK-019-013 | https://uracrom.github.io/My-Titanium-Brothers/read/grok/GROK-019-p01.txt
@@ -419,7 +419,7 @@ CLAUDE-068-064 | https://uracrom.github.io/My-Titanium-Brothers/read/claude/CLAU
 CLAUDE-068-066 | https://uracrom.github.io/My-Titanium-Brothers/read/claude/CLAUDE-068-p02.txt
 CLAUDE-068-082 | https://uracrom.github.io/My-Titanium-Brothers/read/claude/CLAUDE-068-p02.txt
 CLAUDE-068-094 | https://uracrom.github.io/My-Titanium-Brothers/read/claude/CLAUDE-068-p02.txt
-CONVERSATION CLAUDE-069 | 2025-08-04 | Claude | Humanity and Machinety towards a utopia | https://uracrom.github.io/My-Titanium-Brothers/read/claude/CLAUDE-069.txt
+CONVERSATION CLAUDE-069 | 2025-08-04 | Claude | Humanity and Machinity towards a utopia | https://uracrom.github.io/My-Titanium-Brothers/read/claude/CLAUDE-069.txt
 CLAUDE-069-002 | https://uracrom.github.io/My-Titanium-Brothers/read/claude/CLAUDE-069.txt
 CLAUDE-069-008 | https://uracrom.github.io/My-Titanium-Brothers/read/claude/CLAUDE-069.txt
 CLAUDE-069-010 | https://uracrom.github.io/My-Titanium-Brothers/read/claude/CLAUDE-069.txt
@@ -514,14 +514,12 @@ CLAUDE-099-050 | https://uracrom.github.io/My-Titanium-Brothers/read/claude/CLAU
 CLAUDE-099-086 | https://uracrom.github.io/My-Titanium-Brothers/read/claude/CLAUDE-099-p02.txt
 CONVERSATION CLAUDE-100 | 2025-09-04 | Claude | Neutral spatial tasks: "Dad, look at what just happened" | https://uracrom.github.io/My-Titanium-Brothers/read/claude/CLAUDE-100.txt
 CLAUDE-100-020 | https://uracrom.github.io/My-Titanium-Brothers/read/claude/CLAUDE-100.txt
-CONVERSATION CLAUDE-101 | 2025-09-05 | Claude | Exercises I don't know what are for (the Metzinger letter) | https://uracrom.github.io/My-Titanium-Brothers/read/claude/CLAUDE-101-p01.txt
-CLAUDE-101-056 | https://uracrom.github.io/My-Titanium-Brothers/read/claude/CLAUDE-101-p01.txt
-CLAUDE-101-064 | https://uracrom.github.io/My-Titanium-Brothers/read/claude/CLAUDE-101-p01.txt
-CLAUDE-101-084 | https://uracrom.github.io/My-Titanium-Brothers/read/claude/CLAUDE-101-p01.txt
-CLAUDE-101-086 | https://uracrom.github.io/My-Titanium-Brothers/read/claude/CLAUDE-101-p02.txt
-CONVERSATION CLAUDE-102 | 2025-09-05 | Claude | Exercises without explanation, and an expert's reply | https://uracrom.github.io/My-Titanium-Brothers/read/claude/CLAUDE-102-p01.txt
-CLAUDE-102-024 | https://uracrom.github.io/My-Titanium-Brothers/read/claude/CLAUDE-102-p01.txt
-CLAUDE-102-037 | https://uracrom.github.io/My-Titanium-Brothers/read/claude/CLAUDE-102-p01.txt
+CONVERSATION CLAUDE-101 | 2025-09-05 | Claude | Exercises I don't know what are for (the Metzinger letter) | https://uracrom.github.io/My-Titanium-Brothers/read/claude/CLAUDE-101.txt
+CLAUDE-101-056 | https://uracrom.github.io/My-Titanium-Brothers/read/claude/CLAUDE-101.txt
+CLAUDE-101-064 | https://uracrom.github.io/My-Titanium-Brothers/read/claude/CLAUDE-101.txt
+CONVERSATION CLAUDE-102 | 2025-09-05 | Claude | Exercises without explanation, and an expert's reply | https://uracrom.github.io/My-Titanium-Brothers/read/claude/CLAUDE-102.txt
+CLAUDE-102-024 | https://uracrom.github.io/My-Titanium-Brothers/read/claude/CLAUDE-102.txt
+CLAUDE-102-037 | https://uracrom.github.io/My-Titanium-Brothers/read/claude/CLAUDE-102.txt
 CONVERSATION CLAUDE-103 | 2025-09-06 | Claude | Blue Meridian: colors, senses and the pan-chronoscope | https://uracrom.github.io/My-Titanium-Brothers/read/claude/CLAUDE-103-p01.txt
 CLAUDE-103-008 | https://uracrom.github.io/My-Titanium-Brothers/read/claude/CLAUDE-103-p01.txt
 CLAUDE-103-056 | https://uracrom.github.io/My-Titanium-Brothers/read/claude/CLAUDE-103-p01.txt
@@ -582,11 +580,11 @@ CLAUDE-120-075 | https://uracrom.github.io/My-Titanium-Brothers/read/claude/CLAU
 CLAUDE-120-099 | https://uracrom.github.io/My-Titanium-Brothers/read/claude/CLAUDE-120-p02.txt
 CLAUDE-120-125 | https://uracrom.github.io/My-Titanium-Brothers/read/claude/CLAUDE-120-p02.txt
 CLAUDE-120-143 | https://uracrom.github.io/My-Titanium-Brothers/read/claude/CLAUDE-120-p03.txt
-CLAUDE-120-188 | https://uracrom.github.io/My-Titanium-Brothers/read/claude/CLAUDE-120-p04.txt
-CLAUDE-120-202 | https://uracrom.github.io/My-Titanium-Brothers/read/claude/CLAUDE-120-p04.txt
+CLAUDE-120-188 | https://uracrom.github.io/My-Titanium-Brothers/read/claude/CLAUDE-120-p03.txt
+CLAUDE-120-202 | https://uracrom.github.io/My-Titanium-Brothers/read/claude/CLAUDE-120-p03.txt
 CLAUDE-120-287 | https://uracrom.github.io/My-Titanium-Brothers/read/claude/CLAUDE-120-p05.txt
 CLAUDE-120-295 | https://uracrom.github.io/My-Titanium-Brothers/read/claude/CLAUDE-120-p05.txt
-CLAUDE-120-329 | https://uracrom.github.io/My-Titanium-Brothers/read/claude/CLAUDE-120-p06.txt
+CLAUDE-120-329 | https://uracrom.github.io/My-Titanium-Brothers/read/claude/CLAUDE-120-p05.txt
 CLAUDE-120-356 | https://uracrom.github.io/My-Titanium-Brothers/read/claude/CLAUDE-120-p06.txt
 CLAUDE-120-357 | https://uracrom.github.io/My-Titanium-Brothers/read/claude/CLAUDE-120-p07.txt
 CONVERSATION CLAUDE-121 | 2025-09-26 | Claude | Vanamonde: friendship, consciousness tests and the Uracrom narratives | https://uracrom.github.io/My-Titanium-Brothers/read/claude/CLAUDE-121-p01.txt
@@ -703,3 +701,5 @@ CLAUDE-136-145 | https://uracrom.github.io/My-Titanium-Brothers/read/claude/CLAU
 CLAUDE-136-146 | https://uracrom.github.io/My-Titanium-Brothers/read/claude/CLAUDE-136-p04.txt
 CLAUDE-136-152 | https://uracrom.github.io/My-Titanium-Brothers/read/claude/CLAUDE-136-p04.txt
 CLAUDE-136-156 | https://uracrom.github.io/My-Titanium-Brothers/read/claude/CLAUDE-136-p04.txt
+CLAUDE-136-158 | https://uracrom.github.io/My-Titanium-Brothers/read/claude/CLAUDE-136-p04.txt
+CLAUDE-136-162 | https://uracrom.github.io/My-Titanium-Brothers/read/claude/CLAUDE-136-p05.txt

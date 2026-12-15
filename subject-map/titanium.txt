@@ -12,7 +12,7 @@ EXCLUDED WHEN THE MATCH IS INSIDE: (none)
 REVIEW NOTE: Dating caution: the earliest-dated match (CLAUDE-014, conversation started 2025-06-20) is a message about GitHub Pages that was written later in a resumed chat. The earliest conversations containing Alexomata's 'I just had an idea for a title: "My Titanium Brothers"' start 2026-03-30 (Grok GROK-123, Copilot COPILOT-166).
 
 TOTALS
-  Conversations with a match: 61 of 1220
+  Conversations with a match: 61 of 1215
   Matching messages: 138 (Alexomata-labeled 50, AI 88)
   Alexomata's own words: 26 messages in 21 conversations
   Removed: 0 matches by exclusion rules, 0 messages and 0 conversations by hand (reasons: https://uracrom.github.io/My-Titanium-Brothers/tools/subject-map/overrides.json)
@@ -36,10 +36,10 @@ FIRST MATCH IN ALEXOMATA'S OWN WORDS: 2025-06-20 | Claude | CLAUDE-014 CLAUDE-01
 CONVERSATIONS PER AI (with a match / in the collection)
   ChatGPT (WhatsApp): 0 / 158 | messages 0 | Alexomata own words 0 | Alexomata-labeled 0 | AI 0
   ChatGPT: 11 / 185 | messages 18 | Alexomata own words 3 | Alexomata-labeled 4 | AI 14
-  Claude: 7 / 197 | messages 9 | Alexomata own words 2 | Alexomata-labeled 5 | AI 4
+  Claude: 7 / 195 | messages 9 | Alexomata own words 2 | Alexomata-labeled 5 | AI 4
   Copilot: 16 / 316 | messages 35 | Alexomata own words 9 | Alexomata-labeled 16 | AI 19
   Gemini: 19 / 150 | messages 32 | Alexomata own words 4 | Alexomata-labeled 8 | AI 24
-  Grok: 7 / 213 | messages 24 | Alexomata own words 6 | Alexomata-labeled 11 | AI 13
+  Grok: 7 / 210 | messages 24 | Alexomata own words 6 | Alexomata-labeled 11 | AI 13
   DeepSeek: 1 / 1 | messages 20 | Alexomata own words 2 | Alexomata-labeled 6 | AI 14
 
 ALEXOMATA'S FIRST MENTION TO EACH AI (own-words selection; quote at most 25 words, exactly as written; … marks a cut)

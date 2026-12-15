@@ -68,7 +68,7 @@ class AiReadTest(unittest.TestCase):
     def test_claude_list_is_one_fetch(self):
         text = self.files['read/lists/claude.txt']
         rows = [line for line in text.splitlines() if line.startswith('CLAUDE-')]
-        self.assertGreaterEqual(len(rows), 197)
+        self.assertGreaterEqual(len(rows), 195)
         ids = []
         for line in rows:
             cid, _date, _title, link = line.split(' | ', 3)

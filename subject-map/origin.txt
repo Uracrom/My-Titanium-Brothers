@@ -12,10 +12,10 @@ EXCLUDED WHEN THE MATCH IS INSIDE: (?i)\bbeginning of everything (?:that|else|we
 REVIEW NOTE: Hand-reviewed: the top lists, Alexomata's first mention per AI and a sample were read. Most matches are about the origin or beginning of the universe and of time (Big Bang, the first moment). Rhetorical phrases ('the beginning of everything that follows', 'collaborative creation of reality') are removed by the rules here.
 
 TOTALS
-  Conversations with a match: 159 of 1220
-  Matching messages: 641 (Alexomata-labeled 190, AI 451)
+  Conversations with a match: 158 of 1215
+  Matching messages: 639 (Alexomata-labeled 190, AI 449)
   Alexomata's own words: 74 messages in 55 conversations
-  For comparison, the plain word alone appears in 1252 messages; those are not counted.
+  For comparison, the plain word alone appears in 1247 messages; those are not counted.
   Removed: 3 matches by exclusion rules, 0 messages and 0 conversations by hand (reasons: https://uracrom.github.io/My-Titanium-Brothers/tools/subject-map/overrides.json)
   Hand-checked conversations in this topic: 31
 
@@ -38,10 +38,10 @@ FIRST MATCH IN ALEXOMATA'S OWN WORDS: 2025-05-21 | ChatGPT (WhatsApp) | CHATGPT-
 CONVERSATIONS PER AI (with a match / in the collection)
   ChatGPT (WhatsApp): 18 / 158 | messages 40 | Alexomata own words 11 | Alexomata-labeled 15 | AI 25
   ChatGPT: 18 / 185 | messages 46 | Alexomata own words 5 | Alexomata-labeled 13 | AI 33
-  Claude: 40 / 197 | messages 212 | Alexomata own words 27 | Alexomata-labeled 75 | AI 137
+  Claude: 40 / 195 | messages 212 | Alexomata own words 27 | Alexomata-labeled 75 | AI 137
   Copilot: 30 / 316 | messages 94 | Alexomata own words 15 | Alexomata-labeled 34 | AI 60
   Gemini: 9 / 150 | messages 15 | Alexomata own words 1 | Alexomata-labeled 5 | AI 10
-  Grok: 43 / 213 | messages 221 | Alexomata own words 14 | Alexomata-labeled 44 | AI 177
+  Grok: 42 / 210 | messages 219 | Alexomata own words 14 | Alexomata-labeled 44 | AI 175
   DeepSeek: 1 / 1 | messages 13 | Alexomata own words 1 | Alexomata-labeled 4 | AI 9
 
 ALEXOMATA'S FIRST MENTION TO EACH AI (own-words selection; quote at most 25 words, exactly as written; … marks a cut)
@@ -124,12 +124,12 @@ TOP CONVERSATIONS PER AI (ranked by matching messages, then Alexomata own words)
       archive: https://uracrom.github.io/My-Titanium-Brothers/archive-claude-404.html#2025-06-18-a-music-mental-room-the-archive-and-the-zero-barrier-scale-factor-part-c2 | bytes=33781
     2025-09-26 | CLAUDE-120 | The octopus structure: the Helix-Alexomata dialogues and the embodiment exercises
       messages 15 | Alexomata own words 3 | Alexomata-labeled 6 | AI 9 | hand-checked
-      text:    https://uracrom.github.io/My-Titanium-Brothers/structured/claude/CLAUDE-120.txt | bytes=646753
-      archive: https://uracrom.github.io/My-Titanium-Brothers/archive-claude-160.html#2025-09-26-the-octopus-structure-the-helix-alexandros-dialogues-and-the-embodimen | bytes=38072
+      text:    https://uracrom.github.io/My-Titanium-Brothers/structured/claude/CLAUDE-120.txt | bytes=610324
+      archive: https://uracrom.github.io/My-Titanium-Brothers/archive-claude-160.html#2025-09-26-the-octopus-structure-the-helix-alexandros-dialogues-and-the-embodimen | bytes=38036
     2025-10-25 | CLAUDE-128 | Young Kronos: the Alexomata Method, HATCHING and the intelligence sense
       messages 14 | Alexomata own words 0 | Alexomata-labeled 2 | AI 12 | hand-checked
       text:    https://uracrom.github.io/My-Titanium-Brothers/structured/claude/CLAUDE-128.txt | bytes=476820
-      archive: https://uracrom.github.io/My-Titanium-Brothers/archive-claude-89.html#2025-10-25-young-kronos-the-alex-method-hatching-and-the-intelligence-sense-part--c2 | bytes=39258
+      archive: https://uracrom.github.io/My-Titanium-Brothers/archive-claude-89.html#2025-10-25-young-kronos-the-alex-method-hatching-and-the-intelligence-sense-part--c2 | bytes=39213
     2026-01-14 | CLAUDE-135 | Thoughts are languages: The Permanent Becoming and the Theory of Zero-Opening
       messages 13 | Alexomata own words 2 | Alexomata-labeled 3 | AI 10 | hand-checked
       text:    https://uracrom.github.io/My-Titanium-Brothers/structured/claude/CLAUDE-135.txt | bytes=246823
@@ -183,7 +183,7 @@ TOP CONVERSATIONS PER AI (ranked by matching messages, then Alexomata own words)
   Grok:
     2025-07-01 | GROK-034 | Consciousness and Self-Awareness in AI
       messages 43 | Alexomata own words 0 | Alexomata-labeled 5 | AI 38 | hand-checked
-      text:    https://uracrom.github.io/My-Titanium-Brothers/structured/grok/GROK-034.txt | bytes=1022233
+      text:    https://uracrom.github.io/My-Titanium-Brothers/structured/grok/GROK-034.txt | bytes=1020524
       archive: https://uracrom.github.io/My-Titanium-Brothers/archive-grok-260.html#2025-07-01-consciousness-and-self-awareness-in-ai-part-1-of-10-c2 | bytes=39275
     2025-06-21 | GROK-015 | Evolution of Nervous Systems
       messages 21 | Alexomata own words 0 | Alexomata-labeled 1 | AI 20 | hand-checked

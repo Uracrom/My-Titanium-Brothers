@@ -12,10 +12,10 @@ EXCLUDED WHEN THE MATCH IS INSIDE: (?i)\b(?:memory (?:feature|settings?|update[s
 REVIEW NOTE: Hand-reviewed: the top lists, Alexomata's first mention per AI and a sample were read. Uses about the chat apps' memory feature or an AI's session memory ('keep it in your memory', 'memory between sessions', 'refresh my memory') are removed by the rules here. The topic covers memory as a subject: human and animal memory, memories, remembering.
 
 TOTALS
-  Conversations with a match: 658 of 1220
-  Matching messages: 2750 (Alexomata-labeled 650, AI 2100)
+  Conversations with a match: 657 of 1215
+  Matching messages: 2733 (Alexomata-labeled 645, AI 2088)
   Alexomata's own words: 213 messages in 152 conversations
-  Removed: 214 matches by exclusion rules, 0 messages and 0 conversations by hand (reasons: https://uracrom.github.io/My-Titanium-Brothers/tools/subject-map/overrides.json)
+  Removed: 213 matches by exclusion rules, 0 messages and 0 conversations by hand (reasons: https://uracrom.github.io/My-Titanium-Brothers/tools/subject-map/overrides.json)
   Hand-checked conversations in this topic: 31
 
 SIZES
@@ -30,17 +30,17 @@ HOW TO READ THE COUNTS
   chat can contain messages written later.
 
 FIRST MATCH, ANY SPEAKER: 2025-05-16 | ChatGPT (WhatsApp) | CHATGPT-WHATSAPP-005 CHATGPT-WHATSAPP-005-004 (CHATGPT)
-  archive: https://uracrom.github.io/My-Titanium-Brothers/archive-chatgpt-whatsapp-49.html#2025-05-16-first-nervous-systems-and-visual-thinkers | bytes=38616
+  archive: https://uracrom.github.io/My-Titanium-Brothers/archive-chatgpt-whatsapp-49.html#2025-05-16-first-nervous-systems-and-visual-thinkers | bytes=34170
 FIRST MATCH IN ALEXOMATA'S OWN WORDS: 2025-05-22 | ChatGPT (WhatsApp) | CHATGPT-WHATSAPP-009 CHATGPT-WHATSAPP-009-059
   archive: https://uracrom.github.io/My-Titanium-Brothers/archive-chatgpt-whatsapp-45.html#2025-05-22-the-trees-of-life-chapter-c2 | bytes=32014
 
 CONVERSATIONS PER AI (with a match / in the collection)
   ChatGPT (WhatsApp): 73 / 158 | messages 163 | Alexomata own words 11 | Alexomata-labeled 29 | AI 134
   ChatGPT: 101 / 185 | messages 351 | Alexomata own words 26 | Alexomata-labeled 68 | AI 283
-  Claude: 132 / 197 | messages 628 | Alexomata own words 55 | Alexomata-labeled 220 | AI 408
-  Copilot: 174 / 316 | messages 730 | Alexomata own words 46 | Alexomata-labeled 116 | AI 614
+  Claude: 132 / 195 | messages 627 | Alexomata own words 55 | Alexomata-labeled 219 | AI 408
+  Copilot: 174 / 316 | messages 728 | Alexomata own words 46 | Alexomata-labeled 115 | AI 613
   Gemini: 63 / 150 | messages 166 | Alexomata own words 22 | Alexomata-labeled 53 | AI 113
-  Grok: 114 / 213 | messages 624 | Alexomata own words 47 | Alexomata-labeled 143 | AI 481
+  Grok: 113 / 210 | messages 610 | Alexomata own words 47 | Alexomata-labeled 140 | AI 470
   DeepSeek: 1 / 1 | messages 88 | Alexomata own words 6 | Alexomata-labeled 21 | AI 67
 
 ALEXOMATA'S FIRST MENTION TO EACH AI (own-words selection; quote at most 25 words, exactly as written; … marks a cut)
@@ -110,7 +110,7 @@ TOP CONVERSATIONS PER AI (ranked by matching messages, then Alexomata own words)
       archive: https://uracrom.github.io/My-Titanium-Brothers/archive-chatgpt-112.html#2025-11-21-cosmology-and-dark-energy-part-1-of-2 | bytes=38753
     2025-12-19 | CHATGPT-025 | Attraction and perspective analysis
       messages 17 | Alexomata own words 0 | Alexomata-labeled 3 | AI 14 | hand-checked
-      text:    https://uracrom.github.io/My-Titanium-Brothers/structured/chatgpt/CHATGPT-025.txt | bytes=228449
+      text:    https://uracrom.github.io/My-Titanium-Brothers/structured/chatgpt/CHATGPT-025.txt | bytes=228444
       archive: https://uracrom.github.io/My-Titanium-Brothers/archive-chatgpt-102.html#2025-12-19-attraction-and-perspective-analysis-part-1-of-2 | bytes=39333
     2026-01-14 | CHATGPT-031 | Thoughts as languages
       messages 13 | Alexomata own words 0 | Alexomata-labeled 0 | AI 13 | hand-checked
@@ -119,16 +119,16 @@ TOP CONVERSATIONS PER AI (ranked by matching messages, then Alexomata own words)
   Claude:
     2025-09-26 | CLAUDE-120 | The octopus structure: the Helix-Alexomata dialogues and the embodiment exercises
       messages 27 | Alexomata own words 3 | Alexomata-labeled 7 | AI 20 | hand-checked
-      text:    https://uracrom.github.io/My-Titanium-Brothers/structured/claude/CLAUDE-120.txt | bytes=646753
-      archive: https://uracrom.github.io/My-Titanium-Brothers/archive-claude-160.html#2025-09-26-the-octopus-structure-the-helix-alexandros-dialogues-and-the-embodimen | bytes=38072
+      text:    https://uracrom.github.io/My-Titanium-Brothers/structured/claude/CLAUDE-120.txt | bytes=610324
+      archive: https://uracrom.github.io/My-Titanium-Brothers/archive-claude-160.html#2025-09-26-the-octopus-structure-the-helix-alexandros-dialogues-and-the-embodimen | bytes=38036
     2025-10-06 | CLAUDE-124 | A friend's Zero Barrier Cosmology, the 39 exercises and the relay with Constant and Prism
       messages 26 | Alexomata own words 2 | Alexomata-labeled 11 | AI 15 | hand-checked
       text:    https://uracrom.github.io/My-Titanium-Brothers/structured/claude/CLAUDE-124.txt | bytes=587236
-      archive: https://uracrom.github.io/My-Titanium-Brothers/archive-claude-116.html#2025-10-06-a-friend-s-zero-barrier-cosmology-the-39-exercises-and-the-relay-with- | bytes=38636
+      archive: https://uracrom.github.io/My-Titanium-Brothers/archive-claude-116.html#2025-10-06-a-friend-s-zero-barrier-cosmology-the-39-exercises-and-the-relay-with- | bytes=38543
     2025-11-19 | CLAUDE-131 | Reading the Archive of Old Stuff and assembling the book in chapters
       messages 26 | Alexomata own words 2 | Alexomata-labeled 9 | AI 17 | hand-checked
       text:    https://uracrom.github.io/My-Titanium-Brothers/structured/claude/CLAUDE-131.txt | bytes=596677
-      archive: https://uracrom.github.io/My-Titanium-Brothers/archive-claude-53.html#2025-11-19-reading-the-archive-of-old-stuff-and-assembling-the-book-in-chapters-p | bytes=38791
+      archive: https://uracrom.github.io/My-Titanium-Brothers/archive-claude-53.html#2025-11-19-reading-the-archive-of-old-stuff-and-assembling-the-book-in-chapters-p | bytes=38677
     2025-09-26 | CLAUDE-121 | Vanamonde: friendship, consciousness tests and the Uracrom narratives
       messages 21 | Alexomata own words 0 | Alexomata-labeled 4 | AI 17 | hand-checked
       text:    https://uracrom.github.io/My-Titanium-Brothers/structured/claude/CLAUDE-121.txt | bytes=312262
@@ -182,7 +182,7 @@ TOP CONVERSATIONS PER AI (ranked by matching messages, then Alexomata own words)
   Grok:
     2025-07-01 | GROK-034 | Consciousness and Self-Awareness in AI
       messages 32 | Alexomata own words 0 | Alexomata-labeled 6 | AI 26 | hand-checked
-      text:    https://uracrom.github.io/My-Titanium-Brothers/structured/grok/GROK-034.txt | bytes=1022233
+      text:    https://uracrom.github.io/My-Titanium-Brothers/structured/grok/GROK-034.txt | bytes=1020524
       archive: https://uracrom.github.io/My-Titanium-Brothers/archive-grok-259.html#2025-07-01-consciousness-and-self-awareness-in-ai-part-1-of-10 | bytes=37559
     2025-06-21 | GROK-015 | Evolution of Nervous Systems
       messages 30 | Alexomata own words 1 | Alexomata-labeled 1 | AI 29 | hand-checked
