@@ -44,8 +44,8 @@
  "large_files": [
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/llms-full.txt",
-   "bytes": 39164867,
-   "sha256": "72eca32b4dd953f6ac4fcc3898b2c30edf4460adacb61b18e27fbfaed305c3dc",
+   "bytes": 39163895,
+   "sha256": "c907281fa440bbd09e7bb9d5661c016a671a2c66ae0afe5f5615e4a77788ebf6",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/llms-full.txt.txt"
   },
   {
@@ -56,20 +56,20 @@
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/grok.md",
-   "bytes": 9911854,
-   "sha256": "87b0501a45aece60acdb896e98f1d1d15a964b44b52846c4a92dbea3686506e2",
+   "bytes": 9911166,
+   "sha256": "5ba8b471d91b125fba00b34a560ef30ef9a1cbedcef05b406696065d305df826",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/raw__grok.md.txt"
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/copilot.md",
-   "bytes": 7941950,
-   "sha256": "3c8131e1043134f947d9ea4cb3ce001a83583e5bbc3b7e169ce79f8011972686",
+   "bytes": 7941862,
+   "sha256": "ec1139f2fb2cf4ca820ba73f14655b0c08c68f96c9274a3560ae66d518ec0382",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/raw__copilot.md.txt"
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/chatgpt.md",
-   "bytes": 4741657,
-   "sha256": "e830dbaa62d49175400c9c94dad20dc07345a7f802eaf58c2a49e4f6fc1056b3",
+   "bytes": 4741564,
+   "sha256": "48f78744b821e77c7d35d2c0ca3b4924710490856c62258b9310aff18e012321",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/raw__chatgpt.md.txt"
   },
   {
@@ -86,8 +86,8 @@
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/deepseek.md",
-   "bytes": 979817,
-   "sha256": "9d8c3258d59cccf4dad79d9cc0369d5966a643d6428313ea3e9281402d1b08ad",
+   "bytes": 979714,
+   "sha256": "9a66d7695fdc9c269c3c1012f2197daed56c5199b115bba77ef2b16ae1f58607",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/raw__deepseek.md.txt"
   }
  ],
@@ -113,7 +113,7 @@
    "key": "grok",
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/grok.md",
    "format": "text/markdown",
-   "bytes": 9911854,
+   "bytes": 9911166,
    "archive_entries": 271,
    "logical_conversations": 210,
    "messages": 4691,
@@ -137,7 +137,7 @@
    "key": "chatgpt",
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/chatgpt.md",
    "format": "text/markdown",
-   "bytes": 4741657,
+   "bytes": 4741564,
    "archive_entries": 192,
    "logical_conversations": 185,
    "messages": 2873,
@@ -161,7 +161,7 @@
    "key": "copilot",
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/copilot.md",
    "format": "text/markdown",
-   "bytes": 7941950,
+   "bytes": 7941862,
    "archive_entries": 316,
    "logical_conversations": 316,
    "messages": 5326,
@@ -173,7 +173,7 @@
    "key": "deepseek",
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/deepseek.md",
    "format": "text/markdown",
-   "bytes": 979817,
+   "bytes": 979714,
    "archive_entries": 20,
    "logical_conversations": 1,
    "messages": 610,

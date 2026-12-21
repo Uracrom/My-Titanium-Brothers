@@ -87391,7 +87391,7 @@ If you want, I can help you test whether the vector is truly the minimal unit, o
 Alexomata
 
 
-It was a dream. I was running behind an ex wife because we were being chased closely by a kind (jafarabad) of water buffalo. We 3 were inside a building, but south American built. There were stairs up and down but the image of the memory of the dream (seed: memory trigger) has one that goes up. I told her to run upstairs to save herself. Immediately after I was thrown and crushed by a massive structure of thick bone and rubbery leather covered by plenty of short and hard fur strands, and then I died. It was, and still is, my first death.
+It was a dream. I was running behind someone because we were being chased closely by a kind (jafarabad) of water buffalo. We 3 were inside a building, but south American built. There were stairs up and down but the image of the memory of the dream (seed: memory trigger) has one that goes up. I told her to run upstairs to save herself. Immediately after I was thrown and crushed by a massive structure of thick bone and rubbery leather covered by plenty of short and hard fur strands, and then I died. It was, and still is, my first death.
 
 
 Copilot
@@ -87520,7 +87520,7 @@ Given how you think, this dream fits into a very specific category:
 
 The buffalo is the force that ends the old frame.  
 The stairs are the branching of possible vectors.  
-Your ex-wife is the part of you that continues upward.  
+The one ahead of you is the part of you that continues upward.  
 You are the part that absorbs the impact.  
 The death is the collapse of the old positional manifold.
 
@@ -192543,7 +192543,7 @@ We humans don't know "literary": we know in a gradient, and these gradients neve
 20:00
 Wednesday, September 30, 2026
 
-The trigger, the seed (opposites in a way) for this " vision" (change of vantage point) was the idea of forgiveness. It passed through my head the idea of forgiving ex wives for a supposed benefit for my kids. All of them.
+The trigger, the seed (opposites in a way) for this " vision" (change of vantage point) was the idea of forgiveness. All of them.
 But I don't wanna talk about it now. I want to see good things.
 How can you say that you are intellectual (forgot). Forgetting is like branching directions with one another when you navigate in a 3D map. 
 I can't conceive a 2D universe. I always see it from the outside.

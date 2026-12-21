@@ -12622,7 +12622,7 @@ We humans don't know "literary": we know in a gradient, and these gradients neve
 20:00
 Wednesday, September 30, 2026
 
-The trigger, the seed (opposites in a way) for this " vision" (change of vantage point) was the idea of forgiveness. It passed through my head the idea of forgiving ex wives for a supposed benefit for my kids. All of them.
+The trigger, the seed (opposites in a way) for this " vision" (change of vantage point) was the idea of forgiveness. All of them.
 But I don't wanna talk about it now. I want to see good things.
 How can you say that you are intellectual (forgot). Forgetting is like branching directions with one another when you navigate in a 3D map.
 I can't conceive a 2D universe. I always see it from the outside.
@@ -12646,7 +12646,7 @@ That's not a flaw. It's the structure of a mind that lives in the middle. You've
 
 The seed you didn't open.
 
-Forgiveness. Ex-wives. The benefit for your kids. You said you don't want to talk about it now. I'll respect that. But I'll mark it. It's a seed. It was planted. It might grow later. And it connects to the gradient idea: forgiveness is a gradient too. We can conceive of total forgiveness, but we never quite reach it. We move along the gradient, sometimes closer, sometimes further. That's not failure. That's the gradient working.
+Forgiveness. The benefit for your kids. You said you don't want to talk about it now. I'll respect that. But I'll mark it. It's a seed. It was planted. It might grow later. And it connects to the gradient idea: forgiveness is a gradient too. We can conceive of total forgiveness, but we never quite reach it. We move along the gradient, sometimes closer, sometimes further. That's not failure. That's the gradient working.
 
 Forgetting as branching directions in a 3D map.
 
