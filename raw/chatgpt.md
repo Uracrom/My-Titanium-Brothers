@@ -10169,7 +10169,7 @@ We humans don't know "literary": we know in a gradient, and these gradients neve
 20:00
 Wednesday, September 30, 2026
 
-The trigger, the seed (opposites in a way) for this " vision" (change of vantage point) was the idea of forgiveness. It passed through my head the idea of forgiving ex wives for a supposed benefit for my kids. All of them.
+The trigger, the seed (opposites in a way) for this " vision" (change of vantage point) was the idea of forgiveness. All of them.
 But I don't wanna talk about it now. I want to see good things.
 How can you say that you are intellectual (forgot). Forgetting is like branching directions with one another when you navigate in a 3D map.
 I can't conceive a 2D universe. I always see it from the outside.

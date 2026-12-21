@@ -12,7 +12,7 @@ search/terms/2.txt | 2 3 4 | 2000 | 4y | 347 | 41771
 search/terms/5.txt | 5 6 7 8 9 | 5000 | 9the | 320 | 39859
 search/terms/_.txt | _ a1 a2 a3 a4 aa ab | ø₀ | abysses | 263 | 36313
 search/terms/ac.txt | ac | ac | acutely | 287 | 61532
-search/terms/ad.txt | ad ae af ag ah | ad5a | ahn | 376 | 76032
+search/terms/ad.txt | ad ae af ag ah | ad5a | ahn | 376 | 76018
 search/terms/ai.txt | ai aj ak al | ai1 | always | 302 | 48126
 search/terms/am.txt | am | ama | amygdala | 133 | 25378
 search/terms/an.txt | an ao | ana | aother | 365 | 62217
@@ -30,9 +30,9 @@ search/terms/can.txt | can cao cap car cas cat cau | canada | cautiousness | 381
 search/terms/cav.txt | cav cb cc cd ce cf cg | cavalga | cgi | 159 | 29109
 search/terms/ch.txt | ch | ch | chuva | 391 | 63135
 search/terms/ci.txt | ci ck cl cm cn co2 co_ | ci | co | 389 | 73395
-search/terms/coa.txt | coa cob coc cod coe cof cog coh coi cok col com_ coma comb come comf comi | coach | coming | 373 | 60903
+search/terms/coa.txt | coa cob coc cod coe cof cog coh coi cok col com_ coma comb come comf comi | coach | coming | 373 | 60899
 search/terms/comm.txt | comm como comp comu con_ cona | comma | conatus | 360 | 71724
-search/terms/conc.txt | conc cond cone conf cong conh coni conj conn cono conq conr | concatenate | conrads | 349 | 61708
+search/terms/conc.txt | conc cond cone conf cong conh coni conj conn cono conq conr | concatenate | conrads | 349 | 61693
 search/terms/cons.txt | cons | cons | consumptive | 208 | 36053
 search/terms/cont.txt | cont conu conv conw coo cop coq | conta | coqueiros | 359 | 77032
 search/terms/cor.txt | cor cos cot cou cov cow cox coz cp cq | cor | cqg | 300 | 54596
@@ -41,21 +41,21 @@ search/terms/cu.txt | cu cv cw cx cy d1 d2 d3 d4 d6 d9 d_ da db dc dd de_ dea | 
 search/terms/deb.txt | deb dec ded dee def deg deh dei dej | debaixo | déjà | 342 | 65293
 search/terms/del.txt | del dem den deo dep der | del | derrubar | 280 | 53582
 search/terms/des.txt | des det deu | desabou | deus | 343 | 53756
-search/terms/dev.txt | dev dew dex dez dh di_ dia dic did die dif dig dil dim din dio dip | dev | diptych | 355 | 69355
+search/terms/dev.txt | dev dew dex dez dh di_ dia dic did die dif dig dil dim din dio dip | dev | diptych | 355 | 69340
 search/terms/dir.txt | dir dis_ disa disb disc disd dise disf disg dish disi disj disk disl dism diso disp disq disr diss | dirac | dissonates | 394 | 74783
-search/terms/dist.txt | dist dit diu div diy diz dj dm dn do dp | dist | dp | 389 | 77470
+search/terms/dist.txt | dist dit diu div diy diz dj dm dn do dp | dist | dp | 389 | 77455
 search/terms/dr.txt | dr ds dt du dv dw dx dy dz e0 e6 e9 ea eb ec | dr | ective | 393 | 74020
 search/terms/ed.txt | ed ee ef eg eh ei ej ek el | edc | elytra | 289 | 53583
 search/terms/em.txt | em en_ ena enb enc end ene enf | em | enfrentemos | 364 | 68432
 search/terms/eng.txt | eng enh eni enj enk enl eno enq enr ens ent enu env enx enz eo ep eq | engage | equuleus | 367 | 60080
 search/terms/er.txt | er es | er | estupefatos | 366 | 48380
-search/terms/et.txt | et eu ev ex_ exa exc exe exf exh | et | exhilaration | 376 | 67696
+search/terms/et.txt | et eu ev ex_ exa exc exe exf exh | et | exhilaration | 376 | 67561
 search/terms/exi.txt | exi exo exp exq ext exu ey f1 f5 f7 | exibit | f755d34ce8e9 | 394 | 72145
 search/terms/f8.txt | f8 f9 fa fb fd | f8f8f8 | fd246824 | 303 | 58931
 search/terms/fe.txt | fe ff fh | fe07 | fhis | 169 | 26790
 search/terms/fi.txt | fi | fi | fizzling | 288 | 48504
 search/terms/fl.txt | fl fm | fl | fmri | 274 | 59888
-search/terms/fo.txt | fo fp fq | fo | fqxi | 352 | 65441
+search/terms/fo.txt | fo fp fq | fo | fqxi | 352 | 65371
 search/terms/fr.txt | fr fs ft fu g2 g_ | fr | gμν | 378 | 64821
 search/terms/ga.txt | ga gb ge gf gh | gabriel | ghz | 382 | 62888
 search/terms/gi.txt | gi gl gm gn go gp | giant | gpus | 277 | 47475
@@ -63,7 +63,7 @@ search/terms/gr.txt | gr gt | gr | gtx | 320 | 61283
 search/terms/gu.txt | gu gv gw gy gz h0 h1 h2 h3 h4 h5 | guanting | h5 | 103 | 17138
 search/terms/ha.txt | ha hb hd | ha | hd | 297 | 55845
 search/terms/he.txt | he hg hi hj hm | hé | hmmmmmmmm | 362 | 64398
-search/terms/ho.txt | ho hr hs ht hu hv | ho | hvac | 363 | 73777
+search/terms/ho.txt | ho hr hs ht hu hv | ho | hvac | 363 | 73762
 search/terms/hy.txt | hy hz i1 i2 i5 ia ib ic id ie if ig ii ij ik il | hybernate | ilya | 280 | 43686
 search/terms/im.txt | im ina inb | imagability | inboxes | 339 | 64212
 search/terms/inc.txt | inc ind ine | inc | inextricably | 328 | 59250
@@ -72,7 +72,7 @@ search/terms/ins.txt | ins int_ inta | ins | intangible | 174 | 36589
 search/terms/inte.txt | inte inth inti intj into intp | inte | intp | 352 | 67425
 search/terms/intr.txt | intr intu inu inv inw io ip iq ir is it iv iw ix iy iz | intra | izes | 384 | 82620
 search/terms/j.txt | j | já | jwst | 267 | 40895
-search/terms/k.txt | k l0 l1 l2 | k1 | l2 | 261 | 37006
+search/terms/k.txt | k l0 l1 l2 | k1 | l2 | 261 | 36946
 search/terms/la.txt | la lb ld | la | ldm | 227 | 46770
 search/terms/le.txt | le lg lh | le1 | lhe | 250 | 39936
 search/terms/li.txt | li lj ll lm ln | li | ln | 304 | 57172
@@ -96,9 +96,9 @@ search/terms/ph.txt | ph pi pk | ph | pkg | 282 | 55913
 search/terms/pl.txt | pl pm pn po_ poa poc pod poe poi pok pol pom pon | pl | pontys | 388 | 70130
 search/terms/poo.txt | poo pop por pos pot pou pov pow pox pp pq pr_ pra | poof | prazo | 315 | 55322
 search/terms/pre.txt | pre | pre | preythe | 358 | 61779
-search/terms/pri.txt | pri pro_ proa prob proc prod prof prog proh proi proj prok prol prom pron proo | price | prookes | 336 | 69847
+search/terms/pri.txt | pri pro_ proa prob proc prod prof prog proh proi proj prok prol prom pron proo | price | prookes | 336 | 69833
 search/terms/prop.txt | prop pros prot prou prov prow prox pru pry ps pt | prop | ptsd | 299 | 55834
-search/terms/pu.txt | pu px py | pub | pytorchs | 195 | 32067
+search/terms/pu.txt | pu px py | pub | pytorchs | 195 | 32048
 search/terms/q.txt | q r0 r1 r2 r3 | q₀ | r³ | 258 | 38258
 search/terms/ra.txt | ra rb rc re_ rea | ra | reawakens | 369 | 72076
 search/terms/reb.txt | reb rec | rebalance | recycling | 332 | 60552
@@ -116,15 +116,15 @@ search/terms/si.txt | si sk | si | skyward | 380 | 70220
 search/terms/sl.txt | sl sm sn | sl | snug | 244 | 47372
 search/terms/so.txt | so | só | sozinhos | 277 | 52362
 search/terms/sp.txt | sp sq sr ss st_ | space | st | 375 | 74363
-search/terms/sta.txt | sta stc ste sti stl sto | sta | stove | 367 | 70727
+search/terms/sta.txt | sta stc ste sti stl sto | sta | stove | 367 | 70712
 search/terms/str.txt | str stu sty su_ sua | straddle | suaves | 229 | 52902
 search/terms/sub.txt | sub suc sud sue suf sug sui suj sul sum sun suo | sub | suǒ | 320 | 53067
-search/terms/sup.txt | sup sur sus sut sv sw | supabase | swung | 343 | 66486
+search/terms/sup.txt | sup sur sus sut sv sw | supabase | swung | 343 | 66485
 search/terms/sy.txt | sy sz t0 t2 t8 t_ ta tc te_ tea | sy | teasing | 369 | 68107
 search/terms/tec.txt | tec ted tee teg tei tej tek tel tem ten teo tep ter tes tet teu tev tex tf | tecendo | tfrac12 | 381 | 67845
 search/terms/th.txt | th | th | thz | 270 | 50182
 search/terms/ti.txt | ti tj tl tm | ti | tms | 179 | 36168
-search/terms/to.txt | to tp tq tr_ | tô | tr | 246 | 34595
+search/terms/to.txt | to tp tq tr_ | tô | tr | 246 | 34591
 search/terms/tra.txt | tra tre | trabalha | três | 388 | 70420
 search/terms/tri.txt | tri tro tru try ts tt tu tv tw tx ty u1 u6 ua ub uc ud uf ug uh ui uk ul um un_ | tri | un | 386 | 72430
 search/terms/una.txt | una unb unc und une | unable | unextended | 355 | 59867
@@ -132,8 +132,8 @@ search/terms/unf.txt | unf ung unh uni unj unk unl unm unn uno unp unq unr | unf
 search/terms/uns.txt | uns unt unu unv unw uny unz uo up ur us ut uu uv ux uy v0 v1 v2 v3 v5 v6 v_ | uns | vᵧ | 350 | 58287
 search/terms/va.txt | va vc vd ve | vá | vezes | 393 | 68150
 search/terms/vf.txt | vf vi vl vm vo vp vq vr vs vt | vfr | vtrue | 389 | 65368
-search/terms/vu.txt | vu vv vw vx vy w0 wa we | vu | weyl | 325 | 67108
-search/terms/wh.txt | wh wi wm | wh8eas | wmap | 275 | 55021
+search/terms/vu.txt | vu vv vw vx vy w0 wa we | vu | weyl | 325 | 67089
+search/terms/wh.txt | wh wi wm | wh8eas | wmap | 275 | 54886
 search/terms/wo.txt | wo wp wr ws wu x y z | wǒ | zyn | 389 | 62791
 
 END OF LIST (129 terms files)

@@ -3,7 +3,7 @@ FILE: https://uracrom.github.io/My-Titanium-Brothers/subject-map.json
 RAW: https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/subject-map.json
 BYTES: 2543043
 LINES: 79195
-SHA256: cd965139feb7468be9ce537fcb58a2d00a774a12632ee2bd78e28fd559d96f5f
+SHA256: f2804d7baedcdda5e2e92281641f81792d598727801ef3f4cba36c6546780bec
 ENDS_WITH_NEWLINE: yes
 LAST_16_BYTES_HEX: 7d0a2020205d0a20207d0a205d0a7d0a
 END-OF-FILE MARKER (last non-empty line, first 70 characters): }
@@ -25,11 +25,11 @@ HOW TO KNOW YOU HAVE IT ALL, AND HOW TO RESUME
   Each part has its own SHA256, so a part can be checked on its own.
 
 PART | START_BYTE | END_BYTE | BYTES | START_LINE | END_LINE | SHA256 | START OF FIRST LINE
-001 | 0 | 499989 | 499990 | 1 | 15587 | 8d45b2df6dc5a9af9ba634ef7fda450dfc5b86727b94005c8e7727eaf5283e80 | {
-002 | 499990 | 999932 | 499943 | 15588 | 31194 | cb37a765fac72ad3c6ab6a115f5ab066acfac52eb097a0747ba5cab0dd607f63 |      "id": "CHATGPT-031",
-003 | 999933 | 1499932 | 500000 | 31195 | 46678 | b580947af5c689ff53343d02c77463d8b15cea1cd1750c46e98ad8cc192f3552 |      "archive": "https://uracrom.github.io/My-Titanium-Brothers/archiv...
-004 | 1499933 | 1999914 | 499982 | 46679 | 62189 | 37c104c3d82fd29c5ea78f33815cdaddb0112c57f0d113d1d6460bd1921c654f |      "id": "COPILOT-266",
-005 | 1999915 | 2499910 | 499996 | 62190 | 77836 | a74227288fcc1cf168e3f077e7091afa293574f73328a1ebe1c39e328606089c |       "COPILOT-125-041",
-006 | 2499911 | 2543042 | 43132 | 77837 | 79195 | 4d5a82ff34acf0cbb1cc9933450df4e4a8a2b30f54882ac8b19fc31e3a13a580 |      "cut_before": false,
+001 | 0 | 499989 | 499990 | 1 | 15587 | 6f80e08fe2b8c90417315e0271b869b9923505687dc0acd5d84b049d20409f4a | {
+002 | 499990 | 999932 | 499943 | 15588 | 31194 | 6a9c429d7b540fcdb0c81ff7503d6e59775003e4b29ae0c5f5597c931f9a8df0 |      "id": "CHATGPT-031",
+003 | 999933 | 1499932 | 500000 | 31195 | 46678 | 769fa76ebf1ee4213a903058bc3a3a26d5197e4f14fd420882a050e6da5fe0fa |      "archive": "https://uracrom.github.io/My-Titanium-Brothers/archiv...
+004 | 1499933 | 1999914 | 499982 | 46679 | 62189 | dffc39c76bbd23103e221ca4de08d9aaa3561b43c4950f3e05dc6e449f10747c |      "id": "COPILOT-266",
+005 | 1999915 | 2499910 | 499996 | 62190 | 77836 | 48340c017ce56ab0bb8236fc60e1d5ec7bc67e139c7f200104ca0a94655c9363 |       "COPILOT-125-041",
+006 | 2499911 | 2543042 | 43132 | 77837 | 79195 | ec74f790ee36909ddeef94967f3310e109d95f3d6f03102c16f09123c4f3e038 |      "cut_before": false,
 
 END OF PARTS LIST (6 parts, 2543043 bytes in total)
