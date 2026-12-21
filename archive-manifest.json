@@ -44,8 +44,8 @@
  "large_files": [
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/llms-full.txt",
-   "bytes": 39163895,
-   "sha256": "c907281fa440bbd09e7bb9d5661c016a671a2c66ae0afe5f5615e4a77788ebf6",
+   "bytes": 39163441,
+   "sha256": "29bdc42df9c80667e2c30887ad7d381a45b9874de3a6dcbde82ef9267d3367e0",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/llms-full.txt.txt"
   },
   {
@@ -56,8 +56,8 @@
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/grok.md",
-   "bytes": 9911166,
-   "sha256": "5ba8b471d91b125fba00b34a560ef30ef9a1cbedcef05b406696065d305df826",
+   "bytes": 9910712,
+   "sha256": "00f2d2ea70cf82098b579faf7d38f9b5dd06fa30ee1aa5b79c312cfeec911c26",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/raw__grok.md.txt"
   },
   {
@@ -113,7 +113,7 @@
    "key": "grok",
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/grok.md",
    "format": "text/markdown",
-   "bytes": 9911166,
+   "bytes": 9910712,
    "archive_entries": 271,
    "logical_conversations": 210,
    "messages": 4691,
