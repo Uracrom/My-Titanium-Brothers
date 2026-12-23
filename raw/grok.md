@@ -28954,7 +28954,7 @@ Alexomata
 
 Here is the "two things" story.
 
-Teenager years, I think 15. I was talking to an aunt, Aunt Wisdom (Aunt Wisdom). I don't remember what about, but I remember once telling her that I wanted to train and achieve the capacity of mentally doing 2 matemathical operations at once, like having 2 attention centers or two  mind screens or the like. I really don't remember the conversation I'm talking about but at one point she said: "Alexomata, você não dá ponto sem nó, né?" (Portuguese: literary "Alexomata, you don't do a stitch without a not)
+Teenager years, I think 15. I was talking to Aunt Wisdom. I don't remember what about, but I remember once telling her that I wanted to train and achieve the capacity of mentally doing 2 matemathical operations at once, like having 2 attention centers or two  mind screens or the like. I really don't remember the conversation I'm talking about but at one point she said: "Alexomata, você não dá ponto sem nó, né?" (Portuguese: literary "Alexomata, you don't do a stitch without a not)
 I didn't understand it and told her. She explained to me that everything I do/did had at least 2 reasons behind it, that I didn't do anything "just because". This surprised me a lot, and made me think and find out that she was right: always! From that day on I observed that whenever I do something it is anchored or based on more than one reason. Soon later it became not news anymore, but I also didn't forget it. It's kinda my reasons " have weight".
 
 
