@@ -44,26 +44,26 @@
  "large_files": [
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/llms-full.txt",
-   "bytes": 39163441,
-   "sha256": "29bdc42df9c80667e2c30887ad7d381a45b9874de3a6dcbde82ef9267d3367e0",
+   "bytes": 39163488,
+   "sha256": "9131b0aa5eb035ecee05a8f4c85342bb461692a87571e857a1c2348decd1f587",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/llms-full.txt.txt"
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/claude.md",
-   "bytes": 12175211,
-   "sha256": "b93dfc4c91749e63da51bdb613ab5fb27d1625ed34c55413eaf95c904719347e",
+   "bytes": 12175268,
+   "sha256": "737c2568e8f1f09ac749e2509338f6b4861f1aa1d188c05e3d99cc19ce8a6636",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/raw__claude.md.txt"
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/grok.md",
-   "bytes": 9910712,
-   "sha256": "00f2d2ea70cf82098b579faf7d38f9b5dd06fa30ee1aa5b79c312cfeec911c26",
+   "bytes": 9910689,
+   "sha256": "5e8f11417682db05d1ccee94c80a176247049b2c43f2b8e5d79783043c51bf48",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/raw__grok.md.txt"
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/copilot.md",
-   "bytes": 7941862,
-   "sha256": "ec1139f2fb2cf4ca820ba73f14655b0c08c68f96c9274a3560ae66d518ec0382",
+   "bytes": 7941839,
+   "sha256": "b25f7b3df5a1f9fee595bcdc158dc6c7ad8268d18e9b62860c1e6298efe02d12",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/raw__copilot.md.txt"
   },
   {
@@ -74,8 +74,8 @@
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/gemini.md",
-   "bytes": 1894973,
-   "sha256": "81630dc7aa1ac87dfdbed8d43c2a4e13e2fbe0c3023fb3fbceadd52c1a214c82",
+   "bytes": 1895009,
+   "sha256": "0499a066adef298658c5d751ce371ce53a69f3331f2f5876dedb5022fc7f1cfd",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/raw__gemini.md.txt"
   },
   {
@@ -113,7 +113,7 @@
    "key": "grok",
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/grok.md",
    "format": "text/markdown",
-   "bytes": 9910712,
+   "bytes": 9910689,
    "archive_entries": 271,
    "logical_conversations": 210,
    "messages": 4691,
@@ -125,7 +125,7 @@
    "key": "claude",
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/claude.md",
    "format": "text/markdown",
-   "bytes": 12175211,
+   "bytes": 12175268,
    "archive_entries": 253,
    "logical_conversations": 195,
    "messages": 9187,
@@ -161,7 +161,7 @@
    "key": "copilot",
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/copilot.md",
    "format": "text/markdown",
-   "bytes": 7941862,
+   "bytes": 7941839,
    "archive_entries": 316,
    "logical_conversations": 316,
    "messages": 5326,
@@ -185,7 +185,7 @@
    "key": "gemini",
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/gemini.md",
    "format": "text/markdown",
-   "bytes": 1894973,
+   "bytes": 1895009,
    "archive_entries": 151,
    "logical_conversations": 150,
    "messages": 1232,
