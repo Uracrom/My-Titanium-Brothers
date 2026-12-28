@@ -189,9 +189,9 @@ Do not fetch these in a chat. Chat fetchers cut off near 100 KB and cannot send 
 
 Each big file has a parts list for tools that can send Range: bytes=START-END. Chat AIs cannot. All parts lists: https://uracrom.github.io/My-Titanium-Brothers/parts/INDEX.txt
 
-- https://uracrom.github.io/My-Titanium-Brothers/llms-full.txt (39,163,488 bytes, about 39.2 MB, all dialogues, SHA-256 9131b0aa5eb035ecee05a8f4c85342bb461692a87571e857a1c2348decd1f587)
+- https://uracrom.github.io/My-Titanium-Brothers/llms-full.txt (39,160,419 bytes, about 39.2 MB, all dialogues, SHA-256 c3295613c942f4b24cc37108a4e0809b88608e9e572fddca2752cc544c70a63f)
   Parts list: https://uracrom.github.io/My-Titanium-Brothers/parts/llms-full.txt.txt
-- https://uracrom.github.io/My-Titanium-Brothers/raw/claude.md (12,175,268 bytes, SHA-256 737c2568e8f1f09ac749e2509338f6b4861f1aa1d188c05e3d99cc19ce8a6636)
+- https://uracrom.github.io/My-Titanium-Brothers/raw/claude.md (12,172,199 bytes, SHA-256 54c4ebb956f0d97a87be77f3f46459b6636cc618720101942c3b4eecc424c112)
   Parts list: https://uracrom.github.io/My-Titanium-Brothers/parts/raw__claude.md.txt
 - https://uracrom.github.io/My-Titanium-Brothers/raw/grok.md (9,910,689 bytes, SHA-256 5e8f11417682db05d1ccee94c80a176247049b2c43f2b8e5d79783043c51bf48)
   Parts list: https://uracrom.github.io/My-Titanium-Brothers/parts/raw__grok.md.txt

@@ -44,14 +44,14 @@
  "large_files": [
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/llms-full.txt",
-   "bytes": 39163488,
-   "sha256": "9131b0aa5eb035ecee05a8f4c85342bb461692a87571e857a1c2348decd1f587",
+   "bytes": 39160419,
+   "sha256": "c3295613c942f4b24cc37108a4e0809b88608e9e572fddca2752cc544c70a63f",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/llms-full.txt.txt"
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/claude.md",
-   "bytes": 12175268,
-   "sha256": "737c2568e8f1f09ac749e2509338f6b4861f1aa1d188c05e3d99cc19ce8a6636",
+   "bytes": 12172199,
+   "sha256": "54c4ebb956f0d97a87be77f3f46459b6636cc618720101942c3b4eecc424c112",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/raw__claude.md.txt"
   },
   {
@@ -125,7 +125,7 @@
    "key": "claude",
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/claude.md",
    "format": "text/markdown",
-   "bytes": 12175268,
+   "bytes": 12172199,
    "archive_entries": 253,
    "logical_conversations": 195,
    "messages": 9187,

@@ -146,9 +146,9 @@ The home page (https://uracrom.github.io/My-Titanium-Brothers/) is **not** in th
 
 Do not fetch these in a chat. llms-full.txt is about 39.2 MB and raw/*.md are several megabytes each. Chat fetchers cut off near 100 KB and cannot send a Range header, so the fetch comes back truncated. They are download only. Read the chunked files: https://uracrom.github.io/My-Titanium-Brothers/read/lists/INDEX.txt
 
-- Full Master Archive (all-in-one, 39,163,488 bytes, about 39.2 MB): https://uracrom.github.io/My-Titanium-Brothers/llms-full.txt (SHA-256 9131b0aa5eb035ecee05a8f4c85342bb461692a87571e857a1c2348decd1f587)
+- Full Master Archive (all-in-one, 39,160,419 bytes, about 39.2 MB): https://uracrom.github.io/My-Titanium-Brothers/llms-full.txt (SHA-256 c3295613c942f4b24cc37108a4e0809b88608e9e572fddca2752cc544c70a63f)
   - Parts list: https://uracrom.github.io/My-Titanium-Brothers/parts/llms-full.txt.txt
-- Claude Dialogues (12,175,268 bytes): https://uracrom.github.io/My-Titanium-Brothers/raw/claude.md (SHA-256 737c2568e8f1f09ac749e2509338f6b4861f1aa1d188c05e3d99cc19ce8a6636)
+- Claude Dialogues (12,172,199 bytes): https://uracrom.github.io/My-Titanium-Brothers/raw/claude.md (SHA-256 54c4ebb956f0d97a87be77f3f46459b6636cc618720101942c3b4eecc424c112)
   - Parts list: https://uracrom.github.io/My-Titanium-Brothers/parts/raw__claude.md.txt
 - Grok Dialogues (9,910,689 bytes): https://uracrom.github.io/My-Titanium-Brothers/raw/grok.md (SHA-256 5e8f11417682db05d1ccee94c80a176247049b2c43f2b8e5d79783043c51bf48)
   - Parts list: https://uracrom.github.io/My-Titanium-Brothers/parts/raw__grok.md.txt
