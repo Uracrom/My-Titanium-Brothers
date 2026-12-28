@@ -3,7 +3,7 @@ FILE: https://uracrom.github.io/My-Titanium-Brothers/subject-map.json
 RAW: https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/subject-map.json
 BYTES: 2543051
 LINES: 79195
-SHA256: bd4f5369d6f5cc4c6d5a8645d70b1b7bb12f8777e38f1774cb9ce8cf528e7be3
+SHA256: a9abe2670e721fc5008b19646829e4cb5b7381bb87f37ca4392ec27f9013688c
 ENDS_WITH_NEWLINE: yes
 LAST_16_BYTES_HEX: 7d0a2020205d0a20207d0a205d0a7d0a
 END-OF-FILE MARKER (last non-empty line, first 70 characters): }
@@ -25,7 +25,7 @@ HOW TO KNOW YOU HAVE IT ALL, AND HOW TO RESUME
   Each part has its own SHA256, so a part can be checked on its own.
 
 PART | START_BYTE | END_BYTE | BYTES | START_LINE | END_LINE | SHA256 | START OF FIRST LINE
-001 | 0 | 499989 | 499990 | 1 | 15587 | a3527d6593d006141a96c54370473e68db47da10ae61013ef02a186015f1fc34 | {
+001 | 0 | 499989 | 499990 | 1 | 15587 | 64d68516acc2e20e22135cdc96de4926d9a558bbbf4f849cb8f28f191743405a | {
 002 | 499990 | 999936 | 499947 | 15588 | 31194 | 8736bae504d239b2d6d37a04898096d4c4df34f1f9a220a9a3812df21584567e |      "id": "CHATGPT-031",
 003 | 999937 | 1499934 | 499998 | 31195 | 46677 | d08c923ba5abb3be2a3eb3586fde6c62fd13688d2dc1745bc696322ad82947c0 |      "archive": "https://uracrom.github.io/My-Titanium-Brothers/archiv...
 004 | 1499935 | 1999922 | 499988 | 46678 | 62189 | 426fd25a2fda73b4fae346d4ed4c637c00ebf7db5ead49005f81673ee4c66590 |     {

@@ -144,13 +144,13 @@ The home page (https://uracrom.github.io/My-Titanium-Brothers/) is **not** in th
 
 ## Big files (download only; too big for chat AIs)
 
-Do not fetch these in a chat. llms-full.txt is about 39.2 MB and raw/*.md are several megabytes each. Chat fetchers cut off near 100 KB and cannot send a Range header, so the fetch comes back truncated. They are download only. Read the chunked files: https://uracrom.github.io/My-Titanium-Brothers/read/lists/INDEX.txt
+Do not fetch these in a chat. llms-full.txt is about 39.1 MB and raw/*.md are several megabytes each. Chat fetchers cut off near 100 KB and cannot send a Range header, so the fetch comes back truncated. They are download only. Read the chunked files: https://uracrom.github.io/My-Titanium-Brothers/read/lists/INDEX.txt
 
-- Full Master Archive (all-in-one, 39,160,419 bytes, about 39.2 MB): https://uracrom.github.io/My-Titanium-Brothers/llms-full.txt (SHA-256 c3295613c942f4b24cc37108a4e0809b88608e9e572fddca2752cc544c70a63f)
+- Full Master Archive (all-in-one, 39,073,157 bytes, about 39.1 MB): https://uracrom.github.io/My-Titanium-Brothers/llms-full.txt (SHA-256 5601837b76686f7d7820c2ac298fe37da396e1351ea4e1bcb73389888e1df3af)
   - Parts list: https://uracrom.github.io/My-Titanium-Brothers/parts/llms-full.txt.txt
 - Claude Dialogues (12,172,199 bytes): https://uracrom.github.io/My-Titanium-Brothers/raw/claude.md (SHA-256 54c4ebb956f0d97a87be77f3f46459b6636cc618720101942c3b4eecc424c112)
   - Parts list: https://uracrom.github.io/My-Titanium-Brothers/parts/raw__claude.md.txt
-- Grok Dialogues (9,910,689 bytes): https://uracrom.github.io/My-Titanium-Brothers/raw/grok.md (SHA-256 5e8f11417682db05d1ccee94c80a176247049b2c43f2b8e5d79783043c51bf48)
+- Grok Dialogues (9,823,427 bytes): https://uracrom.github.io/My-Titanium-Brothers/raw/grok.md (SHA-256 f400f16015b23390ff174f56c68f4591e6cf6a951cf719f47b17c4fc38589071)
   - Parts list: https://uracrom.github.io/My-Titanium-Brothers/parts/raw__grok.md.txt
 - Copilot Dialogues (7,941,839 bytes): https://uracrom.github.io/My-Titanium-Brothers/raw/copilot.md (SHA-256 b25f7b3df5a1f9fee595bcdc158dc6c7ad8268d18e9b62860c1e6298efe02d12)
   - Parts list: https://uracrom.github.io/My-Titanium-Brothers/parts/raw__copilot.md.txt

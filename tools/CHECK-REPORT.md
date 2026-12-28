@@ -28,7 +28,7 @@ None.
 - Every HTML page has a Home button linking to https://uracrom.github.io/My-Titanium-Brothers/ (1346 pages).
 - Every index.json entry has at least one part URL, and each part file and anchor is present.
 - index.json lists exactly the 1362 entry ids named in the structured transcripts (ORIGINAL_IDS), per collection.
-- Discovery files agree: each names the master file, structured index, subject map, search and parts lists; the master file is about 39.2 MB everywhere; all say the home page is static HTML.
+- Discovery files agree: each names the master file, structured index, subject map, search and parts lists; the master file is about 39.1 MB everywhere; all say the home page is static HTML.
 - Subject map: 24 files, 8 topics; line limits, NEXT chains, counts, IDs and 63 quotes agree.
 - The subject map files equal a fresh run of tools/build_subject_map.py (24 files).
 - Checked 24 SHA-256 checksums stated next to repository files.
