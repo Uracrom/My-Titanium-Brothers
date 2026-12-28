@@ -12,7 +12,7 @@ ChatGPT, ChatGPT (WhatsApp), Copilot, DeepSeek, Gemini) in a few fetches:
 Every result is a stable conversation ID and message ID from structured/ (see structured/README.txt).
 
 FOR VERY FREQUENT WORDS SUCH AS "time": READ THIS FIRST
-  Words found in more than 3000 messages are COMMON. "time" is in 7437 messages, so its list gives
+  Words found in more than 3000 messages are COMMON. "time" is in 7435 messages, so its list gives
   only conversation IDs, not message numbers. Pair such a word with a rarer word from the passage
   you want (see EXACT-PHRASE SEARCH below), or, for a broad subject such as Time, start with the
   subject map, a derived index of 8 subjects: https://uracrom.github.io/My-Titanium-Brothers/subject-map/INDEX.txt
@@ -36,20 +36,20 @@ EXAMPLE: FIND ZERO AND TIME IN FOUR FETCHES (real data from this build)
   Fetch 4: https://uracrom.github.io/My-Titanium-Brothers/structured/chatgpt/CHATGPT-007.txt
     then find the line "----- BEGIN MESSAGE CHATGPT-007-015 -----" and read to "----- END MESSAGE CHATGPT-007-015 -----".
   Time: in https://uracrom.github.io/My-Titanium-Brothers/search/terms/ti.txt the line is
-    time | 7437 | 2336 | 985 | COMMON | SEE search/common/time.txt (bytes=16899)
-    = 7437 messages in 985 conversations, COMMON: its list gives only conversation IDs with a count of messages, no message numbers.
+    time | 7435 | 2336 | 985 | COMMON | SEE search/common/time.txt (bytes=16899)
+    = 7435 messages in 985 conversations, COMMON: its list gives only conversation IDs with a count of messages, no message numbers.
     So for Time as a subject, fetch https://uracrom.github.io/My-Titanium-Brothers/subject-map/time.txt instead. It is a derived
     index (keyword matching + hand review) of messages that talk about time itself, with Alexomata's first
     mention to each AI and links to the exact messages in structured/.
   If a URL fails on GitHub Pages, use the raw mirror: replace https://uracrom.github.io/My-Titanium-Brothers/ with https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/
 
 WHAT WAS INDEXED
-  25768 messages in 1215 logical conversations (every file in structured/<collection>/).
+  25756 messages in 1215 logical conversations (every file in structured/<collection>/).
   Only the CONTENT of each message is indexed, including pasted (embedded) material.
   Headers, titles, speaker labels and web addresses are not indexed.
-  40799 distinct words, 2240038 word-in-message references, 129 terms files.
-  Largest terms file: 82620 bytes. Every terms file is under 250000 bytes and 400 lines.
-  57 list files in search/common/ (COMMON words) and 3222 in search/long/ (other
+  40795 distinct words, 2238780 word-in-message references, 129 terms files.
+  Largest terms file: 82603 bytes. Every terms file is under 250000 bytes and 400 lines.
+  57 list files in search/common/ (COMMON words) and 3220 in search/long/ (other
   words with long reference lists); the largest is 23695 bytes.
   No line in any search file is longer than 2000 characters.
 

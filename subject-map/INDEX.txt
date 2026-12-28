@@ -10,8 +10,8 @@ Every number comes from tools/build_subject_map.py run on the repository files a
 TOPICS (key | label | method | conversations | matching messages | Alexomata own words messages | topic file | bytes of that file)
   zero | Zero | keyword | 332 | 1936 | 208 | https://uracrom.github.io/My-Titanium-Brothers/subject-map/zero.txt | bytes=20313
   time | Time (as a subject) | keyword + hand-reviewed | 551 | 2544 | 342 | https://uracrom.github.io/My-Titanium-Brothers/subject-map/time.txt | bytes=21110
-  music | Music | keyword | 526 | 2441 | 333 | https://uracrom.github.io/My-Titanium-Brothers/subject-map/music.txt | bytes=19123
-  memory | Memory | keyword + hand-reviewed | 657 | 2733 | 213 | https://uracrom.github.io/My-Titanium-Brothers/subject-map/memory.txt | bytes=21623
+  music | Music | keyword | 526 | 2439 | 333 | https://uracrom.github.io/My-Titanium-Brothers/subject-map/music.txt | bytes=19123
+  memory | Memory | keyword + hand-reviewed | 656 | 2732 | 213 | https://uracrom.github.io/My-Titanium-Brothers/subject-map/memory.txt | bytes=21623
   love | Love | keyword + hand-reviewed | 426 | 1693 | 190 | https://uracrom.github.io/My-Titanium-Brothers/subject-map/love.txt | bytes=20569
   geometry | Geometry | keyword + hand-reviewed | 668 | 3709 | 176 | https://uracrom.github.io/My-Titanium-Brothers/subject-map/geometry.txt | bytes=22066
   origin | Origin (of the universe, of things) | keyword + hand-reviewed | 158 | 639 | 74 | https://uracrom.github.io/My-Titanium-Brothers/subject-map/origin.txt | bytes=20769
@@ -24,7 +24,7 @@ METHODS
 
 COUNTS
   A message counts once if it has at least one match. Pasted transcripts marked EMBEDDED MATERIAL are skipped.
-  "Alexomata own words": matches inside the conservative own-words selection, full-text/alex.html (6156 of its 6189 excerpts
+  "Alexomata own words": matches inside the conservative own-words selection, full-text/alex.html (6152 of its 6185 excerpts
   were located in structured/). A lower bound. "Alexomata-labeled": every message labeled Alexomata, which can include text he
   pasted from an AI. "AI": messages labeled as an AI. Web addresses are ignored when matching.
 

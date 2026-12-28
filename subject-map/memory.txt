@@ -12,8 +12,8 @@ EXCLUDED WHEN THE MATCH IS INSIDE: (?i)\b(?:memory (?:feature|settings?|update[s
 REVIEW NOTE: Hand-reviewed: the top lists, Alexomata's first mention per AI and a sample were read. Uses about the chat apps' memory feature or an AI's session memory ('keep it in your memory', 'memory between sessions', 'refresh my memory') are removed by the rules here. The topic covers memory as a subject: human and animal memory, memories, remembering.
 
 TOTALS
-  Conversations with a match: 657 of 1215
-  Matching messages: 2733 (Alexomata-labeled 645, AI 2088)
+  Conversations with a match: 656 of 1215
+  Matching messages: 2732 (Alexomata-labeled 645, AI 2087)
   Alexomata's own words: 213 messages in 152 conversations
   Removed: 213 matches by exclusion rules, 0 messages and 0 conversations by hand (reasons: https://uracrom.github.io/My-Titanium-Brothers/tools/subject-map/overrides.json)
   Hand-checked conversations in this topic: 31
@@ -38,7 +38,7 @@ CONVERSATIONS PER AI (with a match / in the collection)
   ChatGPT (WhatsApp): 73 / 158 | messages 163 | Alexomata own words 11 | Alexomata-labeled 29 | AI 134
   ChatGPT: 101 / 185 | messages 351 | Alexomata own words 26 | Alexomata-labeled 68 | AI 283
   Claude: 132 / 195 | messages 627 | Alexomata own words 55 | Alexomata-labeled 219 | AI 408
-  Copilot: 174 / 316 | messages 728 | Alexomata own words 46 | Alexomata-labeled 115 | AI 613
+  Copilot: 173 / 316 | messages 727 | Alexomata own words 46 | Alexomata-labeled 115 | AI 612
   Gemini: 63 / 150 | messages 166 | Alexomata own words 22 | Alexomata-labeled 53 | AI 113
   Grok: 113 / 210 | messages 610 | Alexomata own words 47 | Alexomata-labeled 140 | AI 470
   DeepSeek: 1 / 1 | messages 88 | Alexomata own words 6 | Alexomata-labeled 21 | AI 67
