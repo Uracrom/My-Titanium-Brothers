@@ -17,7 +17,7 @@
   "alex_own_words_note": "A conservative selection of Alexomata's own words, in chronological order."
  },
  "index_json": "https://uracrom.github.io/My-Titanium-Brothers/index.json",
- "index_json_bytes": 786226,
+ "index_json_bytes": 783706,
  "index_json_note": "index.json is large (about 780 KB; exact size in index_json_bytes) and some readers cut it off; fetch it last. structured/INDEX.txt lists titles and dates in small files.",
  "archive_html": "https://uracrom.github.io/My-Titanium-Brothers/archive.html",
  "sitemap": "https://uracrom.github.io/My-Titanium-Brothers/sitemap.xml",
@@ -44,20 +44,20 @@
  "large_files": [
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/llms-full.txt",
-   "bytes": 39053050,
-   "sha256": "8f76edc19edb78860b1b5c97188fab0954db5d91a8a8516105ff0e6e339d7016",
+   "bytes": 39007701,
+   "sha256": "7eabdd84ec5e735020796928fc48b267cd7e569734202a41de4db7b2f4fbdaad",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/llms-full.txt.txt"
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/claude.md",
-   "bytes": 12167575,
-   "sha256": "ff179e04aadf68b440757063786335bd4cdb2084bcee9043e52dd7a3ed73e51a",
+   "bytes": 12152438,
+   "sha256": "3468d1f3e9ec2aacc31b522bdcf18d89eb3654e1ca379822598088cba4b9c352",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/raw__claude.md.txt"
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/grok.md",
-   "bytes": 9822617,
-   "sha256": "e626c8c40994b0d745896eebe67b32507b2fc7f34e8cbaa8aa40b3f409f79a13",
+   "bytes": 9811024,
+   "sha256": "69fea6d9393dae9dbf37b37735275a3ad1dcbc5350c3e6a7448cf231e1bca5e4",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/raw__grok.md.txt"
   },
   {
@@ -80,8 +80,8 @@
   },
   {
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/chatgpt-whatsapp.md",
-   "bytes": 1519723,
-   "sha256": "725e27fbbc16dbe7a91ac0cfd4e45384fe9de32313ab9ac2bd795e14847d1090",
+   "bytes": 1501104,
+   "sha256": "3e981f1d290f409979762bb5605937a669c59803b016a626cbcfbfd8905de917",
    "parts_list": "https://uracrom.github.io/My-Titanium-Brothers/parts/raw__chatgpt-whatsapp.md.txt"
   },
   {
@@ -94,7 +94,7 @@
  "counts": {
   "archive_entries": 1362,
   "logical_conversations": 1215,
-  "messages": 25756,
+  "messages": 25733,
   "html_article_pieces": 2099,
   "numbered_part_pages": 1285,
   "explanation": "The archive has 1362 entries. A long chat was sometimes saved as several entries titled \"Part N of M\"; joined back together they are 1215 logical conversations. Example: DeepSeek has 20 entries that are 1 conversation. Pages that say \"N conversations\" (archive.html, overview pages, full-text/index.html) count entries. Messages are counted in the structured transcripts."
@@ -113,10 +113,10 @@
    "key": "grok",
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/grok.md",
    "format": "text/markdown",
-   "bytes": 9822617,
+   "bytes": 9811024,
    "archive_entries": 271,
    "logical_conversations": 210,
-   "messages": 4691,
+   "messages": 4689,
    "html_article_pieces": 464,
    "numbered_part_pages": 348
   },
@@ -125,10 +125,10 @@
    "key": "claude",
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/claude.md",
    "format": "text/markdown",
-   "bytes": 12167575,
+   "bytes": 12152438,
    "archive_entries": 253,
    "logical_conversations": 195,
-   "messages": 9183,
+   "messages": 9179,
    "html_article_pieces": 496,
    "numbered_part_pages": 409
   },
@@ -149,10 +149,10 @@
    "key": "chatgpt-whatsapp",
    "url": "https://uracrom.github.io/My-Titanium-Brothers/raw/chatgpt-whatsapp.md",
    "format": "text/markdown",
-   "bytes": 1519723,
+   "bytes": 1501104,
    "archive_entries": 159,
    "logical_conversations": 158,
-   "messages": 1849,
+   "messages": 1832,
    "html_article_pieces": 167,
    "numbered_part_pages": 49
   },
@@ -209,7 +209,7 @@
   "raw_manifest_txt": "https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/structured/MANIFEST.txt",
   "raw_index": "https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/structured/INDEX.txt",
   "logical_conversations": 1215,
-  "messages": 25756,
+  "messages": 25733,
   "continuation_pairs": 31,
   "archive_entries": 1362,
   "html_article_pieces": 2099,
@@ -288,8 +288,8 @@
     "key": "music",
     "label": "Music",
     "method": "keyword",
-    "conversations": 526,
-    "messages": 2439,
+    "conversations": 524,
+    "messages": 2437,
     "alex_own_words_messages": 333,
     "file": "https://uracrom.github.io/My-Titanium-Brothers/subject-map/music.txt"
    },
@@ -348,9 +348,9 @@
   "json": "https://uracrom.github.io/My-Titanium-Brothers/search/index.json",
   "builder": "https://uracrom.github.io/My-Titanium-Brothers/tools/build_search_index.py",
   "raw_readme": "https://raw.githubusercontent.com/Uracrom/My-Titanium-Brothers/main/search/README.txt",
-  "words": 40795,
+  "words": 40791,
   "terms_files": 129,
-  "messages_indexed": 25756,
+  "messages_indexed": 25733,
   "conversations_indexed": 1215,
   "max_terms_file_bytes": 250000,
   "max_terms_file_lines": 400,

@@ -362,26 +362,24 @@ GROK-213 | 064 | FOREIGN_SPEAKER | Speaker GEMINI is AI (not Alexomata, and not 
 GROK-213 | 066 | FOREIGN_SPEAKER | Speaker GEMINI is AI (not Alexomata, and not this collection's host). No paste cue was found, so this is not labeled as a paste. It may be a real participant or an unmarked paste.
 GROK-213 | 071 | FOREIGN_SPEAKER | Speaker DEEPSEEK is AI (not Alexomata, and not this collection's host). No paste cue was found, so this is not labeled as a paste. It may be a real participant or an unmarked paste.
 GROK-213 | 073 | FOREIGN_SPEAKER | Speaker DEEPSEEK is AI (not Alexomata, and not this collection's host). No paste cue was found, so this is not labeled as a paste. It may be a real participant or an unmarked paste.
-CLAUDE-001 | 001 | UNLABELED_OPENING | Opening text has no speaker label, so it is not assigned to Alexomata. Text: Working with AI (2)
+CLAUDE-001 | 001 | UNLABELED_OPENING | Opening text has no speaker label, so it is not assigned to Alexomata. Text: I created a "truth" that I'd like to check if is original or if there are similar etc.
 CLAUDE-001 | 001 | OPENING_SPEAKER_NOT_ALEX | The first labeled or unlabeled opening is UNKNOWN, not overwritten to ALEX.
-CLAUDE-001 | 002 | GENERIC_AI_LABEL | The whole line "AI" is a speaker label but does not name a specific model. Speaker is AI, not Alexomata.
-CLAUDE-001 | 002 | FOREIGN_SPEAKER | Speaker AI is AI (not Alexomata, and not this collection's host). No paste cue was found, so this is not labeled as a paste. It may be a real participant or an unmarked paste.
-CLAUDE-001 | 004 | GENERIC_AI_LABEL | The whole line "AI" is a speaker label but does not name a specific model. Speaker is AI, not Alexomata.
-CLAUDE-001 | 004 | FOREIGN_SPEAKER | Speaker AI is AI (not Alexomata, and not this collection's host). No paste cue was found, so this is not labeled as a paste. It may be a real participant or an unmarked paste.
-CLAUDE-001 | 006 | GENERIC_AI_LABEL | The whole line "AI" is a speaker label but does not name a specific model. Speaker is AI, not Alexomata.
-CLAUDE-001 | 006 | FOREIGN_SPEAKER | Speaker AI is AI (not Alexomata, and not this collection's host). No paste cue was found, so this is not labeled as a paste. It may be a real participant or an unmarked paste.
-CLAUDE-001 | 008 | GENERIC_AI_LABEL | The whole line "AI" is a speaker label but does not name a specific model. Speaker is AI, not Alexomata.
-CLAUDE-001 | 008 | FOREIGN_SPEAKER | Speaker AI is AI (not Alexomata, and not this collection's host). No paste cue was found, so this is not labeled as a paste. It may be a real participant or an unmarked paste.
-CLAUDE-001 | 010 | GENERIC_AI_LABEL | The whole line "AI" is a speaker label but does not name a specific model. Speaker is AI, not Alexomata.
-CLAUDE-001 | 010 | FOREIGN_SPEAKER | Speaker AI is AI (not Alexomata, and not this collection's host). No paste cue was found, so this is not labeled as a paste. It may be a real participant or an unmarked paste.
-CLAUDE-001 | 012 | GENERIC_AI_LABEL | The whole line "AI" is a speaker label but does not name a specific model. Speaker is AI, not Alexomata.
-CLAUDE-001 | 012 | FOREIGN_SPEAKER | Speaker AI is AI (not Alexomata, and not this collection's host). No paste cue was found, so this is not labeled as a paste. It may be a real participant or an unmarked paste.
-CLAUDE-001 | 014 | GENERIC_AI_LABEL | The whole line "AI" is a speaker label but does not name a specific model. Speaker is AI, not Alexomata.
-CLAUDE-001 | 014 | FOREIGN_SPEAKER | Speaker AI is AI (not Alexomata, and not this collection's host). No paste cue was found, so this is not labeled as a paste. It may be a real participant or an unmarked paste.
-CLAUDE-001 | 016 | GENERIC_AI_LABEL | The whole line "AI" is a speaker label but does not name a specific model. Speaker is AI, not Alexomata.
-CLAUDE-001 | 016 | FOREIGN_SPEAKER | Speaker AI is AI (not Alexomata, and not this collection's host). No paste cue was found, so this is not labeled as a paste. It may be a real participant or an unmarked paste.
-CLAUDE-001 | 018 | GENERIC_AI_LABEL | The whole line "AI" is a speaker label but does not name a specific model. Speaker is AI, not Alexomata.
-CLAUDE-001 | 018 | FOREIGN_SPEAKER | Speaker AI is AI (not Alexomata, and not this collection's host). No paste cue was found, so this is not labeled as a paste. It may be a real participant or an unmarked paste.
-CLAUDE-001 | 020 | GENERIC_AI_LABEL | The whole line "AI" is a speaker label but does not name a specific model. Speaker is AI, not Alexomata.
-CLAUDE-001 | 020 | FOREIGN_SPEAKER | Speaker AI is AI (not Alexomata, and not this collection's host). No paste cue was found, so this is not labeled as a paste. It may be a real participant or an unmarked paste.
-CLAUDE-001 | 022 | GENERIC_AI_LABEL | The whole line "AI" is a speaker label but does not name a specific model. Speaker is AI, not Alexomata.
+CLAUDE-001 | 003 | GENERIC_AI_LABEL | The whole line "AI" is a speaker label but does not name a specific model. Speaker is AI, not Alexomata.
+CLAUDE-001 | 003 | FOREIGN_SPEAKER | Speaker AI is AI (not Alexomata, and not this collection's host). No paste cue was found, so this is not labeled as a paste. It may be a real participant or an unmarked paste.
+CLAUDE-001 | 005 | GENERIC_AI_LABEL | The whole line "AI" is a speaker label but does not name a specific model. Speaker is AI, not Alexomata.
+CLAUDE-001 | 005 | FOREIGN_SPEAKER | Speaker AI is AI (not Alexomata, and not this collection's host). No paste cue was found, so this is not labeled as a paste. It may be a real participant or an unmarked paste.
+CLAUDE-001 | 007 | GENERIC_AI_LABEL | The whole line "AI" is a speaker label but does not name a specific model. Speaker is AI, not Alexomata.
+CLAUDE-001 | 007 | FOREIGN_SPEAKER | Speaker AI is AI (not Alexomata, and not this collection's host). No paste cue was found, so this is not labeled as a paste. It may be a real participant or an unmarked paste.
+CLAUDE-001 | 009 | GENERIC_AI_LABEL | The whole line "AI" is a speaker label but does not name a specific model. Speaker is AI, not Alexomata.
+CLAUDE-001 | 009 | FOREIGN_SPEAKER | Speaker AI is AI (not Alexomata, and not this collection's host). No paste cue was found, so this is not labeled as a paste. It may be a real participant or an unmarked paste.
+CLAUDE-001 | 011 | GENERIC_AI_LABEL | The whole line "AI" is a speaker label but does not name a specific model. Speaker is AI, not Alexomata.
+CLAUDE-001 | 011 | FOREIGN_SPEAKER | Speaker AI is AI (not Alexomata, and not this collection's host). No paste cue was found, so this is not labeled as a paste. It may be a real participant or an unmarked paste.
+CLAUDE-001 | 013 | GENERIC_AI_LABEL | The whole line "AI" is a speaker label but does not name a specific model. Speaker is AI, not Alexomata.
+CLAUDE-001 | 013 | FOREIGN_SPEAKER | Speaker AI is AI (not Alexomata, and not this collection's host). No paste cue was found, so this is not labeled as a paste. It may be a real participant or an unmarked paste.
+CLAUDE-001 | 015 | GENERIC_AI_LABEL | The whole line "AI" is a speaker label but does not name a specific model. Speaker is AI, not Alexomata.
+CLAUDE-001 | 015 | FOREIGN_SPEAKER | Speaker AI is AI (not Alexomata, and not this collection's host). No paste cue was found, so this is not labeled as a paste. It may be a real participant or an unmarked paste.
+CLAUDE-001 | 017 | GENERIC_AI_LABEL | The whole line "AI" is a speaker label but does not name a specific model. Speaker is AI, not Alexomata.
+CLAUDE-001 | 017 | FOREIGN_SPEAKER | Speaker AI is AI (not Alexomata, and not this collection's host). No paste cue was found, so this is not labeled as a paste. It may be a real participant or an unmarked paste.
+CLAUDE-001 | 019 | GENERIC_AI_LABEL | The whole line "AI" is a speaker label but does not name a specific model. Speaker is AI, not Alexomata.
+CLAUDE-001 | 019 | FOREIGN_SPEAKER | Speaker AI is AI (not Alexomata, and not this collection's host). No paste cue was found, so this is not labeled as a paste. It may be a real participant or an unmarked paste.
+CLAUDE-001 | 021 | GENERIC_AI_LABEL | The whole line "AI" is a speaker label but does not name a specific model. Speaker is AI, not Alexomata.

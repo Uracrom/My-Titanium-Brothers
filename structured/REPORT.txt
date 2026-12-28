@@ -22,9 +22,9 @@ SHA-256 list: tools/structured/original-hashes.sha256. Existing article bodies k
  - Label lines left inside CONTENT: 0
  - Opening (speaker, kind, unlabeled): {"('ALEX', 'HUMAN', False)": 1209, "('UNKNOWN', 'UNKNOWN', True)": 3, "('COPILOT', 'AI', False)": 3}
 4. KNOWN REGRESSIONS
- - pass
+ - FAIL CLAUDE-001 conversation text missing
 5. ORIGINAL-FILE HASHES
- - FAIL archive-claude-1.html, archive-claude-3.html, archive-claude-37.html, archive-claude-379.html, archive-claude-4.html, archive-claude-overview.html, archive-claude.html, archive-copilot-117.html
+ - FAIL archive-chatgpt-whatsapp-36.html, archive-chatgpt-whatsapp-37.html, archive-chatgpt-whatsapp-overview-2.html, archive-claude-1.html, archive-claude-3.html, archive-claude-37.html, archive-claude-378.html, archive-claude-379.html
 5b. DISCOVERY LINKS AND SHORT FILES
  - pass
 6. LIMITS (NOT CLAIMED)

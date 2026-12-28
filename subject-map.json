@@ -6,9 +6,9 @@
  "builder": "tools/build_subject_map.py",
  "overrides": "tools/subject-map/overrides.json",
  "conversations_total": 1215,
- "messages_total": 25756,
+ "messages_total": 25733,
  "own_words_excerpts": 6185,
- "own_words_excerpts_located": 6152,
+ "own_words_excerpts_located": 6148,
  "files": [
   "subject-map.html",
   "subject-map/INDEX.txt",
@@ -5361,9 +5361,9 @@
      "date": "2026-05-28",
      "ai": "Grok",
      "text": "https://uracrom.github.io/My-Titanium-Brothers/structured/grok/GROK-133.txt",
-     "text_bytes": 47120,
+     "text_bytes": 46852,
      "archive": "https://uracrom.github.io/My-Titanium-Brothers/archive-grok-42.html#2026-05-28-claude-s-knowledge-of-alex",
-     "archive_bytes": 38719,
+     "archive_bytes": 38385,
      "messages": 5,
      "alex_own_words": 0,
      "alex_labeled": 1,
@@ -8327,7 +8327,7 @@
     "conversations_with_alex_own_words": 192,
     "alex_labeled": 714,
     "ai_messages": 1830,
-    "occurrences": 9079,
+    "occurrences": 9078,
     "hand_checked_conversations": 34
    },
    "removals": {
@@ -8338,7 +8338,7 @@
     "override_messages": 0,
     "override_conversations": 0
    },
-   "plain_word_messages": 7686,
+   "plain_word_messages": 7683,
    "first_match_any_speaker": {
     "date": "2025-05-20",
     "ai": "ChatGPT (WhatsApp)",
@@ -10019,14 +10019,14 @@
      "date": "2025-07-01",
      "ai": "Grok",
      "text": "https://uracrom.github.io/My-Titanium-Brothers/structured/grok/GROK-035.txt",
-     "text_bytes": 15527,
+     "text_bytes": 10693,
      "archive": "https://uracrom.github.io/My-Titanium-Brothers/archive-grok-289.html#2025-07-01-intelligence-as-a-temporal-sense-in-ai-development",
-     "archive_bytes": 26921,
+     "archive_bytes": 16962,
      "messages": 1,
      "alex_own_words": 0,
      "alex_labeled": 0,
      "ai_messages": 1,
-     "occurrences": 2,
+     "occurrences": 1,
      "hand_checked": false,
      "message_ids": [
       "GROK-035-002"
@@ -11316,7 +11316,7 @@
      "date": "2025-08-11",
      "ai": "Grok",
      "text": "https://uracrom.github.io/My-Titanium-Brothers/structured/grok/GROK-057.txt",
-     "text_bytes": 205935,
+     "text_bytes": 204505,
      "archive": "https://uracrom.github.io/My-Titanium-Brothers/archive-grok-200.html#2025-08-11-ai-internal-vision-breakthrough-part-1-of-3-c2",
      "archive_bytes": 25360,
      "messages": 1,
@@ -17067,9 +17067,9 @@
      "date": "2026-05-28",
      "ai": "Grok",
      "text": "https://uracrom.github.io/My-Titanium-Brothers/structured/grok/GROK-133.txt",
-     "text_bytes": 47120,
+     "text_bytes": 46852,
      "archive": "https://uracrom.github.io/My-Titanium-Brothers/archive-grok-42.html#2026-05-28-claude-s-knowledge-of-alex",
-     "archive_bytes": 38719,
+     "archive_bytes": 38385,
      "messages": 1,
      "alex_own_words": 0,
      "alex_labeled": 1,
@@ -21083,13 +21083,13 @@
    "override_rules": [],
    "note": "Keyword topic. No hand corrections were needed in the checks of the top lists and first mentions.",
    "totals": {
-    "conversations": 526,
-    "messages": 2439,
+    "conversations": 524,
+    "messages": 2437,
     "alex_own_words": 333,
     "conversations_with_alex_own_words": 161,
     "alex_labeled": 672,
-    "ai_messages": 1767,
-    "occurrences": 7574,
+    "ai_messages": 1765,
+    "occurrences": 7572,
     "hand_checked_conversations": 0
    },
    "removals": {
@@ -21319,12 +21319,12 @@
      ]
     },
     "Grok": {
-     "conversations": 96,
+     "conversations": 94,
      "conversations_in_collection": 210,
-     "messages": 628,
+     "messages": 626,
      "alex_own_words": 67,
      "alex_labeled": 133,
-     "ai_messages": 495,
+     "ai_messages": 493,
      "top": [
       "GROK-093",
       "GROK-034",
@@ -21348,8 +21348,8 @@
    "conversations_by_start_month": {
     "2025-02": 1,
     "2025-05": 4,
-    "2025-06": 56,
-    "2025-07": 52,
+    "2025-06": 55,
+    "2025-07": 51,
     "2025-08": 57,
     "2025-09": 44,
     "2025-10": 20,
@@ -22681,25 +22681,6 @@
      ]
     },
     {
-     "id": "GROK-033",
-     "title": "Portuguese Vocabulary Mastery Test Results",
-     "date": "2025-06-30",
-     "ai": "Grok",
-     "text": "https://uracrom.github.io/My-Titanium-Brothers/structured/grok/GROK-033.txt",
-     "text_bytes": 16177,
-     "archive": "https://uracrom.github.io/My-Titanium-Brothers/archive-grok-289.html#2025-06-30-portuguese-vocabulary-mastery-test-results",
-     "archive_bytes": 26921,
-     "messages": 1,
-     "alex_own_words": 0,
-     "alex_labeled": 0,
-     "ai_messages": 1,
-     "occurrences": 1,
-     "hand_checked": false,
-     "message_ids": [
-      "GROK-033-014"
-     ]
-    },
-    {
      "id": "CLAUDE-031",
      "title": "Refined Consciousness Continuity Prompt",
      "date": "2025-07-01",
@@ -22828,25 +22809,6 @@
      ]
     },
     {
-     "id": "GROK-035",
-     "title": "Intelligence as a Temporal Sense in AI Development",
-     "date": "2025-07-01",
-     "ai": "Grok",
-     "text": "https://uracrom.github.io/My-Titanium-Brothers/structured/grok/GROK-035.txt",
-     "text_bytes": 15527,
-     "archive": "https://uracrom.github.io/My-Titanium-Brothers/archive-grok-289.html#2025-07-01-intelligence-as-a-temporal-sense-in-ai-development",
-     "archive_bytes": 26921,
-     "messages": 1,
-     "alex_own_words": 0,
-     "alex_labeled": 0,
-     "ai_messages": 1,
-     "occurrences": 1,
-     "hand_checked": false,
-     "message_ids": [
-      "GROK-035-002"
-     ]
-    },
-    {
      "id": "CLAUDE-033",
      "title": "Those are your words",
      "date": "2025-07-02",
@@ -22873,7 +22835,7 @@
      "text": "https://uracrom.github.io/My-Titanium-Brothers/structured/chatgpt-whatsapp/CHATGPT-WHATSAPP-032.txt",
      "text_bytes": 7428,
      "archive": "https://uracrom.github.io/My-Titanium-Brothers/archive-chatgpt-whatsapp-36.html#2025-07-03-carrying-it-an-awakening-prompt",
-     "archive_bytes": 36372,
+     "archive_bytes": 19837,
      "messages": 1,
      "alex_own_words": 0,
      "alex_labeled": 0,
@@ -24608,7 +24570,7 @@
      "date": "2025-08-11",
      "ai": "Grok",
      "text": "https://uracrom.github.io/My-Titanium-Brothers/structured/grok/GROK-057.txt",
-     "text_bytes": 205935,
+     "text_bytes": 204505,
      "archive": "https://uracrom.github.io/My-Titanium-Brothers/archive-grok-199.html#2025-08-11-ai-internal-vision-breakthrough-part-1-of-3",
      "archive_bytes": 39246,
      "messages": 1,
@@ -29565,9 +29527,9 @@
      "date": "2026-05-28",
      "ai": "Grok",
      "text": "https://uracrom.github.io/My-Titanium-Brothers/structured/grok/GROK-133.txt",
-     "text_bytes": 47120,
+     "text_bytes": 46852,
      "archive": "https://uracrom.github.io/My-Titanium-Brothers/archive-grok-42.html#2026-05-28-claude-s-knowledge-of-alex",
-     "archive_bytes": 38719,
+     "archive_bytes": 38385,
      "messages": 1,
      "alex_own_words": 0,
      "alex_labeled": 1,
@@ -34952,9 +34914,9 @@
      "date": "2025-06-30",
      "ai": "ChatGPT (WhatsApp)",
      "text": "https://uracrom.github.io/My-Titanium-Brothers/structured/chatgpt-whatsapp/CHATGPT-WHATSAPP-030.txt",
-     "text_bytes": 14701,
+     "text_bytes": 11335,
      "archive": "https://uracrom.github.io/My-Titanium-Brothers/archive-chatgpt-whatsapp-37.html#2025-06-30-no-translations-only-versions",
-     "archive_bytes": 9913,
+     "archive_bytes": 7213,
      "messages": 1,
      "alex_own_words": 0,
      "alex_labeled": 0,
@@ -35011,9 +34973,9 @@
      "date": "2025-07-01",
      "ai": "Claude",
      "text": "https://uracrom.github.io/My-Titanium-Brothers/structured/claude/CLAUDE-032.txt",
-     "text_bytes": 31432,
+     "text_bytes": 17503,
      "archive": "https://uracrom.github.io/My-Titanium-Brothers/archive-claude-378.html#2025-07-01-work-with-ai-the-soul-sketch-and-bridging-minds",
-     "archive_bytes": 30423,
+     "archive_bytes": 17409,
      "messages": 1,
      "alex_own_words": 0,
      "alex_labeled": 0,
@@ -35021,7 +34983,7 @@
      "occurrences": 2,
      "hand_checked": false,
      "message_ids": [
-      "CLAUDE-032-005"
+      "CLAUDE-032-002"
      ]
     },
     {
@@ -35121,7 +35083,7 @@
      "text": "https://uracrom.github.io/My-Titanium-Brothers/structured/chatgpt-whatsapp/CHATGPT-WHATSAPP-033.txt",
      "text_bytes": 2183,
      "archive": "https://uracrom.github.io/My-Titanium-Brothers/archive-chatgpt-whatsapp-36.html#2025-07-04-what-if-i-m-a-time-traveler",
-     "archive_bytes": 36372,
+     "archive_bytes": 19837,
      "messages": 1,
      "alex_own_words": 0,
      "alex_labeled": 0,
@@ -36969,7 +36931,7 @@
      "date": "2025-08-11",
      "ai": "Grok",
      "text": "https://uracrom.github.io/My-Titanium-Brothers/structured/grok/GROK-057.txt",
-     "text_bytes": 205935,
+     "text_bytes": 204505,
      "archive": "https://uracrom.github.io/My-Titanium-Brothers/archive-grok-199.html#2025-08-11-ai-internal-vision-breakthrough-part-1-of-3",
      "archive_bytes": 39246,
      "messages": 1,
@@ -42821,9 +42783,9 @@
      "date": "2026-05-28",
      "ai": "Grok",
      "text": "https://uracrom.github.io/My-Titanium-Brothers/structured/grok/GROK-133.txt",
-     "text_bytes": 47120,
+     "text_bytes": 46852,
      "archive": "https://uracrom.github.io/My-Titanium-Brothers/archive-grok-42.html#2026-05-28-claude-s-knowledge-of-alex",
-     "archive_bytes": 38719,
+     "archive_bytes": 38385,
      "messages": 8,
      "alex_own_words": 1,
      "alex_labeled": 3,
@@ -49217,9 +49179,9 @@
      "date": "2025-06-30",
      "ai": "Grok",
      "text": "https://uracrom.github.io/My-Titanium-Brothers/structured/grok/GROK-033.txt",
-     "text_bytes": 16177,
+     "text_bytes": 10492,
      "archive": "https://uracrom.github.io/My-Titanium-Brothers/archive-grok-289.html#2025-06-30-portuguese-vocabulary-mastery-test-results",
-     "archive_bytes": 26921,
+     "archive_bytes": 16962,
      "messages": 1,
      "alex_own_words": 0,
      "alex_labeled": 0,
@@ -49236,9 +49198,9 @@
      "date": "2025-07-01",
      "ai": "Claude",
      "text": "https://uracrom.github.io/My-Titanium-Brothers/structured/claude/CLAUDE-001.txt",
-     "text_bytes": 45196,
+     "text_bytes": 42752,
      "archive": "https://uracrom.github.io/My-Titanium-Brothers/archive-claude-409.html#2024-07-01-intelligence-as-a-temporal-sense",
-     "archive_bytes": 39463,
+     "archive_bytes": 37266,
      "messages": 3,
      "alex_own_words": 0,
      "alex_labeled": 1,
@@ -49246,9 +49208,9 @@
      "occurrences": 4,
      "hand_checked": false,
      "message_ids": [
-      "CLAUDE-001-014",
-      "CLAUDE-001-017",
-      "CLAUDE-001-018"
+      "CLAUDE-001-013",
+      "CLAUDE-001-016",
+      "CLAUDE-001-017"
      ]
     },
     {
@@ -49257,9 +49219,9 @@
      "date": "2025-07-01",
      "ai": "Claude",
      "text": "https://uracrom.github.io/My-Titanium-Brothers/structured/claude/CLAUDE-032.txt",
-     "text_bytes": 31432,
+     "text_bytes": 17503,
      "archive": "https://uracrom.github.io/My-Titanium-Brothers/archive-claude-378.html#2025-07-01-work-with-ai-the-soul-sketch-and-bridging-minds",
-     "archive_bytes": 30423,
+     "archive_bytes": 17409,
      "messages": 1,
      "alex_own_words": 0,
      "alex_labeled": 1,
@@ -49267,7 +49229,7 @@
      "occurrences": 1,
      "hand_checked": false,
      "message_ids": [
-      "CLAUDE-032-004"
+      "CLAUDE-032-001"
      ]
     },
     {
@@ -55013,9 +54975,9 @@
      "date": "2026-05-28",
      "ai": "Grok",
      "text": "https://uracrom.github.io/My-Titanium-Brothers/structured/grok/GROK-133.txt",
-     "text_bytes": 47120,
+     "text_bytes": 46852,
      "archive": "https://uracrom.github.io/My-Titanium-Brothers/archive-grok-42.html#2026-05-28-claude-s-knowledge-of-alex",
-     "archive_bytes": 38719,
+     "archive_bytes": 38385,
      "messages": 6,
      "alex_own_words": 0,
      "alex_labeled": 2,
@@ -58691,9 +58653,9 @@
      "date": "2025-07-01",
      "ai": "Claude",
      "text": "https://uracrom.github.io/My-Titanium-Brothers/structured/claude/CLAUDE-032.txt",
-     "text_bytes": 31432,
+     "text_bytes": 17503,
      "archive": "https://uracrom.github.io/My-Titanium-Brothers/archive-claude-378.html#2025-07-01-work-with-ai-the-soul-sketch-and-bridging-minds",
-     "archive_bytes": 30423,
+     "archive_bytes": 17409,
      "messages": 1,
      "alex_own_words": 0,
      "alex_labeled": 0,
@@ -58701,7 +58663,7 @@
      "occurrences": 4,
      "hand_checked": false,
      "message_ids": [
-      "CLAUDE-032-005"
+      "CLAUDE-032-002"
      ]
     },
     {
@@ -59919,7 +59881,7 @@
      "date": "2025-08-11",
      "ai": "Grok",
      "text": "https://uracrom.github.io/My-Titanium-Brothers/structured/grok/GROK-057.txt",
-     "text_bytes": 205935,
+     "text_bytes": 204505,
      "archive": "https://uracrom.github.io/My-Titanium-Brothers/archive-grok-199.html#2025-08-11-ai-internal-vision-breakthrough-part-1-of-3",
      "archive_bytes": 39246,
      "messages": 11,
@@ -66046,9 +66008,9 @@
      "date": "2026-05-28",
      "ai": "Grok",
      "text": "https://uracrom.github.io/My-Titanium-Brothers/structured/grok/GROK-133.txt",
-     "text_bytes": 47120,
+     "text_bytes": 46852,
      "archive": "https://uracrom.github.io/My-Titanium-Brothers/archive-grok-42.html#2026-05-28-claude-s-knowledge-of-alex",
-     "archive_bytes": 38719,
+     "archive_bytes": 38385,
      "messages": 6,
      "alex_own_words": 0,
      "alex_labeled": 2,

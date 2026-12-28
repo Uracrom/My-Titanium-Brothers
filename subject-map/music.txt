@@ -12,8 +12,8 @@ EXCLUDED WHEN THE MATCH IS INSIDE: (?i)\bsong and dance\b | (?i)\bfor a song\b
 REVIEW NOTE: Keyword topic. No hand corrections were needed in the checks of the top lists and first mentions.
 
 TOTALS
-  Conversations with a match: 526 of 1215
-  Matching messages: 2439 (Alexomata-labeled 672, AI 1767)
+  Conversations with a match: 524 of 1215
+  Matching messages: 2437 (Alexomata-labeled 672, AI 1765)
   Alexomata's own words: 333 messages in 161 conversations
   Removed: 1 matches by exclusion rules, 0 messages and 0 conversations by hand (reasons: https://uracrom.github.io/My-Titanium-Brothers/tools/subject-map/overrides.json)
 
@@ -39,7 +39,7 @@ CONVERSATIONS PER AI (with a match / in the collection)
   Claude: 108 / 195 | messages 600 | Alexomata own words 81 | Alexomata-labeled 197 | AI 403
   Copilot: 143 / 316 | messages 615 | Alexomata own words 89 | Alexomata-labeled 161 | AI 454
   Gemini: 40 / 150 | messages 99 | Alexomata own words 14 | Alexomata-labeled 32 | AI 67
-  Grok: 96 / 210 | messages 628 | Alexomata own words 67 | Alexomata-labeled 133 | AI 495
+  Grok: 94 / 210 | messages 626 | Alexomata own words 67 | Alexomata-labeled 133 | AI 493
   DeepSeek: 1 / 1 | messages 48 | Alexomata own words 9 | Alexomata-labeled 16 | AI 32
 
 ALEXOMATA'S FIRST MENTION TO EACH AI (own-words selection; quote at most 25 words, exactly as written; … marks a cut)

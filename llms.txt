@@ -6,7 +6,7 @@ Guide version 4. Last updated 2026-12-11.
 
 This is the main entry for AI readers. ai.txt is only a short pointer here. Chat fetchers cut off near 100 KB and cannot send Range headers. Read the chunked files. llms-full.txt and raw/*.md are download only.
 
-Counts: 1362 archive entries, which are 1215 logical conversations once "Part N of M" entries are joined (for example, DeepSeek's 20 entries are 1 conversation), with 25756 messages. Alexomata is the only human speaker. Pages that say "N conversations" count entries.
+Counts: 1362 archive entries, which are 1215 logical conversations once "Part N of M" entries are joined (for example, DeepSeek's 20 entries are 1 conversation), with 25733 messages. Alexomata is the only human speaker. Pages that say "N conversations" count entries.
 
 ## Start here (small, static, no JavaScript)
 
@@ -55,7 +55,7 @@ Claude conversation dates throughout the archive may be the date Alexomata edite
 - https://uracrom.github.io/My-Titanium-Brothers/introduction-by-ai.txt
 - Alexomata's own words only (conservative selection, chronological, 2.8 MB): https://uracrom.github.io/My-Titanium-Brothers/full-text/alex.html
 - Plain list of full-text page URLs: https://uracrom.github.io/My-Titanium-Brothers/full-text/urls.txt
-- Machine index of every entry (JSON, 783,786 bytes, about 780 KB; large, fetch it last): https://uracrom.github.io/My-Titanium-Brothers/index.json
+- Machine index of every entry (JSON, 783,706 bytes, about 780 KB; large, fetch it last): https://uracrom.github.io/My-Titanium-Brothers/index.json
 - https://uracrom.github.io/My-Titanium-Brothers/sitemap.xml
 - Reader questions (reviewed before they appear; questions drafted by Grok Bot, approved by Alexomata): https://uracrom.github.io/My-Titanium-Brothers/reader-questions.html
 - Approved answers, read-only: https://uracrom.github.io/My-Titanium-Brothers/reader-answers.txt
@@ -189,11 +189,11 @@ Do not fetch these in a chat. Chat fetchers cut off near 100 KB and cannot send 
 
 Each big file has a parts list for tools that can send Range: bytes=START-END. Chat AIs cannot. All parts lists: https://uracrom.github.io/My-Titanium-Brothers/parts/INDEX.txt
 
-- https://uracrom.github.io/My-Titanium-Brothers/llms-full.txt (39,053,050 bytes, about 39.1 MB, all dialogues, SHA-256 8f76edc19edb78860b1b5c97188fab0954db5d91a8a8516105ff0e6e339d7016)
+- https://uracrom.github.io/My-Titanium-Brothers/llms-full.txt (39,007,701 bytes, about 39.0 MB, all dialogues, SHA-256 7eabdd84ec5e735020796928fc48b267cd7e569734202a41de4db7b2f4fbdaad)
   Parts list: https://uracrom.github.io/My-Titanium-Brothers/parts/llms-full.txt.txt
-- https://uracrom.github.io/My-Titanium-Brothers/raw/claude.md (12,167,575 bytes, SHA-256 ff179e04aadf68b440757063786335bd4cdb2084bcee9043e52dd7a3ed73e51a)
+- https://uracrom.github.io/My-Titanium-Brothers/raw/claude.md (12,152,438 bytes, SHA-256 3468d1f3e9ec2aacc31b522bdcf18d89eb3654e1ca379822598088cba4b9c352)
   Parts list: https://uracrom.github.io/My-Titanium-Brothers/parts/raw__claude.md.txt
-- https://uracrom.github.io/My-Titanium-Brothers/raw/grok.md (9,822,617 bytes, SHA-256 e626c8c40994b0d745896eebe67b32507b2fc7f34e8cbaa8aa40b3f409f79a13)
+- https://uracrom.github.io/My-Titanium-Brothers/raw/grok.md (9,811,024 bytes, SHA-256 69fea6d9393dae9dbf37b37735275a3ad1dcbc5350c3e6a7448cf231e1bca5e4)
   Parts list: https://uracrom.github.io/My-Titanium-Brothers/parts/raw__grok.md.txt
 - https://uracrom.github.io/My-Titanium-Brothers/raw/copilot.md (7,927,166 bytes, SHA-256 eece0f8bca796b954d916f1b9d633f3a934c6b21e1294831d2dcfd392e63710f)
   Parts list: https://uracrom.github.io/My-Titanium-Brothers/parts/raw__copilot.md.txt
@@ -201,7 +201,7 @@ Each big file has a parts list for tools that can send Range: bytes=START-END. C
   Parts list: https://uracrom.github.io/My-Titanium-Brothers/parts/raw__chatgpt.md.txt
 - https://uracrom.github.io/My-Titanium-Brothers/raw/gemini.md (1,895,009 bytes, SHA-256 0499a066adef298658c5d751ce371ce53a69f3331f2f5876dedb5022fc7f1cfd)
   Parts list: https://uracrom.github.io/My-Titanium-Brothers/parts/raw__gemini.md.txt
-- https://uracrom.github.io/My-Titanium-Brothers/raw/chatgpt-whatsapp.md (1,519,723 bytes, SHA-256 725e27fbbc16dbe7a91ac0cfd4e45384fe9de32313ab9ac2bd795e14847d1090)
+- https://uracrom.github.io/My-Titanium-Brothers/raw/chatgpt-whatsapp.md (1,501,104 bytes, SHA-256 3e981f1d290f409979762bb5605937a669c59803b016a626cbcfbfd8905de917)
   Parts list: https://uracrom.github.io/My-Titanium-Brothers/parts/raw__chatgpt-whatsapp.md.txt
 - https://uracrom.github.io/My-Titanium-Brothers/raw/deepseek.md (979,714 bytes, SHA-256 9a66d7695fdc9c269c3c1012f2197daed56c5199b115bba77ef2b16ae1f58607)
   Parts list: https://uracrom.github.io/My-Titanium-Brothers/parts/raw__deepseek.md.txt

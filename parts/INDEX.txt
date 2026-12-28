@@ -7,9 +7,9 @@ from a complete one and resume where it stopped. Both https://uracrom.github.io/
 No copies are made: ask for byte ranges of the original file.
 
 FILE | BYTES | LINES | PARTS | SHA256 | PARTS LIST
-llms-full.txt | 39053050 | 738263 | 79 | 8f76edc19edb78860b1b5c97188fab0954db5d91a8a8516105ff0e6e339d7016 | https://uracrom.github.io/My-Titanium-Brothers/parts/llms-full.txt.txt
-raw/claude.md | 12167575 | 213654 | 25 | ff179e04aadf68b440757063786335bd4cdb2084bcee9043e52dd7a3ed73e51a | https://uracrom.github.io/My-Titanium-Brothers/parts/raw__claude.md.txt
-raw/grok.md | 9822617 | 106975 | 20 | e626c8c40994b0d745896eebe67b32507b2fc7f34e8cbaa8aa40b3f409f79a13 | https://uracrom.github.io/My-Titanium-Brothers/parts/raw__grok.md.txt
+llms-full.txt | 39007701 | 737821 | 79 | 7eabdd84ec5e735020796928fc48b267cd7e569734202a41de4db7b2f4fbdaad | https://uracrom.github.io/My-Titanium-Brothers/parts/llms-full.txt.txt
+raw/claude.md | 12152438 | 213487 | 25 | 3468d1f3e9ec2aacc31b522bdcf18d89eb3654e1ca379822598088cba4b9c352 | https://uracrom.github.io/My-Titanium-Brothers/parts/raw__claude.md.txt
+raw/grok.md | 9811024 | 106900 | 20 | 69fea6d9393dae9dbf37b37735275a3ad1dcbc5350c3e6a7448cf231e1bca5e4 | https://uracrom.github.io/My-Titanium-Brothers/parts/raw__grok.md.txt
 raw/copilot.md | 7927166 | 213155 | 16 | eece0f8bca796b954d916f1b9d633f3a934c6b21e1294831d2dcfd392e63710f | https://uracrom.github.io/My-Titanium-Brothers/parts/raw__copilot.md.txt
 raw/chatgpt.md | 4741564 | 127525 | 10 | 48f78744b821e77c7d35d2c0ca3b4924710490856c62258b9310aff18e012321 | https://uracrom.github.io/My-Titanium-Brothers/parts/raw__chatgpt.md.txt
 full-text/alex.html | 2737051 | 30447 | 6 | 0d3f9ba17c25ee7ddf312b924d6897c6126683377ae7149d476cdaea36d8fbdb | https://uracrom.github.io/My-Titanium-Brothers/parts/full-text__alex.html.txt
@@ -20,19 +20,19 @@ full-text/chatgpt-1.html | 2658838 | 67295 | 6 | fd6bad34fa7562ff1cb56b6ab6340d8
 full-text/claude-4.html | 2637506 | 38652 | 6 | cead089d47368ad38df6d7915679d572c143e53737be065c2959a3389fa0393f | https://uracrom.github.io/My-Titanium-Brothers/parts/full-text__claude-4.html.txt
 full-text/grok-2.html | 2635626 | 34215 | 6 | 75b1ed59acebd2568dcbf0b5240c02b9c19082877c4cd25a88758556e4ad9377 | https://uracrom.github.io/My-Titanium-Brothers/parts/full-text__grok-2.html.txt
 full-text/claude-1.html | 2622443 | 50837 | 6 | 264dcbe8c7e064d8b15ad0b4d59aaef0fabb23f1bdb025eea872cc5b4143add8 | https://uracrom.github.io/My-Titanium-Brothers/parts/full-text__claude-1.html.txt
-full-text/grok-1.html | 2619572 | 31498 | 6 | 0a13b8bc3ea31b0c0ae93830e52641760c29d3e2531474c5c21fda156f74d830 | https://uracrom.github.io/My-Titanium-Brothers/parts/full-text__grok-1.html.txt
-subject-map.json | 2542358 | 79174 | 6 | 71f3e7fef0300251db4e635c78101990895780b2521a3cda13018304db36a529 | https://uracrom.github.io/My-Titanium-Brothers/parts/subject-map.json.txt
+full-text/grok-1.html | 2619238 | 31494 | 6 | d45117d6e3ed47c755520d4dff721711a3eed72c485f221fbf3a3e93a8f88b56 | https://uracrom.github.io/My-Titanium-Brothers/parts/full-text__grok-1.html.txt
+subject-map.json | 2541092 | 79136 | 6 | f3943a49f566af6ea21997e5180701588db9beeb946616c35bd26f57b7567fe2 | https://uracrom.github.io/My-Titanium-Brothers/parts/subject-map.json.txt
 full-text/copilot-2.html | 2520677 | 81200 | 6 | 95c70819ef9f7b83014139d28fce50259558a33a27c91c7cdc6395d51e926385 | https://uracrom.github.io/My-Titanium-Brothers/parts/full-text__copilot-2.html.txt
 full-text/copilot-1.html | 2514290 | 71084 | 6 | f83f2c9f680449126278aa188359c205d19f9f3be9744185d5d786dfbd924cef | https://uracrom.github.io/My-Titanium-Brothers/parts/full-text__copilot-1.html.txt
-full-text/grok-4.html | 2471763 | 20380 | 5 | a97a31254a7649c75271db0119406dfaf8c4bd848ae81b9802d5ace386ff06e0 | https://uracrom.github.io/My-Titanium-Brothers/parts/full-text__grok-4.html.txt
-full-text/grok-3.html | 2359322 | 19413 | 5 | f85ed8d105e09ad72ec27ba56684c0e0fe8dab922769ed3187e956a444a4ec8f | https://uracrom.github.io/My-Titanium-Brothers/parts/full-text__grok-3.html.txt
+full-text/grok-4.html | 2461804 | 20317 | 5 | 162ef785b3efe6c159851f4019cb0011aa0aba7ea996012246859fe28c7135bd | https://uracrom.github.io/My-Titanium-Brothers/parts/full-text__grok-4.html.txt
+full-text/grok-3.html | 2357892 | 19406 | 5 | 5efc491c0ea2e5e7825e6e893cbc61afc282a2d1567e4a21b930d9e88d3a2c40 | https://uracrom.github.io/My-Titanium-Brothers/parts/full-text__grok-3.html.txt
 full-text/chatgpt-2.html | 2218195 | 59431 | 5 | 06dfd10d7596b1ad65bc289b2754ffad50678efffce07951e7b8201504628933 | https://uracrom.github.io/My-Titanium-Brothers/parts/full-text__chatgpt-2.html.txt
 full-text/gemini.html | 1983972 | 30325 | 4 | 3ac105c0888a462e67cbbe1335c489a3bda33237ae2714c95c2e93d30ebe5f58 | https://uracrom.github.io/My-Titanium-Brothers/parts/full-text__gemini.html.txt
 raw/gemini.md | 1895009 | 30834 | 4 | 0499a066adef298658c5d751ce371ce53a69f3331f2f5876dedb5022fc7f1cfd | https://uracrom.github.io/My-Titanium-Brothers/parts/raw__gemini.md.txt
-full-text/claude-5.html | 1695716 | 25973 | 4 | a020fdae71c187ff6d02e541b20fb89e650fde90683f1d633e8d11074715646d | https://uracrom.github.io/My-Titanium-Brothers/parts/full-text__claude-5.html.txt
-full-text/chatgpt-whatsapp.html | 1560274 | 30469 | 4 | f4e2ab09b5db507487d0f5541aa73fe76175b77f4ffb2bcdff4d1c318d88e861 | https://uracrom.github.io/My-Titanium-Brothers/parts/full-text__chatgpt-whatsapp.html.txt
-raw/chatgpt-whatsapp.md | 1519723 | 30950 | 4 | 725e27fbbc16dbe7a91ac0cfd4e45384fe9de32313ab9ac2bd795e14847d1090 | https://uracrom.github.io/My-Titanium-Brothers/parts/raw__chatgpt-whatsapp.md.txt
-subject-map.html | 1394172 | 3795 | 3 | 40f98d063ee7dce1b68ee8026d041aca6e8dd0e193d04fcdca1cefdfa2d5f95f | https://uracrom.github.io/My-Titanium-Brothers/parts/subject-map.html.txt
+full-text/claude-5.html | 1680505 | 25807 | 4 | 90e183814bf941901bf928deabd416f8c50c64a6eaafa14dd96a55e3a72baab1 | https://uracrom.github.io/My-Titanium-Brothers/parts/full-text__claude-5.html.txt
+full-text/chatgpt-whatsapp.html | 1541039 | 30268 | 4 | 14e00253fd19927a091f5a0099a43fdf349e468dc950374b87b4ddf17d24eeba | https://uracrom.github.io/My-Titanium-Brothers/parts/full-text__chatgpt-whatsapp.html.txt
+raw/chatgpt-whatsapp.md | 1501104 | 30750 | 4 | 3e981f1d290f409979762bb5605937a669c59803b016a626cbcfbfd8905de917 | https://uracrom.github.io/My-Titanium-Brothers/parts/raw__chatgpt-whatsapp.md.txt
+subject-map.html | 1393432 | 3793 | 3 | 5330bc265fcca85764f933d5ad69c0c6b7e8dc770f5763ea44ed3533b098a2d7 | https://uracrom.github.io/My-Titanium-Brothers/parts/subject-map.html.txt
 structured/deepseek/DEEPSEEK-001.txt | 1210673 | 21948 | 13 | 9733d6e10ae0dd8ed5815253e749fa27eb3bc1ee135b1a4f88ef749ac1a604db | https://uracrom.github.io/My-Titanium-Brothers/parts/structured__deepseek__DEEPSEEK-001.txt.txt
 full-text/deepseek.html | 1025556 | 15105 | 3 | bee9da672504245c3ef1419976a48c230ca1a214ee0979623aa2318323c6948c | https://uracrom.github.io/My-Titanium-Brothers/parts/full-text__deepseek.html.txt
 structured/grok/GROK-034.txt | 1020070 | 9094 | 11 | 963f6a8d23f70f19f9225b9ff1d62054564604c3f3569ba0ff87c8a11c1a41e8 | https://uracrom.github.io/My-Titanium-Brothers/parts/structured__grok__GROK-034.txt.txt

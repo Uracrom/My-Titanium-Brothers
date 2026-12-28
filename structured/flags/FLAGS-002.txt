@@ -5,9 +5,9 @@ ROWS_TOTAL: 1855
 NEXT: https://uracrom.github.io/My-Titanium-Brothers/structured/flags/FLAGS-003.txt
 This part is short on purpose. If a reader stops near 460 lines, fetch NEXT rather than treating the archive as finished.
 
-CLAUDE-001 | 022 | FOREIGN_SPEAKER | Speaker AI is AI (not Alexomata, and not this collection's host). No paste cue was found, so this is not labeled as a paste. It may be a real participant or an unmarked paste.
-CLAUDE-001 | 024 | GENERIC_AI_LABEL | The whole line "AI" is a speaker label but does not name a specific model. Speaker is AI, not Alexomata.
-CLAUDE-001 | 024 | FOREIGN_SPEAKER | Speaker AI is AI (not Alexomata, and not this collection's host). No paste cue was found, so this is not labeled as a paste. It may be a real participant or an unmarked paste.
+CLAUDE-001 | 021 | FOREIGN_SPEAKER | Speaker AI is AI (not Alexomata, and not this collection's host). No paste cue was found, so this is not labeled as a paste. It may be a real participant or an unmarked paste.
+CLAUDE-001 | 023 | GENERIC_AI_LABEL | The whole line "AI" is a speaker label but does not name a specific model. Speaker is AI, not Alexomata.
+CLAUDE-001 | 023 | FOREIGN_SPEAKER | Speaker AI is AI (not Alexomata, and not this collection's host). No paste cue was found, so this is not labeled as a paste. It may be a real participant or an unmarked paste.
 CLAUDE-036 | 020 | INLINE_SPEAKER_PREFIX | Line begins with an explicit speaker prefix ("Lion here -"). The line stays in the text. Speaker LION.
 CLAUDE-036 | 020 | FOREIGN_SPEAKER | Speaker LION is AI (not Alexomata, and not this collection's host). No paste cue was found, so this is not labeled as a paste. It may be a real participant or an unmarked paste.
 CLAUDE-036 | 021 | EMPTY_MESSAGE | Speaker label followed by no text before the next label. Preserved as an empty message.
